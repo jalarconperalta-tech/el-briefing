@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "stories": 7,
+      "opportunities": 0,
+      "headlines": [
+        "Jornada electoral del 29N: participación récord del 45,75 % a las 14:00 y colegios abiertos hasta las 20:00",
+        "Qué decían las encuestas antes del veto: PP y Vox rozaban los 191 escaños y el PSOE subía en la última semana",
+        "La vivienda, eje del choque entre izquierda y derecha en las urnas y principal preocupación del voto joven"
+      ]
+    },
+    {
       "date": "2026-11-27",
       "stories": 8,
       "opportunities": 2,

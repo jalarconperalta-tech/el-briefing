@@ -1,0 +1,267 @@
+{
+  "date": "2026-11-29",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "España vota hoy en unas generales adelantadas: a las 14:00 la participación marcaba un récord del 45,75 %, y los colegios cierran a las 20:00.",
+    "El promedio de encuestas anterior al veto situaba a PP y Vox en torno a 191 escaños, por encima de la mayoría absoluta, con el PSOE al alza en los últimos días.",
+    "La vivienda es uno de los ejes del choque entre bloques, mientras el Gobierno da por enterrado el registro estatal de pisos vacíos tras la sentencia del Supremo sobre los turísticos."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Jornada electoral del 29N: participación récord del 45,75 % a las 14:00 y colegios abiertos hasta las 20:00",
+      "dek": "El dato supera en más de cinco puntos al de julio de 2023 a la misma hora.",
+      "read_minutes": 1,
+      "what": [
+        "Según Interior, el 45,75 % del censo había votado a las 14:00, frente al 40,48 % de julio de 2023; son unos 16,4 millones de electores.",
+        "Los colegios cierran a las 20:00 y el recuento de las papeletas del Congreso y del Senado empieza al terminar la votación en cada mesa.",
+        "El PP presentó una denuncia urgente ante la Junta Electoral Central por la actuación de agentes de la Policía Nacional en cinco mesas de Toledo; el PSOE pidió prudencia y respeto a las urnas."
+      ],
+      "why": "Una participación alta altera los márgenes de las encuestas, que no pueden publicarse desde el lunes, y puede decidir escaños en circunscripciones ajustadas. Qué significa para ti: el resultado marcará qué medidas de vivienda, fiscalidad y pensiones salen adelante en 2027.",
+      "views": [
+        {
+          "label": "Lectura del PSOE",
+          "text": "Interpreta la participación récord como señal de mucho interés ciudadano y pide prudencia y respeto a los resultados de las urnas."
+        },
+        {
+          "label": "Lectura del PP",
+          "text": "Denuncia ante la Junta Electoral una supuesta actuación policial para retirar votos en mesas de Toledo y reclama que se aclare."
+        }
+      ],
+      "sources": [
+        {
+          "name": "COPE · La participación llega a un histórico 45,75 % a…",
+          "url": "https://www.cope.es/actualidad/noticias/participacion-elecciones-29n-llega-historico-45-75-14-00-horas-20261129_3484441.html"
+        },
+        {
+          "name": "Infobae (EFE) · La participación alcanza un récord…",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/29/la-participacion-alcanza-un-record-historico-del-4575-hasta-las-1400h/"
+        },
+        {
+          "name": "Europa Press · El PSOE cree que la participación récord…",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-cree-participacion-record-refleja-hay-mucho-interes-generales-pide-prudencia-20261129183652.html"
+        },
+        {
+          "name": "Europa Press · El PP denuncia ante la Junta Electoral…",
+          "url": "https://www.europapress.es/nacional/noticia-pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-20261129133202.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · Escenarios de pactos",
+      "title": "Qué decían las encuestas antes del veto: PP y Vox rozaban los 191 escaños y el PSOE subía en la última semana",
+      "dek": "El promedio de elDiario.es incluye los sondeos publicados hasta el lunes, último día permitido.",
+      "read_minutes": 1,
+      "what": [
+        "El promedio daba a PP y Vox el 49,5 % de los votos (PP 31,2 % y Vox 18,3 %), por delante del bloque PSOE, Frente Amplio y Podemos, con el 36,4 %.",
+        "En escaños, las simulaciones sitúan a PP y Vox en torno a 191, por encima de los 176 de la mayoría absoluta, con mayoría en unas 9 de cada 10 simulaciones; el PSOE rondaría los 114.",
+        "El PP solo alcanzaría unos 128 escaños, por lo que una mayoría de un solo partido es improbable; el bloque amplio de izquierda y territoriales sumaría unos 149."
+      ],
+      "why": "Los sondeos son una foto anterior al veto y no recogen los últimos días ni el efecto de la participación. Qué significa para ti: si el escenario se confirma, la política de vivienda e impuestos dependería de un acuerdo entre PP y Vox; si no, de pactos con partidos territoriales.",
+      "views": [
+        {
+          "label": "Escenario de mayoría de derechas",
+          "text": "PP y Vox suman más de 176 escaños en la mayoría de simulaciones, con el PSOE recortando distancia en los últimos días."
+        },
+        {
+          "label": "Escenario de bloqueo",
+          "text": "Si la subida del PSOE se confirma y el reparto es ajustado, el bloque de izquierda y territoriales se acercaría a la mayoría y haría falta negociar pactos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es · Qué decía la media de las encuestas antes…",
+          "url": "https://www.eldiario.es/politica/decia-media-encuestas-apagon-avance-izquierda-acercamiento-bloques-mayoria-derechas_1_13701781.html"
+        },
+        {
+          "name": "Europa Press · Intervención pública o bajadas de…",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Política",
+      "title": "La vivienda, eje del choque entre izquierda y derecha en las urnas y principal preocupación del voto joven",
+      "dek": "Más de 3,2 millones de jóvenes de 18 a 24 años están llamados a votar.",
+      "read_minutes": 1,
+      "what": [
+        "Europa Press resume que los grupos plantean recetas económicas distintas ante la subida de precios, las pensiones, las infraestructuras y la vivienda, con la vivienda como eje del choque entre bloques.",
+        "El Mundo recuerda que el voto joven, con más de 3,2 millones de personas de 18 a 24 años, es un colectivo muy disputado por su abstención y volatilidad.",
+        "El economista Santiago Niño Becerra cuestiona en Heraldo que sea posible destinar el 14 % del PIB a cerrar el déficit de 750.000 viviendas que calcula el Banco de España."
+      ],
+      "why": "El acceso a la vivienda se ha convertido en uno de los temas que más pesan en el voto, y el modelo que gane (más intervención o más oferta y menos impuestos) marcará la legislatura. Qué significa para ti: si buscas comprar o alquilar, conviene seguir qué ayudas, avales y regulación del alquiler se mantienen tras el 29N.",
+      "views": [
+        {
+          "label": "Intervención pública",
+          "text": "Defiende regular el alquiler, ampliar la vivienda pública y limitar a los grandes tenedores para frenar los precios."
+        },
+        {
+          "label": "Más oferta y menos impuestos",
+          "text": "Defiende liberar suelo, acelerar licencias y bajar la carga fiscal para aumentar la oferta y facilitar la compra a los jóvenes."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press · Intervención pública o bajadas de…",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html"
+        },
+        {
+          "name": "El Mundo · La vivienda, en el centro para el voto joven",
+          "url": "https://www.elmundo.es/espana/2026/11/29/6b0b45a2e9cf4ac3648b4583.html"
+        },
+        {
+          "name": "Heraldo de Aragón · Niño Becerra: no es posible destinar…",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/29/santiago-nino-becerra-economista-todos-problemas-tiene-espana-no-posible-destinar-pib-construir-vivienda-2071777.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · IRPF",
+      "title": "Cuenta atrás para las deducciones del IRPF que caducan el 31 de diciembre: coche eléctrico, punto de recarga y eficiencia energética",
+      "dek": "Quien quiera aplicarlas en la renta de 2026 debe cumplir los requisitos antes de fin de año.",
+      "read_minutes": 1,
+      "what": [
+        "La deducción por comprar un coche eléctrico es del 15 % sobre una base máxima de 20.000 euros, hasta 3.000 euros; según las guías, exige matricularlo o pagar un anticipo de al menos el 25 % antes de fin de año.",
+        "La del punto de recarga es del 15 % sobre una base máxima de 4.000 euros, hasta 600 euros, con la instalación terminada como tarde el 31 de diciembre de 2026 y en un inmueble propio no afecto a actividad económica.",
+        "Las deducciones por obras de eficiencia energética en vivienda también se prorrogaron hasta 2026; los detalles de importes deben comprobarse en la Agencia Tributaria."
+      ],
+      "why": "Son las últimas semanas para aprovechar ventajas que, salvo prórroga, desaparecen en 2027. Qué significa para ti: si planeas una reforma energética o un vehículo eléctrico, la fecha de pago y de fin de obra decide si desgravas.",
+      "views": [
+        {
+          "label": "Quien ya cumple los requisitos",
+          "text": "Puede asegurar la deducción justificando pagos y fechas antes del 31 de diciembre, con facturas y certificados."
+        },
+        {
+          "label": "Quien aún no ha empezado",
+          "text": "Tiene poco margen: la norma no garantiza prórroga y el calendario depende de plazos de obra y de matriculación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón · Cuenta atrás para beneficiarse de…",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/29/fiscalidad-cuenta-atras-para-beneficiarse-deducciones-fiscales-acaban-este-ano-2072813.html"
+        },
+        {
+          "name": "CaixaBank · Deducción por vehículo eléctrico en la renta",
+          "url": "https://www.caixabank.com/es/esfera/content/deduccion-vehiculo-electrico-renta"
+        },
+        {
+          "name": "Agencia Tributaria · Novedades de normativa 2026",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Vivienda · Regulación",
+      "title": "Vivienda da por enterrado el registro estatal de pisos vacíos tras la sentencia del Supremo sobre los alquileres turísticos",
+      "dek": "El Ministerio asume que un registro estatal podría caer en los tribunales por falta de competencias.",
+      "read_minutes": 1,
+      "what": [
+        "El Supremo anuló en mayo de 2026 el registro único estatal de arrendamientos de corta duración al considerar que el Estado invade competencias de las comunidades autónomas.",
+        "Fuentes del Ministerio de Vivienda, según elEconomista, creen que el mismo argumento podría tumbar un registro estatal de viviendas vacías, comprometido por PSOE y Sumar.",
+        "Los registros autonómicos de viviendas turísticas siguen vigentes; las viviendas vacías eran 3,84 millones en 2021, el 14,4 % del parque, según el INE."
+      ],
+      "why": "Sin registro estatal, la regulación de pisos vacíos y turísticos queda en manos de cada comunidad. Qué significa para ti: afecta a la oferta de alquiler y compra y a qué normas se aplican según dónde busques vivienda.",
+      "views": [
+        {
+          "label": "Posición del Ministerio",
+          "text": "Admite que la falta de competencia estatal apreciada por el Supremo puede extenderse al registro de vacías y renuncia a impulsarlo."
+        },
+        {
+          "label": "Posición de la regulación autonómica",
+          "text": "Las comunidades conservan la competencia sobre turismo y vivienda y mantienen sus propios registros, que siguen en vigor."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elEconomista · Vivienda entierra el registro de pisos…",
+          "url": "https://www.eleconomista.es/vivienda-inmobiliario/noticias/14032012/11/26/vivienda-entierra-el-registro-de-pisos-vacios-por-el-varapalo-del-supremo-con-los-turisticos.html"
+        },
+        {
+          "name": "Xataka Home · El Supremo no ha dado vía libre a los…",
+          "url": "https://www.xatakahome.com/hogar/no-supremo-no-ha-dado-via-libre-a-pisos-turisticos-les-ha-echado-mano-importante"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Política",
+      "label": "Política · Pensiones",
+      "title": "Qué propone el PP en pensiones si gana el 29N: revalorización con el IPC y deducciones en el IRPF a la jubilación activa",
+      "dek": "El programa no detalla cómo se financiaría la medida.",
+      "read_minutes": 1,
+      "what": [
+        "El PP promete revalorizar las pensiones cada año según el IPC y garantizar la viabilidad del sistema.",
+        "Plantea reconstruir el Pacto de Toledo y blindar legalmente la caja única de la Seguridad Social.",
+        "Propone incentivar la jubilación activa con deducciones en el IRPF y hacer compatibles las pensiones de discapacidad con el empleo; ni PP ni Vox mencionan medidas sobre la jubilación anticipada."
+      ],
+      "why": "Las pensiones son uno de los asuntos que más movilizan el voto y su revalorización marca el gasto público. Qué significa para ti: las deducciones por jubilación activa y la revalorización con el IPC serían temas fiscales a seguir si hay cambio de Gobierno.",
+      "views": [
+        {
+          "label": "Lo que promete el PP",
+          "text": "Blindar la revalorización con el IPC, reforzar la sostenibilidad y premiar fiscalmente a quien siga trabajando tras jubilarse."
+        },
+        {
+          "label": "Lo que queda por concretar",
+          "text": "Según el análisis de elEconomista, el programa no detalla la financiación ni aborda la jubilación anticipada."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elEconomista · Qué pasará con tu pensión si el PP gana…",
+          "url": "https://www.eleconomista.es/economia/noticias/14030426/11/26/que-propone-el-pp-en-pensiones-si-gana-las-elecciones-generales-del-29n-blindar-la-revalorizacion-con-el-ipc-y-deducciones-en-el-irpf-a-la-jubilacion-activa-2.html"
+        },
+        {
+          "name": "PP La Rioja · El PP revalorizará las pensiones cada año…",
+          "url": "https://pplarioja.es/noticias/2026-11-17/el-pp-revalorizara-las-pensiones-cada-ano-en-base-al-ipc-y-garantizara-su-sostenibilidad-presente-y-futura/"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Meloni advierte de que Italia no firmará un presupuesto europeo 2028-2034 que le haga aportar más y recibir menos",
+      "dek": "Mientras tanto, el presupuesto italiano de 2027 sigue en el Parlamento con plazo hasta el 31 de diciembre.",
+      "read_minutes": 1,
+      "what": [
+        "El 26 de noviembre Meloni dijo que los líderes de la UE están lejos de un acuerdo sobre el presupuesto 2028-2034, que exige unanimidad de los 27.",
+        "Italia no quiere un presupuesto con el que tenga que dar más para recibir menos.",
+        "El presupuesto italiano de 2027, de unos 26.000 millones y con gran peso de rebajas fiscales, debe aprobarse antes del 31 de diciembre; el FT informó de que cumpliría las reglas fiscales de la UE."
+      ],
+      "why": "El reparto del presupuesto europeo condiciona los fondos que reciben los países y el margen fiscal de Italia. Qué significa para ti: para quien sigue el mercado italiano, la estabilidad presupuestaria y la prima de riesgo de la deuda son indicadores a vigilar.",
+      "views": [
+        {
+          "label": "Postura de Italia",
+          "text": "Rechaza un presupuesto europeo en el que aporte más de lo que recibe y exige un reparto más favorable."
+        },
+        {
+          "label": "Postura de la UE",
+          "text": "Los 27 deben alcanzar unanimidad y los líderes siguen lejos de un acuerdo, con el presupuesto nacional de Italia vigilado por Bruselas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Internazionale (Reuters) · Meloni talks tough on EU budget",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/26/italy-s-meloni-talks-tough-on-eu-budget-warns-ukraine-on-mediterranean-strike"
+        },
+        {
+          "name": "Newsquawk (FT) · Meloni's government set to pass…",
+          "url": "https://www.newsquawk.com/headlines/italian-pm-melonis-government-is-set-to-pass-eu-compliant-budget-for-2027-according-to-ft"
+        }
+      ]
+    }
+  ]
+}
