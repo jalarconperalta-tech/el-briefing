@@ -10,7 +10,6 @@
   },
   "ventana": {
     "horas": 24,
-    "horas_lunes": 72,
     "dias_temas_alta_si_no_hay_nada": 7
   },
   "seleccion": {

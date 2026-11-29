@@ -5,7 +5,7 @@
 // siguiendo EDITORIAL.md (la clasificación por palabras clave es aproximada).
 //
 // Uso:  node scripts/feeds.mjs [--horas N] [--todos] [--json]
-//   --horas N  ventana en horas (por defecto 24; los lunes, la de fin de semana)
+//   --horas N  ventana en horas (por defecto la de config/briefing.json, 24)
 //   --todos    muestra también las descartadas (temas excluidos y filtros)
 //   --json     salida en JSON
 
@@ -18,8 +18,7 @@ const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
 const val = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : undefined; };
 
-const esLunes = new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid', weekday: 'short' }) === 'Mon';
-const horas = Number(val('--horas')) || (esLunes ? cfg.ventana.horas_lunes : cfg.ventana.horas);
+const horas = Number(val('--horas')) || cfg.ventana.horas;
 const desde = Date.now() - horas * 3600e3;
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';

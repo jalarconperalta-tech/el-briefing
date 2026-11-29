@@ -45,8 +45,10 @@ Inversión, ayudas y subvenciones, empleo y demanda de perfiles, formación y ve
 - Las de `Inversión` llevan **siempre** en `note` el texto "Información, no asesoramiento financiero" (el validador lo comprueba).
 - En `fit` **no se publican datos personales concretos** (sueldo, empresa, familia, edad exacta, dirección…): la web es pública. Escribir en general: "Encaja con un perfil que…".
 
-## Lunes
-- Incluir un resumen del fin de semana y poner `is_monday_weekend_recap: true`. El resto de días, `false` (el validador lo comprueba).
+## Todos los días
+- Hay edición **todos los días**, también sábado y domingo, con el mismo formato y las mismas reglas. Cada edición cubre las últimas 24 horas.
+- `is_monday_weekend_recap` es siempre `false` (ya no hay resumen del fin de semana; el validador lo comprueba).
+- Los fines de semana suele haber menos actualidad: se mantiene el criterio de **sin relleno**, aunque salgan menos de 8 noticias. Es buen momento para piezas de análisis y oportunidades con plazo próximo, siempre que sean de los temas permitidos.
 
 ## Fuentes
 Todas gratuitas. La lista con sus feeds comprobados está en `config/briefing.json` (`fuentes`).

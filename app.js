@@ -140,7 +140,6 @@ function summaryItem(text) {
 function renderEdition(ed, notice) {
   current = { edition: ed, tab: 'Todo' };
   const read = readIds(ed.date);
-  const friday = parseDate(ed.date).getDay() === 5;
   document.title = `El Briefing · ${longDate(ed.date)}`;
   app.innerHTML = `
     <div class="topline"><span>${esc(longDate(ed.date))}</span><span>Edición ${esc(ed.edition_time)}</span></div>
@@ -158,7 +157,7 @@ function renderEdition(ed, notice) {
     </nav>
     <div id="content">${contentHtml(ed, 'Todo', read)}</div>
     <footer class="end">
-      <p>Ya estás al día. ${friday ? 'Hasta el lunes a las 6:15.' : 'Hasta mañana a las 6:15.'}</p>
+      <p>Ya estás al día. Hasta mañana a las 6:15.</p>
       <a class="btn" href="#/hemeroteca">Ver ediciones anteriores</a>
       <p class="disclaimer">Resúmenes generados con IA · enlace a la fuente original · no es asesoramiento financiero</p>
     </footer>`;

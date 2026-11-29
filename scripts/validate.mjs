@@ -83,8 +83,15 @@ for (const f of files) {
     if (ed.date !== date) out.push(`date "${ed.date}" no coincide con el nombre del archivo`);
     if (!validDate(ed.date)) out.push(`date "${ed.date}" no es una fecha real`);
     const day = new Date(`${ed.date}T12:00:00Z`).getUTCDay();
-    if (day === 0 || day === 6) warnings.push(`${rel}: es fin de semana`);
-    if (ed.is_monday_weekend_recap !== (day === 1)) out.push('is_monday_weekend_recap debe ser true los lunes y false el resto de días');
+    // Hasta el 27-11-2026 no había ediciones en fin de semana y los lunes llevaban
+    // resumen del fin de semana. Desde el 28-11-2026 hay edición todos los días y
+    // ninguna lleva ese resumen.
+    if (ed.date < '2026-11-28') {
+      if (day === 0 || day === 6) warnings.push(`${rel}: es fin de semana`);
+      if (ed.is_monday_weekend_recap !== (day === 1)) out.push('is_monday_weekend_recap debe ser true los lunes y false el resto de días');
+    } else if (ed.is_monday_weekend_recap !== false) {
+      out.push('is_monday_weekend_recap debe ser false: hay edición todos los días y ya no se hace resumen del fin de semana');
+    }
     const ids = [...ed.opportunities, ...ed.stories].map((x) => x.id);
     const dup = ids.filter((id, i) => ids.indexOf(id) !== i);
     if (dup.length) out.push(`ids repetidos: ${[...new Set(dup)].join(', ')}`);
