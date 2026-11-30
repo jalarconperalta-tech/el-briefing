@@ -1,0 +1,301 @@
+{
+  "date": "2026-11-30",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El PP gana el 29N con 134 escaños y suma 186 con los 52 de Vox, mayoría absoluta; el PSOE cae a 116.",
+    "Feijóo abre la negociación con Vox para gobernar desde el 23 de diciembre y Sánchez promete oposición sin aclarar su futuro.",
+    "En Aragón gana el PP con 6 de 13 escaños y el Ibex asimila el cambio cerca de máximos.",
+    "Para ti: mañana hay subasta de Letras del Tesoro a 6 y 12 meses, una opción de ahorro de bajo riesgo a vigilar."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 1 dic",
+      "title": "Letras del Tesoro a 6 y 12 meses: subasta el 1 de diciembre",
+      "fit": "Encaja con quien prioriza ahorro de bajo riesgo a corto plazo, por ejemplo para una entrada de vivienda en pocos años.",
+      "detail": "El Tesoro subasta Letras a 6 y 12 meses el 1 de diciembre, con emisión el 4; las de 3 y 9 meses van el 9 de diciembre. En la subasta de 3 y 9 meses del 10 de noviembre, el tipo marginal fue 2,665 % y 2,946 %.",
+      "action": "Consultar el calendario oficial y comparar el tipo resultante con depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        {
+          "name": "Banco de España · Letras 6 y 12 meses, diciembre 2026",
+          "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/mercadeuda/subastas/LETRAS6y12meses202612.pdf"
+        },
+        {
+          "name": "Banco de España · Calendario de subastas de Letras 2026",
+          "url": "https://www.bde.es/f/webbe/INF/MenuVertical/MercadoDeDeudaPublica/ProximasSubastas/Ficheros/Calendario_Letras_Web_2026.pdf"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El PP gana el 29N con 134 escaños y suma mayoría absoluta con los 52 de Vox; el PSOE cae a 116",
+      "dek": "La derecha reúne 186 diputados, diez por encima de la mayoría absoluta, y el Frente Amplio se queda en 13.",
+      "read_minutes": 1,
+      "what": [
+        "El PP obtiene 134 escaños y Vox 52, 19 más que en 2023: juntos suman 186 sobre los 176 necesarios.",
+        "El PSOE pierde cinco escaños y queda segunda fuerza con 116; el Frente Amplio logra 13 y Podemos se queda sin representación propia.",
+        "PP y Vox también mantienen la mayoría en el Senado, según El País."
+      ],
+      "why": "El resultado abre la posibilidad de un Gobierno de PP con apoyo de Vox y cierra el ciclo del actual Ejecutivo; las políticas de vivienda, impuestos y pensiones dependerán del acuerdo entre ambos. Qué significa para ti: es probable que los cambios en vivienda, IRPF y ayudas lleguen tras la investidura, no antes del invierno; conviene seguir los pactos para saber qué ayudas se mantienen.",
+      "views": [
+        {
+          "label": "Desde el PP y Vox",
+          "text": "Presentan el resultado como un mandato de cambio: Feijóo promete gobernar con \"gestión, seriedad y trabajo\" y Abascal lo describe como misión cumplida."
+        },
+        {
+          "label": "Desde el PSOE y la izquierda",
+          "text": "Subrayan que el PSOE conserva un suelo electoral que impide hablar de derrota total y anuncian una oposición firme, mientras el Frente Amplio admite el mal resultado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-gana-elecciones-suma-mayoria-absoluta-vox-psoe-retrocede-izquierda-estatal-desploma-20261129225713.html"
+        },
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html"
+        },
+        {
+          "name": "El País · Senado",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-pp-y-vox-mantienen-el-control-del-senado.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · Gobierno",
+      "title": "Feijóo abre la negociación con Vox para gobernar a partir del 23 de diciembre",
+      "dek": "El PP gana pero necesita los votos de Vox, que reclama su parte del mérito y advierte de \"consecuencias\" a Sánchez.",
+      "read_minutes": 1,
+      "what": [
+        "Feijóo asegura que buscará gobernar \"para todos\" y felicita a Abascal por ser quien más sube en diputados.",
+        "Según Expansión, solo necesitará los votos de Vox para gobernar a partir del 23 de diciembre.",
+        "Abascal avisa a Feijóo de que solo el crecimiento de Vox ha hecho posible la mayoría de la derecha."
+      ],
+      "why": "La forma del pacto —apoyo en la investidura o coalición— determinará qué prioridades de Vox, como la \"prioridad nacional\" en vivienda, entran en el programa de Gobierno.",
+      "views": [
+        {
+          "label": "Desde el PP",
+          "text": "Feijóo habla de cerrar heridas y de un Gobierno de gestión, y no concreta qué cede a Vox."
+        },
+        {
+          "label": "Desde Vox",
+          "text": "Abascal atribuye a su partido la salida de Sánchez y sitúa en la agenda de la negociación sus prioridades, entre ellas la \"prioridad nacional\"."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-cobra-revancha-contra-sanchez-segundo-asalto-necesitara-vox-gobernar-20261129234337.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/feijoo-da-pistoletazo-salida-negociacion-vox-formar-gobierno.html"
+        },
+        {
+          "name": "Europa Press · Abascal",
+          "url": "https://www.europapress.es/nacional/noticia-abascal-escrutinio-29n-mision-cumplida-va-20261129233907.html"
+        },
+        {
+          "name": "El País · Abascal",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · PSOE",
+      "title": "Sánchez admite la derrota sin aclarar su futuro y promete una oposición dura: \"No vamos a dejarles pasar ni una\"",
+      "dek": "El PSOE se queda cerca del 29 % de los votos y el Frente Amplio pierde más de la mitad de los escaños de Sumar en 2023.",
+      "read_minutes": 1,
+      "what": [
+        "Sánchez reconoce que el bloque progresista no ha sido \"suficientemente fuerte\" y no dice si dejará el liderazgo.",
+        "El PSOE solo gana en tres comunidades: Cataluña, Euskadi y Canarias.",
+        "Ada Colau, del Frente Amplio, afirma que el voto útil del PSOE ha fracasado y pide a toda la izquierda unirse."
+      ],
+      "why": "Con el PSOE en la oposición y sin aclarar su liderazgo, la izquierda entra en una etapa de reorganización que condicionará su capacidad de frenar medidas del nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Desde el PSOE",
+          "text": "Sánchez llama a sus votantes a resistir con \"esperanza\" y anuncia una oposición firme desde el primer día."
+        },
+        {
+          "label": "Desde el Frente Amplio",
+          "text": "Colau critica la estrategia socialista del voto útil y propone cooperar con el resto de la izquierda para armar una alternativa."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/sanchez-no-aclara-su-futuro-pero-marca-el-rumbo-al-psoe-no-vamos-a-dejar-pasar-ni-una.html"
+        },
+        {
+          "name": "eldiario.es",
+          "url": "https://www.eldiario.es/politica/pedro-sanchez-pierde-ocho-anos-gobierno-queda-aire-liderazgo-psoe_1_13703562.html"
+        },
+        {
+          "name": "Europa Press · Colau",
+          "url": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Política",
+      "label": "Aragón · Política",
+      "title": "El PP gana en Aragón y en las tres provincias con 6 de 13 escaños, uno menos que en 2023; PP y Vox suman 8",
+      "dek": "El PSOE mantiene 4 diputados, Vox consigue 2 y el Frente Amplio con CHA retiene 1.",
+      "read_minutes": 1,
+      "what": [
+        "El PP gana en Huesca, Teruel y Zaragoza; Vox sube de 104.463 a 174.859 votos.",
+        "En Zaragoza capital, el PSOE solo conserva mayoría en Las Fuentes y Torrero, según Heraldo de Aragón.",
+        "La participación fue histórica y todos los partidos crecieron en votos salvo el PSOE."
+      ],
+      "why": "Aragón replica el patrón nacional: PP y Vox suman una mayoría clara, lo que refuerza al Gobierno autonómico en sus relaciones con el nuevo Ejecutivo central.",
+      "views": [
+        {
+          "label": "Desde el PP",
+          "text": "Azcón celebra el resultado y afirma que Feijóo \"será un presidente increíble\"."
+        },
+        {
+          "label": "Desde Podemos",
+          "text": "Arteaga ve con preocupación que PP y Vox sumen mayoría y lo califica de \"retroceso en derechos\"."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-pp-gana-aragon-tres-provincias-saca-13-escanos-menos-2023-20261129230637.html"
+        },
+        {
+          "name": "Europa Press Aragón · PP y Vox",
+          "url": "https://www.europapress.es/aragon/noticia-pp-vox-suman-aragon-ocho-escanos-mayoria-absoluta-feijoo-abascal-psoe-mantiene-20261130020657.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/11/30/asi-voto-zaragoza-pueblos-que-cambian-color-capital-se-tine-azul-solo-dos-barrios-son-psoe-hay-sorpaso-lista-senadores-2073205.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Mercados · España",
+      "title": "El Ibex descuenta el cambio de Gobierno cerca de máximos: eléctricas, bancos e inmobiliarias, las más favorecidas",
+      "dek": "Los analistas esperan una sesión positiva, aunque advierten de que la estadística histórica aconseja prudencia.",
+      "read_minutes": 1,
+      "what": [
+        "Cinco Días señala que el Ibex asimila los resultados cerca de sus máximos históricos.",
+        "Un Gobierno del PP con Vox apostaría por rebajas de impuestos y desregulación, con efectos positivos previstos en eléctricas, bancos e inmobiliarias.",
+        "XTB prevé una sesión favorable para el Ibex 35 este lunes."
+      ],
+      "why": "Los mercados anticipan un entorno fiscal más favorable a empresas y sector financiero, pero el efecto real dependerá del pacto de Gobierno y del margen presupuestario. Qué significa para ti: las expectativas ya están en parte en los precios; el artículo es información de mercado, no una recomendación.",
+      "views": [
+        {
+          "label": "Visión optimista",
+          "text": "Los analistas ven una combinación favorable para la bolsa española por la estabilidad política y las rebajas fiscales esperadas."
+        },
+        {
+          "label": "Visión cautelosa",
+          "text": "XTB recuerda que las estadísticas no son favorables cuando el índice parte de máximos y recomienda prudencia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/estos-son-los-valores-que-se-pueden-ver-impulsados-por-un-gobierno-del-pp-y-vox.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inversion/2026/11/30/cambio-gobierno-combinacion-favorable-mercado-espanol.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Vivienda · Regulación",
+      "title": "Bruselas alerta sobre la \"prioridad nacional\" en vivienda: complica el plan de Canarias de limitar compras a no residentes",
+      "dek": "La Comisión Europea ya ha puesto pegas a una norma similar de la Comunidad Valenciana.",
+      "read_minutes": 1,
+      "what": [
+        "Canarias aprobó en marzo un decreto que exige 12 años de padrón para acceder a una VPO.",
+        "La Comisión Europea acaba de objetar una norma parecida de la Comunidad Valenciana.",
+        "La vivienda fue uno de los ejes del choque entre izquierda y derecha en la campaña del 29N."
+      ],
+      "why": "La \"prioridad nacional\" es una de las ideas que Vox quiere llevar a la negociación de Gobierno; el encaje con el derecho europeo puede limitar su alcance. Qué significa para ti: las condiciones de acceso a vivienda protegida pueden cambiar según el territorio y el resultado de este debate jurídico.",
+      "views": [
+        {
+          "label": "Desde la izquierda",
+          "text": "Defiende más intervención pública en vivienda como respuesta a los precios."
+        },
+        {
+          "label": "Desde la derecha",
+          "text": "Defiende bajadas de impuestos y más oferta para facilitar el acceso."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/la-alerta-de-bruselas-a-la-prioridad-nacional-en-vivienda-dificulta-la-norma-de-canarias-para-limitar-las-compras-de-los-no-residentes.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-intervencion-publica-bajadas-impuestos-vivienda-eje-choque-izquierda-derecha-29n-20261129121749.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Finanzas",
+      "label": "Economía · Ahorro",
+      "title": "Las pensiones subirán un 3,5 % en 2027 y la inflación sigue erosionando el ahorro: 10.000 euros valen 7.500 una década después",
+      "dek": "La revalorización sigue al IPC; las Letras tampoco cubren la pérdida de poder adquisitivo en ese cálculo de Heraldo.",
+      "read_minutes": 1,
+      "what": [
+        "Con el IPC adelantado, las pensiones se revalorizarán un 3,5 % en 2027, y algunas, más.",
+        "Heraldo calcula que 10.000 euros en el banco equivalen a 7.500 euros diez años después.",
+        "Según ese cálculo, invertir en Letras no cubre la pérdida, mientras que un fondo indexado al S&P 500 habría llegado a 31.000 euros."
+      ],
+      "why": "La inflación pesa más sobre el ahorro inmovilizado que sobre quien cobra con revalorización automática. Qué significa para ti: el ahorro de corto plazo de bajo riesgo debe compararse con la inflación; el dato del fondo indexado es histórico y no garantiza resultados futuros.",
+      "views": [
+        {
+          "label": "Ahorro de bajo riesgo",
+          "text": "Letras y depósitos protegen el capital pero, según el cálculo de Heraldo, pierden poder adquisitivo frente al IPC."
+        },
+        {
+          "label": "Inversión a largo plazo",
+          "text": "Los fondos indexados ofrecieron mayor rentabilidad histórica, a cambio de volatilidad y sin garantía de repetirse."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/11/29/pensiones-2027-quienes-recibiran-subida-encima-ipc-espana.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/11/30/inflacion-tambien-ataca-ahorro-10-000-euros-banco-equivalen-7-500-una-decada-despues-2073064.html"
+        }
+      ]
+    }
+  ]
+}
