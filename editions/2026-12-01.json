@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-01",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Tras el 29N, el escrutinio acaba el 7 de diciembre, las Cortes se constituyen el 23 y la investidura de Feijóo llegaría probablemente en enero.",
+    "El euríbor cierra noviembre en el 3,314 %, el nivel más alto desde mediados de 2024, y el BCE mantiene la cautela con la inflación en el 4 %.",
+    "PP y Vox coinciden en derogar el decreto de vivienda, lo que afectaría a prórrogas de alquiler y al escudo antidesahucios.",
+    "Para ti: el 9 de diciembre hay subasta de Letras a 3 y 9 meses, una opción de ahorro de bajo riesgo a vigilar."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 9 dic",
+      "title": "Letras del Tesoro a 3 y 9 meses: subasta el 9 de diciembre",
+      "fit": "Encaja con quien prioriza ahorro de bajo riesgo y plazo corto, por ejemplo para una entrada de vivienda en pocos años.",
+      "detail": "Tras la subasta de hoy de Letras a 6 y 12 meses, el Tesoro celebrará el 9 de diciembre la de 3 y 9 meses, las dos últimas del año. En la anterior, del 10 de noviembre, el tipo marginal fue 2,665 % a 3 meses y 2,946 % a 9 meses.",
+      "action": "Consultar el anuncio oficial del Tesoro y comparar el tipo resultante con depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/tu-economia/llegan-ultimas-subastas-ano-adquirir-letras-tesoro-publico-fechas-cantidades-pm_1_13704432.html"
+        },
+        {
+          "name": "Crónica Económica",
+          "url": "https://cronicaeconomica.com/el-tesoro-abre-diciembre-con-letras-a-6-y-12-meses/"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Calendario tras el 29N: Cortes el 23 de diciembre e investidura de Feijóo probablemente en enero",
+      "dek": "El escrutinio termina el 7 de diciembre y las consultas del Rey no llegarían hasta enero, con un posible bloqueo si falla la primera votación.",
+      "read_minutes": 1,
+      "what": [
+        "El escrutinio general arranca el 4 de diciembre, los resultados se proclaman el 8 y Congreso y Senado se constituyen el 23 de diciembre.",
+        "El Rey convocará las consultas con los partidos en enero; si PP y Vox ya han pactado, el debate de investidura podría ser en la segunda quincena.",
+        "La primera votación exige mayoría absoluta (176); la segunda, 48 horas después, basta con más votos a favor que en contra.",
+        "Si una investidura fracasa, corre un plazo de dos meses y, sin candidato viable, se disuelven las Cortes con elecciones 47 días después."
+      ],
+      "why": "El calendario fija cuándo habrá Gobierno con plenos poderes y cuándo podrán llegar los cambios en vivienda, impuestos o ayudas. Qué significa para ti: las medidas del programa del PP y Vox no se aprobarán antes de febrero; mientras tanto siguen vigentes las normas y ayudas actuales.",
+      "views": [
+        {
+          "label": "Escenario de acuerdo previo",
+          "text": "Con PP y Vox sumando 186 escaños, la investidura saldría adelante en primera votación y el presidente podría tomar posesión a finales de enero o principios de febrero."
+        },
+        {
+          "label": "Escenario de bloqueo",
+          "text": "Si no hubiera pacto sobre el contenido del acuerdo, la investidura podría fallar y abrir un plazo de dos meses que, sin alternativa, terminaría en nuevas elecciones hacia mediados de marzo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
+        },
+        {
+          "name": "Cinco Días · El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/fechas-clave-tras-la-victoria-del-pp-el-29-n-que-pasa-a-partir-de-ahora-cuando-se-podra-formar-gobierno.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Vivienda · Alquiler",
+      "title": "Qué pasaría con el decreto de vivienda si PP y Vox lo derogan: sin prórrogas de alquiler ni escudo antidesahucios",
+      "dek": "Unos 1,8 millones de contratos podrían perder la prórroga automática; los sindicatos de inquilinos anuncian movilizaciones.",
+      "read_minutes": 1,
+      "what": [
+        "El decreto permite prorrogar hasta dos veces, con subidas limitadas al 2 %, los contratos que venzan antes del 31 de diciembre de 2028.",
+        "El escudo antidesahucios, en vigor desde el 6 de octubre, suspende los desahucios promovidos por grandes tenedores si la administración no ofrece alternativa.",
+        "El decreto también equipara alquiler de temporada y de habitaciones a la LAU y recoge una deducción en el IRPF para propietarios que alquilan por debajo del mercado.",
+        "Los programas de PP y Vox coinciden en derogar la ley de vivienda, según un análisis previo a las elecciones; la 'prioridad nacional' es el punto abierto entre ambos."
+      ],
+      "why": "La derogación afectaría a contratos y desahucios en curso, y la forma de hacerlo decidirá qué solicitudes ya presentadas conservan efectos. Qué significa para ti: quien tenga un contrato próximo a vencer o piense alquilar puede consultar cuanto antes sus opciones de prórroga; si se solicita con la norma vigente, una abogada sostiene que despliega plenos efectos, aunque lo decidirán los jueces.",
+      "views": [
+        {
+          "label": "Desde PP y Vox",
+          "text": "Defienden derogar la ley de vivienda y el decreto para aumentar la oferta de alquiler y quitar restricciones a los propietarios."
+        },
+        {
+          "label": "Desde sindicatos de inquilinos",
+          "text": "Advierten de que sin prórroga ni escudo muchos hogares quedarían a merced de subidas o del paso a alquiler de temporada, y convocan movilizaciones desde el primer día."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/11/16/derogar-ley-vivienda-pp-vox/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "title": "El euríbor cierra noviembre en el 3,314 %, su nivel más alto desde mediados de 2024",
+      "dek": "Sube unos 7,5 puntos básicos sobre octubre y casi 1,1 puntos sobre hace un año, con un encarecimiento de unos 86 a 90 euros al mes en hipotecas variables.",
+      "read_minutes": 1,
+      "what": [
+        "La media mensual del euríbor a 12 meses se sitúa en el 3,314 %, la más alta de 2026.",
+        "Para una hipoteca media que se revise ahora, la cuota sube cerca de 90 euros al mes, unos 1.075 al año, según Expansión; Cinco Días calcula 86 euros en un préstamo de 150.000 euros.",
+        "El indicador refleja las expectativas de nuevas subidas del BCE, que subió tipos en junio y septiembre."
+      ],
+      "why": "El euríbor es la referencia de la mayoría de hipotecas variables y marca el coste de financiar una compra. Qué significa para ti: un euríbor más alto reduce el importe que concede un banco con la misma cuota y encarece la hipoteca de quien compra pronto; conviene comparar tipo fijo, variable y mixto y la cuota con distintos escenarios.",
+      "views": [
+        {
+          "label": "Expectativa de más subidas",
+          "text": "Cinco Días atribuye el repunte a las perspectivas de nuevas subidas de tipos del BCE."
+        },
+        {
+          "label": "Expectativa de pausa",
+          "text": "El BCE dice no comprometerse con una senda de tipos y Expansión resume que Lagarde apela a un ajuste cauto, sin alzas superiores a 25 puntos básicos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/finanzas-00340/noticia-euribor-cierra-noviembre-3314-valor-mas-alto-julio-2024-20261130125839.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/11/30/euribor-hoy-se-despide-de-noviembre-con-la-tasa-mensual-mas-alta-desde-junio-de-2024.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-11-30/el-euribor-toca-maximos-de-2024-tras-subir-al-3314-en-noviembre.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Banca",
+      "title": "Goldman Sachs: retirar el impuesto a la banca subiría el beneficio hasta un 8 % en CaixaBank y Sabadell, pero no antes de 2028",
+      "dek": "El gravamen recauda unos 1.400 millones al año; Jefferies anticipa una revisión de su estructura más que una eliminación.",
+      "read_minutes": 1,
+      "what": [
+        "Goldman calcula que quitar el gravamen elevaría en torno a un 5 % el beneficio por acción del sector y hasta un 8 % en CaixaBank y Sabadell.",
+        "La entidad considera poco probable que desaparezca en 2027 tras su prórroga y posible en 2028 si el nuevo Ejecutivo cambia la política fiscal.",
+        "Jefferies no prevé una derogación inmediata por la consolidación fiscal, aunque sí revisar su base y alcance."
+      ],
+      "why": "La decisión afecta a la recaudación del Estado y a los resultados de los bancos, y es una pista de la política fiscal del nuevo Gobierno. Qué significa para ti: es información de mercado sobre impuestos sectoriales; no supone cambios en tu IRPF, y cualquier reforma necesitará aprobación parlamentaria.",
+      "views": [
+        {
+          "label": "Visión de Goldman",
+          "text": "Ve la supresión como posible en 2028 y favorable para el beneficio de las entidades."
+        },
+        {
+          "label": "Visión de Jefferies",
+          "text": "Espera una reforma de la estructura del impuesto, pero no su eliminación total en el corto plazo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/la-banca-espanola-elevara-su-beneficio-hasta-el-8-si-pp-y-vox-retiran-el-impuesto-al-sector.html"
+        },
+        {
+          "name": "El Boletín",
+          "url": "https://www.elboletin.com/impuesto-credito-y-caixabank-focos-de-la-banca-tras-las-elecciones/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Economía · BCE",
+      "title": "Lagarde, en su última comparecencia en la Eurocámara: crecimiento al alza, inflación del 4 % y tipos «paso a paso»",
+      "dek": "El BCE dice que la inflación subió al 4,0 % en octubre por la energía y que no se compromete con una senda de tipos antes de las proyecciones del 17 de diciembre.",
+      "read_minutes": 1,
+      "what": [
+        "La eurozona creció un 0,4 % trimestral en el tercer trimestre y el BCE espera que el crecimiento de 2026 supere su previsión de septiembre.",
+        "La inflación general subió al 4,0 % en octubre, con la energía al 21,0 %; sin energía ni alimentos, al 2,6 %.",
+        "El BCE subió tipos 25 puntos básicos en junio y septiembre y los mantuvo en octubre; decidirá reunión a reunión.",
+        "Las nuevas proyecciones del Eurosistema llegan el 17 de diciembre."
+      ],
+      "why": "La senda del BCE influye en el euríbor, las hipotecas variables y la rentabilidad de Letras y depósitos. Qué significa para ti: el próximo dato clave para hipotecas y ahorro de bajo riesgo es la reunión de diciembre; hasta entonces el escenario es de cautela.",
+      "views": [
+        {
+          "label": "Riesgo de inflación",
+          "text": "El BCE ve riesgos al alza para los precios por la energía y el coste de financiación más alto pesando sobre el crecimiento."
+        },
+        {
+          "label": "Enfoque de cautela",
+          "text": "La institución defiende una respuesta mesurada y dependiente de datos, sin fijar el ritmo de futuros cambios."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BCE",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/12/01/lagarde-despide-bruselas-apelando-ajuste-cauto-tipos.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "Zaragoza sortea viviendas de alquiler asequible en Las Fuentes, San José y Valdefierro y rehabilitará diez pisos en Zamoray-Pignatelli",
+      "dek": "Los inscritos ya aportaron la documentación en la web municipal; la rehabilitación de dos edificios suma 1,6 millones de inversión.",
+      "read_minutes": 1,
+      "what": [
+        "El Ayuntamiento sortea viviendas de alquiler asequible en tres barrios; los interesados se inscribieron en la web municipal con la documentación requerida.",
+        "Otro proyecto impulsa diez pisos de alquiler asequible en Zamoray-Pignatelli con 1,6 millones para rehabilitar dos edificios.",
+        "Uno de los inmuebles estuvo ocupado y se desalojó tras un incendio en 2022."
+      ],
+      "why": "Amplía la oferta municipal de alquiler asequible en la capital aragonesa. Qué significa para ti: las convocatorias de vivienda protegida y alquiler asequible se publican en la web municipal; conviene seguirlas y tener la documentación preparada.",
+      "views": [
+        {
+          "label": "Oferta pública",
+          "text": "El Ayuntamiento recupera edificios y adjudica por sorteo para ampliar el parque de alquiler asequible."
+        },
+        {
+          "label": "Alcance",
+          "text": "Frente a la demanda de vivienda, el proyecto de Zamoray-Pignatelli aporta diez pisos y el sorteo se limita a tres barrios."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón · sorteo",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/11/30/zaragoza-sortea-238-viviendas-alquiler-asequible-las-fuentes-san-jose-valdefierro-asi-se-hara-2073388.html"
+        },
+        {
+          "name": "Heraldo de Aragón · Zamoray-Pignatelli",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/01/impulso-diez-pisos-alquiler-asequible-zamoray-pignatelli-1-6-millones-para-rehabilitar-dos-edificios-2073532.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Finanzas",
+      "label": "Vivienda · Precios",
+      "title": "El precio de la vivienda de segunda mano sube un 11,3 % interanual en noviembre, aunque baja un 0,4 % en el mes",
+      "dek": "El dato mensual apunta a cierta moderación, mientras el precio sigue más de diez puntos por encima del de hace un año.",
+      "read_minutes": 1,
+      "what": [
+        "La vivienda de segunda mano está un 11,3 % más cara que hace un año.",
+        "Respecto a octubre, el precio bajó un 0,4 %.",
+        "Expansión publica el desglose por capitales."
+      ],
+      "why": "Con euríbor al alza y precios altos, el esfuerzo de acceso a la vivienda sigue elevado. Qué significa para ti: un descenso mensual aislado no marca tendencia; conviene seguir varios meses el precio de la zona de interés y comparar con el coste de la hipoteca.",
+      "views": [
+        {
+          "label": "Lectura de moderación",
+          "text": "La caída mensual del 0,4 % sugiere que el ritmo de subida se frena."
+        },
+        {
+          "label": "Lectura de tensión",
+          "text": "El avance interanual del 11,3 % mantiene el esfuerzo de compra elevado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/11/30/precio-vivienda-sube-11-3-noviembre-asi-capitales.html"
+        },
+        {
+          "name": "Capital",
+          "url": "https://capital.es/economia/el-precio-de-la-vivienda-de-segunda-mano-sube-un-113-interanual-en-noviembre/239366"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "El BCE avisa a Italia de que la subida de impuestos a la banca en su presupuesto de 2027 puede frenar el crédito",
+      "dek": "El dictamen, solicitado el 18 de noviembre, cuestiona el aumento de la tasa sobre transacciones financieras y el recargo del IRES.",
+      "read_minutes": 1,
+      "what": [
+        "El BCE advierte de que el coste combinado de las medidas podría llevar a los bancos a endurecer la financiación a hogares y empresas.",
+        "Entre ellas figuran duplicar la tasa sobre transacciones financieras hasta el 0,8 % y subir el recargo del IRES al 6,5 % en 2027-28.",
+        "También objeta aplazar diez años el último pago del crédito fiscal del Superbonus.",
+        "El Gobierno italiano afirma que el dictamen está en parte superado por la negociación."
+      ],
+      "why": "Muestra la tensión entre la política fiscal italiana y la estabilidad del sector bancario, relevante para quien siga el mercado financiero de Italia. Qué significa para ti: es un dato de contexto sobre el sistema financiero italiano si se valora trabajar allí.",
+      "views": [
+        {
+          "label": "Desde el BCE",
+          "text": "Pide evaluar los riesgos para la estabilidad financiera y separar cualquier gravamen extraordinario de las necesidades generales del presupuesto."
+        },
+        {
+          "label": "Desde el Gobierno italiano",
+          "text": "Sostiene que el dictamen está en parte superado por los cambios en negociación, entre ellos la revisión de las reglas de los créditos fiscales."
+        }
+      ],
+      "sources": [
+        {
+          "name": "IUX24",
+          "url": "https://www.iux24.com/news/ecb-warns-italy-that-bank-tax-hikes-risk-tightening-lending-and-hurting-investor-confidence-20261130/"
+        },
+        {
+          "name": "World Today Journal",
+          "url": "https://world-today-journal.com/ecb-warns-italys-2027-budget-tax-measures-could-curb-bank-lending/"
+        }
+      ]
+    }
+  ]
+}
