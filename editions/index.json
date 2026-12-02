@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "stories": 9,
+      "opportunities": 1,
+      "headlines": [
+        "Sánchez deja la secretaría general del PSOE: el Comité Federal del sábado 5 nombrará una gestora",
+        "Feijóo promete un Gobierno «estable» y el PP presiona a Vox para que decida si entra en el Ejecutivo",
+        "Las propuestas económicas de PP y Vox: coinciden en bajar impuestos y derogar la ley de vivienda, pero difieren en el IVA y el alcance"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "stories": 8,
       "opportunities": 1,

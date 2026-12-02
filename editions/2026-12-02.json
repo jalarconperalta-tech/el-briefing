@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-02",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Sánchez deja la secretaría general del PSOE y el Comité Federal del sábado 5 nombrará una gestora; Feijóo promete un Gobierno estable mientras se decide si Vox entra en él.",
+    "Bruselas lanza una plataforma para movilizar unos 100.000 millones al año en vivienda asequible, y el IRPF permite a propietarios que rebajen el alquiler más de un 5 % reducir el 100 % del rendimiento.",
+    "La inflación de la eurozona baja al 3,7 % en noviembre antes de la reunión del BCE del 17 de diciembre, y los autónomos podrán deducir hasta 3.000 euros y liquidar el IVA al año desde 2027.",
+    "Para ti: la subasta de Letras a 12 meses cerró en el 3,07 % medio, máximo desde julio de 2024, y el 9 de diciembre toca la de 3 y 9 meses."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 9 dic",
+      "title": "Letras del Tesoro: la de 12 meses sube al 3,07 % y el 9 de diciembre se subastan las de 3 y 9 meses",
+      "fit": "Encaja con quien prioriza ahorro de bajo riesgo y plazo corto, por ejemplo para reunir la entrada de una vivienda en un par de años.",
+      "detail": "En la subasta del 1 de diciembre el Tesoro adjudicó unos 5.795 millones: las Letras a 12 meses salieron al 3,071 % de tipo medio (3,096 % marginal), el nivel más alto desde julio de 2024, y las de 6 meses al 2,892 %. La próxima subasta, de Letras a 3 y 9 meses, es el 9 de diciembre.",
+      "action": "Consultar el calendario y las condiciones en la web del Tesoro y comparar la rentabilidad neta con depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        {
+          "name": "elEconomista",
+          "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14032617/12/26/las-letras-del-tesoro-a-12-meses-suben-al-307-en-subasta-el-interes-mas-alto-desde-julio-de-2024.html"
+        },
+        {
+          "name": "Press Digital",
+          "url": "https://www.pressdigital.es/articulo/economia/2026-12-01/6116173-tesoro-adjudica-5795-millones-letras-eleva-rentabilidad-maximos-anos"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Sánchez deja la secretaría general del PSOE: el Comité Federal del sábado 5 nombrará una gestora",
+      "dek": "El relevo definitivo no está fijado: hay quien quiere elegir líder en febrero y quien prefiere el verano.",
+      "read_minutes": 1,
+      "what": [
+        "Sánchez anunció su dimisión como secretario general tras la derrota del 29N (116 escaños) y sigue como presidente en funciones.",
+        "El Comité Federal está previsto para el sábado 5 de diciembre para aprobar una gestora; los estatutos fijan 90 días de plazo, ampliables.",
+        "La gestora marcará la ruta hacia un congreso extraordinario; según los medios, hay debate entre elegir al nuevo líder en febrero o en verano.",
+        "Pilar Alegría, secretaria general del PSOE Aragón, dijo que está donde quiere estar, en Aragón, al ser preguntada por el relevo."
+      ],
+      "why": "El PSOE definirá su liderazgo mientras el PP negocia la investidura, lo que condiciona la oposición en la próxima legislatura. Qué significa para ti: no hay cambios inmediatos en normas ni ayudas; el calendario que importa a efectos prácticos es el de la investidura y los primeros decretos del nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Quienes quieren un relevo rápido",
+          "text": "Los sectores afines a Sánchez presionan, según Artículo 14, para cerrar el proceso cuanto antes y evitar un debate prolongado entre críticos."
+        },
+        {
+          "label": "Quienes prefieren más tiempo",
+          "text": "Otras voces abogan por una gestora con recorrido y un congreso en verano para abrir un debate interno sobre el rumbo del partido."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/pedro-sanchez-deja-secretaria-general-psoe-elecciones-29n-2026/20261130114529148364.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/los-sanchistas-presionan-para-un-relevo-rapido-en-el-psoe-y-frenar-a-los-criticos-20261202.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-alegria-relevo-sanchez-psoe-yo-estoy-donde-quiero-estar-aqui-aragon-20261201203756.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Feijóo promete un Gobierno «estable» y el PP presiona a Vox para que decida si entra en el Ejecutivo",
+      "dek": "Azcón sostiene que Vox debe decidir y que sería «difícil de explicar» apoyar al PP en las autonomías pero no en La Moncloa.",
+      "read_minutes": 1,
+      "what": [
+        "Feijóo se comprometió a formar un Gobierno estable a la altura de España tras el 29N.",
+        "El presidente de Aragón, Jorge Azcón, afirmó que Feijóo será presidente con o sin Vox y que Vox debe aclarar si quiere ministerios.",
+        "Mañueco, presidente de Castilla y León, prioriza un pacto sólido y rápido y dice que sobre Vox «lo sabrá Abascal».",
+        "El pacto PP-Vox de 2023 en varias comunidades no llegó al año de vida, y los acuerdos autonómicos incluyeron la «prioridad nacional», que puede complicar un acuerdo estatal."
+      ],
+      "why": "De la forma del acuerdo dependerá la estabilidad parlamentaria y qué medidas, como las de vivienda o impuestos, salen primero. Qué significa para ti: un Gobierno en coalición o con apoyo externo cambia el ritmo de derogaciones y rebajas fiscales; no esperes cambios en las normas actuales antes de la investidura.",
+      "views": [
+        {
+          "label": "Desde el PP",
+          "text": "Defiende un Gobierno estable y rápido y traslada a Vox la responsabilidad de decidir si entra, con o sin ministerios."
+        },
+        {
+          "label": "Desde la lectura crítica de los precedentes",
+          "text": "Recuerda que el pacto de 2023 se rompió en menos de un año y que la «prioridad nacional» es un punto abierto entre ambos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Última Hora",
+          "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/12/01/2761541/feijoo-compromete-lograr-gobierno-estable-este-altura-espana.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/azcon-traslada-vox-peso-entrar-gobierno-dificil-explicar-apoye-pp-aragon-no-espana_1_13708023.html"
+        },
+        {
+          "name": "ABC Color",
+          "url": "https://www.abc.com.py/internacionales/2026/12/01/los-barones-populares-apuestan-por-formar-gobierno-pronto-con-o-sin-vox-dentro/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Las propuestas económicas de PP y Vox: coinciden en bajar impuestos y derogar la ley de vivienda, pero difieren en el IVA y el alcance",
+      "dek": "El PP plantea un IVA del 4 % en la primera vivienda nueva para menores de 40 años; Vox, un tipo del 0 % para la primera vivienda habitual.",
+      "read_minutes": 1,
+      "what": [
+        "Ambos partidos proponen derogar la ley de vivienda, eliminar los topes al alquiler y acelerar suelo y licencias.",
+        "El PP propone rebajas selectivas y sustituir los topes por incentivos fiscales en el IRPF para quienes moderen las rentas; Vox, una rebaja general de IRPF, IVA y Sociedades.",
+        "En una vivienda de 250.000 euros, el ahorro sería de unos 15.000 euros con el 4 % del PP y de unos 25.000 con el 0 % de Vox, según una de las comparativas.",
+        "Los desalojos serían en 48 horas según el PP y en 24 según Vox; Vox añade la «prioridad nacional» en el acceso a la vivienda."
+      ],
+      "why": "Son propuestas electorales, no normas aprobadas: deberán pasar por el Congreso y su alcance dependerá del pacto de gobierno. Qué significa para ti: si compras vivienda nueva en los próximos meses, conviene conocer el IVA y los incentivos que se debaten, pero hoy siguen vigentes las condiciones actuales.",
+      "views": [
+        {
+          "label": "Propuesta del PP",
+          "text": "Rebajas fiscales selectivas, IVA del 4 % para primera vivienda nueva de menores de 40 años y un millón de viviendas."
+        },
+        {
+          "label": "Propuesta de Vox",
+          "text": "Rebaja general de impuestos, IVA del 0 % en la primera vivienda habitual y prioridad nacional en el acceso."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Diario de Santiago",
+          "url": "https://www.diariodesantiago.es/espana/rebajas-fiscales-vivienda-y-pensiones-las-propuestas-economicas-de-pp-y-vox/"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/11/21/programas-economicos-pp-vox-29n-3472144"
+        },
+        {
+          "name": "El Español",
+          "url": "https://elespanol.com/invertia/observatorios/vivienda/20261201/pp-vox-desmontaran-politica-vivienda-sanchez-gran-pretexto-convocar-elecciones/1003744477884_0.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · Alquiler",
+      "title": "Los propietarios que rebajen el alquiler más de un 5 % pueden reducir el 100 % del rendimiento en el IRPF",
+      "dek": "La medida solo cubre contratos de vivienda habitual y no vale compensar la bajada con subidas en otros conceptos.",
+      "read_minutes": 1,
+      "what": [
+        "El Real Decreto-ley 29/2026, publicado en el BOE el 7 de octubre, permite reducir hasta el 100 % del rendimiento si la renta baja más de un 5 % al renovar, tras la actualización anual.",
+        "Quedan fuera los alquileres turísticos y de temporada.",
+        "Quienes suban la renta verían menor la reducción habitual (hasta un 40-15 %, según una fuente, frente al 50 % general).",
+        "La prensa discrepa en el día exacto de aplicación (1 o 2 de diciembre), por lo que conviene consultar el texto del BOE."
+      ],
+      "why": "El incentivo fiscal sustituye en parte a los topes y puede influir en las rentas de los nuevos contratos. Qué significa para ti: si alquilas para vivir, puedes plantear la rebaja en la renovación; si piensas comprar para alquilar, es una variable de rentabilidad fiscal.",
+      "views": [
+        {
+          "label": "Desde los propietarios",
+          "text": "Valoran el incentivo, pero piden seguridad jurídica y condiciones claras sobre qué cuenta como rebaja."
+        },
+        {
+          "label": "Desde los inquilinos",
+          "text": "Esperan que la medida modere los precios, aunque advierten de que no es automática y depende de cada propietario."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/01/es-oficial-desde-este-martes-cambian-las-bajas-medicas-y-se-bonifica-el-100-del-irpf-a-los-propietarios-que-bajen-el-alquiler/"
+        },
+        {
+          "name": "El Confidencial Digital",
+          "url": "https://www.elconfidencialdigital.com/articulo/legal/propietarios-que-rebajen-alquiler-mas-5-reducen-irpf/202610260904471496674.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Vivienda · Europa",
+      "title": "Bruselas lanza una plataforma para movilizar unos 100.000 millones al año en vivienda asequible",
+      "dek": "No es un fondo nuevo: conectará promotores y financiadores a través de centros nacionales y regionales.",
+      "read_minutes": 1,
+      "what": [
+        "La Comisión presentó el 1 de diciembre la Plataforma Paneuropea de Inversión para la Vivienda Asequible y Sostenible.",
+        "La UE necesita construir 650.000 viviendas adicionales al año; Teresa Ribera estimó una necesidad de unos 150.000 millones anuales.",
+        "Participan la Comisión, el BEI y bancos de desarrollo nacionales como el ICO, junto con inversores privados.",
+        "El BEI prevé 6.000 millones para proyectos residenciales y hasta 300.000 millones adicionales entre 2028 y 2034."
+      ],
+      "why": "Muestra que el déficit de vivienda se aborda ya a escala europea, aunque con financiación mayoritariamente por movilizar. Qué significa para ti: no hay efecto inmediato en precios ni hipotecas; es un indicador de más oferta de vivienda asequible a medio plazo.",
+      "views": [
+        {
+          "label": "Desde la Comisión",
+          "text": "Sostiene que la financiación pública no basta y que hay que atraer capital privado con una plataforma común."
+        },
+        {
+          "label": "Desde la cautela del sector",
+          "text": "Señala que se trata de una plataforma y no de un fondo con dinero nuevo, por lo que su efecto dependerá de cuánta inversión se movilice."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Forbes España",
+          "url": "https://forbes.es/ultima-hora/1078079/bruselas-preve-movilizar-100-000-millones-de-euros-anuales-para-financiar-vivienda-asequible/"
+        },
+        {
+          "name": "El Boletín",
+          "url": "https://www.elboletin.com/bruselas-lanza-una-plataforma-de-inversion-para-movilizar-100-000-millones-al-ano-en-vivienda/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Autónomos",
+      "title": "Autónomos: deducción de hasta 3.000 euros en el IRPF, IVA anual voluntario y menos pagos fraccionados desde 2027",
+      "dek": "El real decreto-ley también aplaza Verifactu hasta octubre de 2028.",
+      "read_minutes": 1,
+      "what": [
+        "La deducción por gastos de difícil justificación pasa del 5 al 10 % con un tope de 3.000 euros, frente a los 2.000 actuales.",
+        "Desde el 1 de enero de 2027, quienes facturen hasta 85.000 euros podrán optar por declarar el IVA una vez al año, con tres pagos a cuenta en abril, julio y octubre.",
+        "Con cifra de negocios inferior a 85.000 euros y cuota diferencial negativa, no habría pagos fraccionados del IRPF.",
+        "El plazo para adaptar los sistemas de facturación a Verifactu se amplía hasta octubre de 2028."
+      ],
+      "why": "Reduce la carga administrativa y de liquidez de los autónomos pequeños. Qué significa para ti: es material útil para un proyecto de divulgación fiscal; los 3.000 euros son un máximo de gasto deducible, no una devolución, y el BOE concretará plazos y opción.",
+      "views": [
+        {
+          "label": "Desde el Gobierno",
+          "text": "Presenta las medidas como una simplificación y una rebaja para el trabajador autónomo."
+        },
+        {
+          "label": "Desde la cautela técnica",
+          "text": "Los asesores recuerdan que el efecto depende de cada caso y que faltan por concretar fechas y plazos de opción."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/economia/medidas-fiscales-autonomos-2027-irpf-declaracion-anual-iva-verifactu-2028/20261125140240147947.html"
+        },
+        {
+          "name": "Infocop",
+          "url": "https://www.infocop.es/entran-en-vigor-las-nuevas-rebajas-fiscales-para-los-autonomos-y-el-aplazamiento-de-verifactu-hasta-octubre-de-2028/"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "Zaragoza asigna por sorteo las 283 viviendas de alquiler asequible de Las Fuentes, San José y Valdefierro",
+      "dek": "La promotora ha validado 3.231 solicitudes y las llaves se entregarán en enero, tras comprobar los requisitos de los adjudicatarios.",
+      "read_minutes": 1,
+      "what": [
+        "El sorteo ha asignado las 283 viviendas en tres barrios de Zaragoza.",
+        "La promotora Brial validó un total de 3.231 solicitudes.",
+        "Ahora se revisa si los afortunados cumplen todos los requisitos; las llaves se entregarían en enero."
+      ],
+      "why": "Muestra la demanda frente a la oferta de alquiler asequible en la capital aragonesa: unas once solicitudes por vivienda. Qué significa para ti: las convocatorias se publican en la web municipal; conviene seguirlas y tener la documentación lista.",
+      "views": [
+        {
+          "label": "Oferta pública",
+          "text": "El Ayuntamiento amplía el parque de alquiler asequible y adjudica por sorteo."
+        },
+        {
+          "label": "Alcance",
+          "text": "La proporción de solicitudes sobre viviendas indica que la oferta sigue por debajo de la demanda."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón · asignación",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/01/zaragoza-asigna-sorteo-283-viviendas-alquiler-asequible-las-fuentes-san-jose-valdefierro-2073678.html"
+        },
+        {
+          "name": "Heraldo de Aragón · sorteo",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/11/30/zaragoza-sortea-238-viviendas-alquiler-asequible-las-fuentes-san-jose-valdefierro-asi-se-hara-2073388.html"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Finanzas",
+      "label": "Economía · BCE",
+      "title": "La inflación de la eurozona baja al 3,7 % en noviembre y el BCE decide el 17 de diciembre",
+      "dek": "La energía modera su subida del 21 % al 18,1 % y la subyacente baja al 2,4 %.",
+      "read_minutes": 1,
+      "what": [
+        "Eurostat estima una inflación del 3,7 %, tres décimas menos que en octubre y primera bajada en cuatro meses.",
+        "La inflación subyacente baja al 2,4 % desde el 2,6 %; los servicios, al 3,1 %.",
+        "En España la tasa armonizada baja al 4,1 % desde el 4,9 %; Italia marca el 5,6 %.",
+        "El BCE decidirá el 17 de diciembre si vuelve a subir los tipos."
+      ],
+      "why": "Un dato menor alimenta la expectativa de que el BCE no suba más, pero sigue lejos del objetivo del 2 %. Qué significa para ti: afecta al euríbor y a la rentabilidad de Letras y depósitos; la reunión del 17 de diciembre es la fecha clave para hipotecas variables.",
+      "views": [
+        {
+          "label": "Lectura de alivio",
+          "text": "La caída de la energía y de la subyacente sugiere que la inflación empieza a ceder."
+        },
+        {
+          "label": "Lectura de cautela",
+          "text": "El dato sigue muy por encima del objetivo y el BCE no se compromete con una senda de tipos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Español · Invertia",
+          "url": "https://www.elespanol.com/invertia/economia/20261201/inflacion-eurozona-modero-noviembre/1003744478997_0.html"
+        },
+        {
+          "name": "Infobae · EFE",
+          "url": "https://www.infobae.com/america/agencias/2026/12/01/la-inflacion-bajo-tres-decimas-en-noviembre-en-la-eurozona-hasta-el-37/"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "Meloni reúne en Roma a Le Pen y Abascal en el festival Atreju de Fratelli d'Italia",
+      "dek": "El festival se celebra en el Circo Máximo del 4 al 13 de diciembre; Abascal está previsto el día 12.",
+      "read_minutes": 1,
+      "what": [
+        "Marine Le Pen participará el 6 de diciembre y Santiago Abascal el 12, según el programa anunciado.",
+        "Meloni intervendrá el 5 de diciembre a las 18:00 y no cerrará el evento por un viaje oficial a EE. UU.",
+        "Entre los invitados de la oposición hay líderes del campo opositor; Elly Schlein no asistiría."
+      ],
+      "why": "Une al partido de Meloni con la derecha que gana en España, en plena negociación PP-Vox. Qué significa para ti: es contexto político sobre Italia y sus alianzas europeas, útil si valoras trabajar allí; no cambia normas ni ayudas.",
+      "views": [
+        {
+          "label": "Desde Fratelli d'Italia",
+          "text": "Presenta el festival como un foro de debate abierto a la derecha europea y a la oposición."
+        },
+        {
+          "label": "Desde la oposición italiana",
+          "text": "El Partido Demócrata de Schlein no asistiría, como en ediciones anteriores, aunque hay líderes opositores invitados."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/01/le-pen-and-abascal-to-take-part-in-meloni-partys-atreju-festival_df2f483b-ce28-4a0b-a0c8-4943fd97c968.html"
+        },
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/politics-en/2026/12/01/atreju-abascal-and-le-pen-to-be-guests-at-the-fdi-event/"
+        }
+      ]
+    }
+  ]
+}
