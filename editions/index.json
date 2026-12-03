@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "stories": 6,
+      "opportunities": 0,
+      "headlines": [
+        "La UCO atribuye a Sánchez un «papel relevante» en el caso Leire Díez y pide autorización para investigarlo; él lo niega",
+        "PP y Vox negocian el Gobierno: el debate gira en torno a si Vox entra y con qué carteras",
+        "El Constitucional prohíbe que Hacienda cobre intereses de demora cuando el retraso se debe a sus propios defectos formales"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "stories": 9,
       "opportunities": 1,

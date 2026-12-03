@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-03",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "La UCO señala un «papel relevante» de Sánchez en el caso Leire Díez y pide autorización para investigarlo; él lo niega. En paralelo, el PP y Vox negocian si el segundo entra en el Gobierno.",
+    "El Constitucional declara inconstitucional que Hacienda cobre intereses de demora cuando el retraso nace de sus propios defectos formales.",
+    "El mercado del alquiler se prepara para la derogación del decreto de vivienda, aunque los cambios no serán inmediatos, y el economista jefe del BCE apoya subir tipos el 17 de diciembre.",
+    "Zaragoza presenta un presupuesto de más de 1.100 millones para 2027 con la 'prioridad nacional' de Vox en el debate."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La UCO atribuye a Sánchez un «papel relevante» en el caso Leire Díez y pide autorización para investigarlo; él lo niega",
+      "dek": "Al ser aforado ante el Supremo, la Guardia Civil necesita autorización para investigar su relación con la presunta trama.",
+      "read_minutes": 1,
+      "what": [
+        "Un informe de la UCO sostiene que Sánchez habría tenido un papel relevante y de responsabilidad en la presunta trama del caso Leire Díez.",
+        "La unidad pide autorización para investigar esa relación, porque el presidente en funciones está aforado ante el Supremo.",
+        "Sánchez ha negado su implicación y ha dicho que «la verdad se impone siempre»."
+      ],
+      "why": "El informe llega mientras el PSOE decide su relevo interno y el PP negocia la investidura. De momento es una petición de la UCO: la decisión corresponde a la vía judicial. Qué significa para ti: no cambia ninguna norma ni ayuda vigente; afecta al clima político de la formación del Gobierno.",
+      "views": [
+        {
+          "label": "Lo que sostiene la UCO",
+          "text": "Su informe atribuye al presidente en funciones un papel relevante y de responsabilidad en la presunta trama y solicita autorización para investigar su relación con ella."
+        },
+        {
+          "label": "Lo que responde Sánchez",
+          "text": "Niega cualquier implicación en el caso y afirma que la verdad acabará imponiéndose, sin aportar detalles sobre el contenido del informe."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-uco-apunta-sanchez-tuvo-papel-relevante-responsabilidad-caso-leire-diez-20261202140142.html"
+        },
+        {
+          "name": "Europa Press (respuesta de Sánchez)",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-niega-implicacion-caso-leire-senalamiento-uco-20261202195017.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox negocian el Gobierno: el debate gira en torno a si Vox entra y con qué carteras",
+      "dek": "Los medios repasan lo que dejaron los pactos autonómicos anteriores y las dudas que persisten, por ejemplo en Defensa.",
+      "read_minutes": 1,
+      "what": [
+        "El País señala que el PP ha acercado su discurso al de Vox, aunque persisten suspicacias entre ambos.",
+        "Los acuerdos previos entre los dos partidos dejan lecciones sobre el reparto de carteras y hasta dónde tensar la negociación.",
+        "El Confidencial plantea las dudas que abriría un Gobierno PP-Vox en materia de Defensa y política exterior."
+      ],
+      "why": "La fórmula (coalición o apoyo externo) condiciona la estabilidad parlamentaria y el orden de las primeras medidas. Qué significa para ti: hasta que haya investidura no cambian las normas vigentes de vivienda o impuestos; conviene seguir el calendario de negociación.",
+      "views": [
+        {
+          "label": "Lectura de El País",
+          "text": "Presenta la entrada de Vox como una opción con ventajas para el PP, al haber acercado discurso, pero con suspicacias y lecciones de pactos anteriores sobre carteras."
+        },
+        {
+          "label": "Lectura de El Confidencial",
+          "text": "Subraya las dudas que plantearía un Gobierno de coalición en áreas sensibles como la Defensa, donde las posiciones de ambos partidos no coinciden del todo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/las-claves-de-la-negociacion-entre-el-pp-y-vox-por-que-a-feijoo-le-interesa-tener-a-abascal-dentro-del-gobierno.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-03/las-dudas-defensa-espana-gobierno-pp-vox_4477040/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "El Constitucional prohíbe que Hacienda cobre intereses de demora cuando el retraso se debe a sus propios defectos formales",
+      "dek": "La sentencia, aprobada por unanimidad, se refiere a liquidaciones anuladas que obligan a Hacienda a dictar una nueva.",
+      "read_minutes": 1,
+      "what": [
+        "El Pleno del TC declara inconstitucional exigir intereses de demora cuando un defecto formal de la propia Administración obliga a una nueva liquidación que alarga los plazos.",
+        "La sentencia se aprobó por unanimidad.",
+        "El tribunal considera que esa práctica penaliza a quien recurre una liquidación contraria a derecho."
+      ],
+      "why": "Fija un criterio para contribuyentes con liquidaciones anuladas por defectos de forma. Qué significa para ti: si recibes una liquidación reiterada tras una anulación formal, conviene revisar con un asesor si los intereses reclamados son procedentes; es además un buen tema de divulgación fiscal.",
+      "views": [
+        {
+          "label": "Fundamento del tribunal",
+          "text": "Entiende que cobrar intereses por un retraso causado por errores de la Administración penaliza al contribuyente que ejerce su derecho a recurrir."
+        },
+        {
+          "label": "Impacto para la Administración",
+          "text": "Hacienda deberá ajustar la forma de liquidar tras una anulación formal y revisar los casos en que los intereses incluyan el periodo de retraso generado por el propio defecto."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/legal-00345/noticia-tc-declara-inconstitucional-hacienda-cobre-intereses-demora-propios-defectos-formales-20261202141757.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El mercado del alquiler se prepara para derogar el decreto de vivienda, pero los cambios no serán inmediatos",
+      "dek": "Expansión publica una guía para propietarios ante la esperada eliminación de los límites al precio y de las prórrogas.",
+      "read_minutes": 1,
+      "what": [
+        "El sector espera la derogación del decreto sobre alquileres y de los límites de precio de la ley de vivienda si PP y Vox aprueban su plan.",
+        "Según Expansión, los cambios no serán inmediatos: dependen de la investidura y del trámite parlamentario.",
+        "elDiario.es explicó que la derogación afectaría a las prórrogas de alquiler y al escudo antidesahucios."
+      ],
+      "why": "Propietarios e inquilinos deciden ahora sin saber qué normas regirán los contratos nuevos. Qué significa para ti: si buscas vivienda, no esperes cambios en las condiciones actuales a corto plazo; revisa las cláusulas de actualización de cualquier contrato que firmes.",
+      "views": [
+        {
+          "label": "Propietarios y mercado",
+          "text": "Prevén un cambio de reglas que flexibilice precios y duración de los contratos y se preparan con guías para adaptar sus contratos."
+        },
+        {
+          "label": "Colectivos de inquilinos",
+          "text": "Alertan, según la cobertura de elDiario.es, de que sin prórrogas ni escudo antidesahucios los inquilinos quedarían más expuestos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/03/guia-propietarios-actuar-regulacion-alquiler-dias-contados.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/afectaria-derogacion-decreto-vivienda-pp-vox-prorrogas-alquiler-escudo-antidesahucios_1_13706250.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Política",
+      "label": "Aragón · Zaragoza",
+      "title": "Zaragoza presenta un presupuesto de más de 1.100 millones para 2027, con Vox pidiendo 'prioridad nacional' en las ayudas",
+      "dek": "El proyecto crece cerca de un 6 % y prevé más de 140 millones de inversión; PSOE y ZeC lo critican.",
+      "read_minutes": 1,
+      "what": [
+        "El proyecto supera los 1.100 millones, un 5,88 % más que en 2026, con más de 140 millones de inversión y una línea de transporte público hasta Arcosur.",
+        "Vox defiende la 'prioridad nacional' como principio «irrenunciable» para acceder a ayudas y a viviendas públicas.",
+        "PSOE y ZeC cuestionan la línea hasta Arcosur porque, dicen, no tiene presupuesto ni proyecto."
+      ],
+      "why": "Define inversión y acceso a vivienda pública en la capital aragonesa. Qué significa para ti: si la 'prioridad nacional' se aplicara a las ayudas o a la vivienda pública, cambiarían los requisitos de acceso; falta la tramitación de enmiendas.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Defienden un presupuesto récord con inversión y transporte, y Vox condiciona su apoyo a la prioridad nacional y a medidas de seguridad."
+        },
+        {
+          "label": "PSOE y ZeC",
+          "text": "Critican un presupuesto más ideológico que nunca que no responde a los problemas de los vecinos y cuestionan la línea hasta Arcosur."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/02/pp-vox-detallan-presupuesto-record-1-100-millones-zaragoza-inversion-transporte-prioridad-nacional-2073890.html"
+        },
+        {
+          "name": "Heraldo de Aragón (oposición)",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/02/oposicion-carga-contra-presupuesto-zaragoza-por-ser-mas-ideologico-que-nunca-no-responder-los-problemas-los-vecinos-2074040.html"
+        },
+        {
+          "name": "Heraldo de Aragón (Vox)",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/02/exigencias-vox-presupuesto-zaragoza-espacio-para-bebes-no-nacidos-cementerio-prioridad-nacional-pistolas-taser-2074090.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Economía y BCE · Europa",
+      "title": "El economista jefe del BCE respalda subir los tipos el 17 de diciembre, con el Euríbor en el 3,32 % de media",
+      "dek": "Lagarde hablaba el 1 de diciembre de ir «paso a paso»; la media mensual del Euríbor es del 3,324 %.",
+      "read_minutes": 1,
+      "what": [
+        "Philip Lane se muestra partidario de subir los tipos en la reunión del Consejo de Gobierno del 17 de diciembre, según Expansión.",
+        "La media del Euríbor en diciembre es del 3,324 %, tras cerrar noviembre en el 3,314 %.",
+        "Lagarde pidió un ajuste cauto de tipos en su comparecencia del 1 de diciembre."
+      ],
+      "why": "Las hipotecas a tipo variable se revisan con el Euríbor, por lo que una subida de tipos presiona al alza las cuotas. Qué significa para ti: si buscas hipoteca, compara fijo y variable y vigila el 17 de diciembre y las subastas de Letras como alternativa de ahorro de bajo riesgo. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Partidarios de subir",
+          "text": "Lane apoya la subida en diciembre para frenar la inflación, que sigue por encima del objetivo."
+        },
+        {
+          "label": "Partidarios de cautela",
+          "text": "Lagarde defiende un ajuste cauto y gradual de los tipos, paso a paso, atento a los datos de crecimiento e inflación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html"
+        },
+        {
+          "name": "Expansión (Euríbor)",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/02/euribor-hoy-euribor-continua-caidas-arranque-diciembre.html"
+        },
+        {
+          "name": "Expansión (Lagarde)",
+          "url": "https://www.expansion.com/mercados/2026/12/01/lagarde-despide-bruselas-apelando-ajuste-cauto-tipos.html"
+        }
+      ]
+    }
+  ]
+}
