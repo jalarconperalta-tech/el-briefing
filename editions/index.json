@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "stories": 8,
+      "opportunities": 1,
+      "headlines": [
+        "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Dolset antes de decidir si investiga a Sánchez; Vox se querella",
+        "Feijóo y Abascal se reúnen y acuerdan un equipo negociador reducido para formar Gobierno",
+        "El Banco de España ve desacople entre precios de la vivienda y salarios, pero descarta una burbuja"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "stories": 6,
       "opportunities": 0,

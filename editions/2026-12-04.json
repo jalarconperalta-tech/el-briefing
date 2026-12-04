@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-04",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Pérez Dolset antes de decidir si investiga a Sánchez, mientras Vox se querella y Feijóo y Abascal inician contactos para formar Gobierno.",
+    "El Banco de España ve un desacople entre precios de la vivienda y salarios, pero descarta una burbuja; el Euríbor sube al 3,359 % y las hipotecas se enfrían en Zaragoza.",
+    "Hacienda endurece desde 2027 los embargos de cuentas con ingresos superiores al SMI, y Roma admite revisar el alza de impuestos a la banca tras el aviso del BCE.",
+    "Para ti: la subasta de Letras del Tesoro a 3 y 9 meses es el 9 de diciembre."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 9 dic",
+      "title": "Subasta de Letras del Tesoro a 3 y 9 meses",
+      "fit": "Encaja con quien busca dónde mantener ahorro a corto plazo con riesgo bajo.",
+      "detail": "Según el calendario del Banco de España, la subasta de Letras a 3 y 9 meses se resuelve el 9 de diciembre, con emisión el 11. Los tipos adjudicados se publican tras la subasta.",
+      "action": "Consultar el calendario oficial y la resolución de la subasta, y comparar el tipo resultante con el de depósitos y cuentas remuneradas.",
+      "sources": [
+        {
+          "name": "Banco de España · Letras del Tesoro (calendario diciembre)",
+          "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS3y9meses202612.pdf"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Anticorrupción pide al juez interrogar a Cerdán, Leire Díez y Dolset antes de decidir si investiga a Sánchez; Vox se querella",
+      "dek": "El informe de la UCO sigue marcando la agenda política tras el 29N.",
+      "read_minutes": 1,
+      "what": [
+        "La Fiscalía Anticorrupción solicita al juez Pedraz que tome declaración como investigados a Santos Cerdán, Leire Díez y Javier Pérez Dolset antes de pronunciarse sobre una eventual investigación a Sánchez.",
+        "Vox presenta una querella contra Sánchez y Bolaños y pide al Supremo que se registre Moncloa.",
+        "Dolores Delgado y Baltasar Garzón critican el informe de la UCO por incluir «juicios de valor»."
+      ],
+      "why": "Es una fase previa: la decisión sobre investigar al presidente en funciones corresponde a la vía judicial. Qué significa para ti: no cambia ninguna norma ni ayuda vigente; afecta al clima político durante la formación del nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Querella de Vox",
+          "text": "Sostiene que el informe justifica actuar contra Sánchez y Bolaños y pide medidas de investigación como el registro de dispositivos del gabinete de Presidencia."
+        },
+        {
+          "label": "Críticas al informe de la UCO",
+          "text": "Delgado y Garzón sostienen que el documento incluye juicios de valor impropios de un informe policial y cuestionan su alcance."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press (Anticorrupción)",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html"
+        },
+        {
+          "name": "Europa Press (querella de Vox)",
+          "url": "https://www.europapress.es/nacional/noticia-vox-querella-contra-sanchez-bolanos-informe-uco-pide-supremo-registre-moncloa-20261203120047.html"
+        },
+        {
+          "name": "Europa Press (Delgado y Garzón)",
+          "url": "https://www.europapress.es/nacional/noticia-delgado-garzon-critican-informe-uco-sanchez-emitir-juicios-valor-terrible-20261203215839.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Feijóo y Abascal se reúnen y acuerdan un equipo negociador reducido para formar Gobierno",
+      "dek": "Los dos partidos quieren cerrar un acuerdo cuanto antes.",
+      "read_minutes": 1,
+      "what": [
+        "Feijóo y Abascal se vieron el miércoles para empezar a negociar.",
+        "Acuerdan designar un equipo «reducido» que profundizará en los aspectos programáticos del nuevo Ejecutivo.",
+        "El Mundo reconstruye las bases que ambos líderes han sellado y los precedentes de los pactos autonómicos."
+      ],
+      "why": "La fórmula de acuerdo marcará el calendario de investidura y las primeras medidas. Qué significa para ti: hasta que haya Gobierno no cambian las normas vigentes de vivienda o impuestos; conviene seguir el calendario.",
+      "views": [
+        {
+          "label": "Lectura de Europa Press",
+          "text": "Subraya que ambas partes quieren cerrar el Gobierno lo antes posible y que el trabajo se centrará en el programa."
+        },
+        {
+          "label": "Lectura de El Mundo",
+          "text": "Se centra en el reparto de «equipos sin foco» y en cómo los precedentes autonómicos permiten anticipar el rumbo de la negociación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El Banco de España ve desacople entre precios de la vivienda y salarios, pero descarta una burbuja",
+      "dek": "BBVA Research prevé además que el déficit de vivienda siga creciendo hasta 2028.",
+      "read_minutes": 1,
+      "what": [
+        "El supervisor constata la distancia entre precios y salarios, pero no ve riesgos sistémicos descontrolados.",
+        "Apunta que el endeudamiento de los hogares es menor y que no se relajan los estándares de crédito.",
+        "BBVA Research estima solo 150.000 viviendas nuevas al año y un déficit creciente hasta 2028."
+      ],
+      "why": "Combina un diagnóstico de estabilidad financiera con otro de oferta insuficiente: los precios tienen presión, pero sin señal de crisis de crédito. Qué significa para ti: ahorrar la entrada sigue exigiendo tiempo; conviene seguir condiciones del crédito y ayudas a la compra.",
+      "views": [
+        {
+          "label": "Banco de España",
+          "text": "Reconoce el desacople entre precios y salarios pero descarta burbuja, por el menor endeudamiento y el crédito más prudente."
+        },
+        {
+          "label": "BBVA Research",
+          "text": "Prevé que el déficit de vivienda siga aumentando hasta 2028, con unas 150.000 casas nuevas al año."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-aprecia-desacople-precios-vivienda-salarios-descarta-burbuja-inmobiliaria-20261203131110.html"
+        },
+        {
+          "name": "elDiario.es (Banco de España)",
+          "url": "https://www.eldiario.es/economia/banco-espana-alerta-subida-generalizada-precio-vivienda-descarta-burbuja-inmobiliaria_1_13713888.html"
+        },
+        {
+          "name": "elDiario.es (BBVA Research)",
+          "url": "https://www.eldiario.es/economia/bbva-research-preve-deficit-vivienda-siga-creciendo-2028-150-000-nuevas-casas-ano_1_13713768.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda retirará el saldo completo de cuentas de deudores cuando proceda de ingresos superiores al SMI",
+      "dek": "El nuevo procedimiento de embargo de cuentas se despliega por fases desde noviembre de 2026.",
+      "read_minutes": 1,
+      "what": [
+        "Según Heraldo, los bancos retendrán el dinero hasta cubrir la deuda con Hacienda, más recargo, intereses y costas.",
+        "La regla se aplica cuando el saldo procede de ingresos superiores al salario mínimo.",
+        "El procedimiento se apoya en una resolución de la AEAT publicada en el BOE el 16 de junio de 2026."
+      ],
+      "why": "Cambia cómo se ejecutan los embargos de cuentas, aunque la protección de salarios y pensiones sigue regulada por la Ley de Enjuiciamiento Civil. Qué significa para ti: conviene atender los requerimientos de Hacienda a tiempo; además, es un buen tema de divulgación fiscal.",
+      "views": [
+        {
+          "label": "Enfoque de la Administración",
+          "text": "Busca agilizar el cobro de deudas tributarias mediante retenciones automatizadas en las entidades financieras."
+        },
+        {
+          "label": "Enfoque del contribuyente",
+          "text": "Debe vigilar qué parte del saldo procede de ingresos protegidos y atender los requerimientos para evitar recargos y costas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        },
+        {
+          "name": "BOE · Resolución de la AEAT (16 jun 2026)",
+          "url": "https://www.boe.es/boe/dias/2026/06/16/pdfs/BOE-A-2026-13031.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "La DPZ destina 120 millones a un plan de ayudas para vivienda pública en los 292 municipios de la provincia",
+      "dek": "El Plan Vivienda Rural 2026 reparte los fondos por tramos de población.",
+      "read_minutes": 1,
+      "what": [
+        "La Diputación de Zaragoza pone en marcha una línea extraordinaria de 120 millones de euros.",
+        "Los fondos se distribuyen por tramos de población, con un reparto que favorece a los municipios pequeños.",
+        "Todos los ayuntamientos pueden acogerse a estas subvenciones."
+      ],
+      "why": "Busca ampliar la oferta de vivienda pública y asequible fuera de las ciudades. Qué significa para ti: es una vía de oferta en municipios de la provincia a medio plazo; el efecto dependerá de cada ayuntamiento.",
+      "views": [
+        {
+          "label": "Lo que plantea la DPZ",
+          "text": "Presenta el plan como un impulso a la creación de vivienda pública y asequible en toda la provincia."
+        },
+        {
+          "label": "Cómo se reparte",
+          "text": "El criterio por tramos de población favorece especialmente a los municipios más pequeños."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/03/plan-para-impulsar-creacion-vivienda-todos-pueblos-zaragoza-dpz-destina-120-millones-euros-ayudas-2074291.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-dpz-destina-120-millones-euros-plan-extraordinario-impulsar-vivienda-publica-292-municipios-20261203124411.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "title": "El Euríbor sube al 3,359 % y el mercado hipotecario se enfría en Zaragoza",
+      "dek": "La media provisional de diciembre fija las revisiones hipotecarias de enero.",
+      "read_minutes": 1,
+      "what": [
+        "El Euríbor a 12 meses sube 35 milésimas hasta el 3,359 %; la media provisional de diciembre es del 3,342 %, más de un punto por encima de la de hace un año.",
+        "De esa media saldrán las revisiones hipotecarias de enero, y el BCE decide el 17 de diciembre.",
+        "Las hipotecas concedidas en la provincia de Zaragoza cayeron un 3,2 % en el último año, con condiciones bancarias más exigentes."
+      ],
+      "why": "Tipos altos y crédito más restrictivo encarecen la financiación. Qué significa para ti: quien negocie una hipoteca debe comparar ofertas con el Euríbor actual y calcular la cuota con margen ante nuevas subidas.",
+      "views": [
+        {
+          "label": "Lectura de los tipos",
+          "text": "Expansión destaca que el Euríbor se acerca al máximo del año y que la decisión del BCE puede condicionarlo."
+        },
+        {
+          "label": "Lectura del crédito",
+          "text": "Heraldo recoge que las entidades han endurecido condiciones y que conseguir financiación resulta ahora más difícil."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/03/euribor-hoy-3-diciembre-vuelve-subir-3-359-acerca-maximo-ano.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/03/mercado-hipotecario-se-enfria-zaragoza-quieran-conseguir-financiacion-ahora-tienen-dificil-2074317.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Italia se muestra dispuesta a revisar el alza de impuestos a bancas y aseguradoras tras el aviso del BCE",
+      "dek": "El viceministro Leo dice que el Gobierno estudiará ajustes, sobre todo para bancos pequeños.",
+      "read_minutes": 1,
+      "what": [
+        "El viceministro de Economía, Maurizio Leo, admitió el 3 de diciembre que el Gobierno puede modificar la subida prevista.",
+        "El BCE advirtió el 30 de noviembre de que el alza podría llevar a los bancos a restringir el crédito.",
+        "El presupuesto de 2027 prevé recaudar 5.900 millones extra del sector financiero; Leo también apuntó a revisar el plan de créditos del Superbonus."
+      ],
+      "why": "Es una novedad respecto a la edición del 1 de diciembre: el Ejecutivo italiano deja abierta la corrección. Qué significa para ti: afecta al entorno de crédito en Italia, relevante para quien siga el mercado financiero italiano.",
+      "views": [
+        {
+          "label": "Gobierno italiano",
+          "text": "Dice que evaluará con la presidenta del Consejo y los líderes de partido si hacen falta ajustes."
+        },
+        {
+          "label": "BCE y sector bancario",
+          "text": "El BCE avisa de un posible freno al crédito y los bancos han advertido de acciones legales si no se corrige."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (vía Galveston Daily News)",
+          "url": "https://www.galvnews.com/news_reuters/business/italy-ready-to-review-tax-hikes-on-banks-following-ecb-criticism/article_11b2eb1d-52cf-58f4-bb93-89680a7322e4.html"
+        },
+        {
+          "name": "Reuters (vía Global Banking & Finance)",
+          "url": "https://www.globalbankingandfinance.com/italy-ready-review-tax-hikes-banks-following-ecb-criticism/"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Finanzas",
+      "label": "IA y tecnología · Global",
+      "title": "El bitcoin cae a mínimos de dos años tras el aviso de la NSA y grandes tecnológicas sobre IA y criptografía",
+      "dek": "Piden acelerar la migración a la criptografía poscuántica.",
+      "read_minutes": 1,
+      "what": [
+        "La NSA y grandes tecnológicas urgen a cambiar el cifrado que protege compras con tarjeta y banca en línea.",
+        "El bitcoin se hunde un 12 % en 24 horas hasta mínimos de dos años.",
+        "Reconocen que los avances recientes no suponen una amenaza inmediata y generalizada."
+      ],
+      "why": "Un aviso técnico se ha traducido en movimiento de mercado, aunque las propias organizaciones descartan riesgo inmediato. Qué significa para ti: es un tema de ciberseguridad y gobernanza del dato; el movimiento de criptomercados es volátil.",
+      "views": [
+        {
+          "label": "Lo que advierten las organizaciones",
+          "text": "Piden migrar a criptografía poscuántica, aunque admiten que no hay amenaza inmediata."
+        },
+        {
+          "label": "Reacción del mercado",
+          "text": "El bitcoin cae un 12 % en un día por el temor a que la IA debilite el cifrado de Internet."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/tecnologia/eeuu-grandes-tecnologicas-urgen-cambiar-claves-protegen-internet-ultimos-avances-ia_1_13713243.html"
+        },
+        {
+          "name": "Cinco Días (El País)",
+          "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-03/el-bitcoin-cae-a-minimos-de-dos-anos-por-el-temor-a-que-la-ia-amenace-la-seguridad-del-encriptado-de-internet.html"
+        }
+      ]
+    }
+  ]
+}
