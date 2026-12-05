@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-05",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO, mientras el PSOE ratifica hoy una gestora presidida por Armengol y Belarra anuncia que deja la dirección de Podemos.",
+    "El INE confirma que la vivienda sube un 11,9 % interanual, su menor alza en casi dos años, y los registradores anotan caídas de hipotecas y compraventas en octubre.",
+    "El Gobierno prorrogaría las cuotas de autónomos en 2027 y la OCDE avisa de que España superará la senda de gasto pactada con Bruselas.",
+    "Para ti: la subasta de Letras del Tesoro a 3 y 9 meses es el 9 de diciembre."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 9 dic",
+      "title": "Subasta de Letras del Tesoro a 3 y 9 meses",
+      "fit": "Encaja con quien busca dónde mantener ahorro a corto plazo con riesgo bajo.",
+      "detail": "Según el calendario del Banco de España, la subasta de Letras a 3 y 9 meses se resuelve el 9 de diciembre, con emisión el 11. Los tipos adjudicados se publican tras la subasta.",
+      "action": "Consultar el calendario oficial y, tras la subasta, comparar el tipo resultante con depósitos y cuentas remuneradas.",
+      "sources": [
+        {
+          "name": "Banco de España · Letras del Tesoro (calendario diciembre)",
+          "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS3y9meses202612.pdf"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
+      "dek": "La Sala de lo Penal remite la cuestión a la Audiencia Nacional, donde sigue abierto el caso Leire Díez.",
+      "read_minutes": 1,
+      "what": [
+        "El Supremo no admite a trámite la querella por una providencia de este viernes.",
+        "Argumenta que Vox aportó una transcripción parcial de un informe dirigido a otro juzgado, sin relato circunstanciado de hechos.",
+        "Indica que Vox puede pedir personarse ante el juez que instruye, en la Audiencia Nacional, y no presentar nueva querella.",
+        "Vox atribuía a Sánchez y Bolaños organización criminal y tráfico de influencias; ambos niegan cualquier vínculo con la trama."
+      ],
+      "why": "La decisión es procesal: no valora si hubo delito y no cierra el caso, que sigue en manos del juez Pedraz. Qué significa para ti: no cambia ninguna norma ni ayuda vigente; afecta al clima político durante la formación del nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Posición de Vox",
+          "text": "Sostiene que el informe policial justifica investigar a Sánchez y Bolaños y reclamaba declaraciones como investigados y diligencias sobre el entorno de Presidencia."
+        },
+        {
+          "label": "Posición de Sánchez y Bolaños",
+          "text": "Niegan relación con la presunta trama y sostienen que no se reunieron con los implicados; el Supremo, además, evita pronunciarse sobre los hechos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-rechaza-querella-vox-contra-sanchez-bolanos-informe-uco-les-vincula-caso-leire-20261204135935.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html"
+        },
+        {
+          "name": "Público (EFE)",
+          "url": "https://www.publico.es/politica/tribunales/supremo-rechaza-querella-vox-sanchez-bolanos-baso-informe-uco.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Armengol presidirá una gestora del PSOE de 22 miembros que ratifica hoy el Comité Federal",
+      "dek": "La fecha del congreso extraordinario queda sin fijar.",
+      "read_minutes": 1,
+      "what": [
+        "Rebeca Torró coordinará la gestora, con doce mujeres y diez hombres que representan a todas las federaciones.",
+        "Los secretarios generales territoriales respaldaron la propuesta por unanimidad, según Ferraz.",
+        "Europa Press destaca que la mayoría de vocales es afín a Sánchez, que dimitió tras el 29N.",
+        "El Comité Federal de hoy sábado debe ratificarla; el calendario del congreso lo propondrá después la gestora."
+      ],
+      "why": "Es el órgano que pilotará la transición hasta elegir nuevo secretario general; la fecha del congreso determina cuándo se resuelve el liderazgo. Qué significa para ti: no afecta a normas vigentes; marca el calendario interno del principal partido de la oposición futura.",
+      "views": [
+        {
+          "label": "Lectura de Ferraz",
+          "text": "Presenta la gestora como fruto de un acuerdo unánime entre federaciones, con representación territorial equilibrada."
+        },
+        {
+          "label": "Lectura de la prensa",
+          "text": "Europa Press subraya el peso de los afines a Sánchez y Público habla de un primer Comité Federal sin él, en busca de unidad y consenso con los territorios."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas-federaciones-20261204112117.html"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.es/politica/partidos/psoe-busca-unidad-consenso-territorios-primer-comite-federal-sanchez-frente.html"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/04/gestora-psoe-armengol-comite-federal-3481216"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Belarra convoca una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
+      "dek": "El partido obtuvo el 0,32 % de los votos el 29N.",
+      "read_minutes": 1,
+      "what": [
+        "Ione Belarra anuncia una asamblea ciudadana estatal en marzo y que no optará a la reelección.",
+        "Renuncia también a ser candidata a la Comunidad de Madrid en 2027, para la que había sido elegida en primarias.",
+        "Podemos logró 91.891 votos en toda España, según Europa Press; Irene Montero ya dejó la política institucional."
+      ],
+      "why": "Abre un periodo de reorganización en un partido que perdió su representación propia. Qué significa para ti: no hay efecto en normas o ayudas; es relevante para el equilibrio de la izquierda en la nueva legislatura.",
+      "views": [
+        {
+          "label": "Versión de la dirección",
+          "text": "Belarra plantea renovar fuerzas con un proceso de reflexión y reorganización que culmine en la asamblea de marzo."
+        },
+        {
+          "label": "Contexto que aporta El País",
+          "text": "Recuerda que Pablo Iglesias sostuvo tras el 29N que Podemos había dejado de ser un referente electoral y debía orientarse a otro camino."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-belarra-convoca-asamblea-ciudadana-extraordinaria-podemos-marzo-dejara-liderazgo-partido-20261204133416.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El precio de la vivienda sube un 11,9 % en el tercer trimestre, su menor alza en casi dos años",
+      "dek": "La vivienda usada modera su avance mientras la nueva marca su mayor repunte del año.",
+      "read_minutes": 1,
+      "what": [
+        "Según el INE, la vivienda libre sube un 11,9 % interanual y suma 50 trimestres de alzas.",
+        "La usada se encarece un 12,1 % (frente al 13,5 % de inicio de año) y la nueva un 10,4 %, tres puntos más que en el trimestre anterior.",
+        "Todas las comunidades suben; Ceuta, Asturias y Melilla lideran, y País Vasco y Navarra no llegan al 10 %."
+      ],
+      "why": "Los precios siguen al alza aunque con menos fuerza, en un contexto de tipos altos y menor demanda. Qué significa para ti: la entrada exigirá más ahorro; compensa vigilar el Euríbor y las condiciones de aval y ayudas antes de comprar.",
+      "views": [
+        {
+          "label": "Lectura de la demora de compra",
+          "text": "Fotocasa, citada por Cinco Días, atribuye la moderación de la usada a compradores «al límite de su capacidad de pago»."
+        },
+        {
+          "label": "Lectura del acumulado",
+          "text": "elDiario.es (EFE) destaca que el aumento acumulado en tres años ronda el 33 % y que los notarios apuntan a subidas aún mayores."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press (INE)",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-precio-vivienda-sube-119-tercer-trimestre-menor-alza-casi-dos-anos-ine-20261204090037.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html"
+        },
+        {
+          "name": "elDiario.es (EFE)",
+          "url": "https://www.eldiario.es/economia/vivienda-sube-12-respecto-ano-pasado-33-acumulado-2024_1_13716264.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "Las hipotecas para comprar vivienda caen un 30,5 % en Aragón en octubre, según los registradores",
+      "dek": "Las compraventas bajan un 22,7 % en España.",
+      "read_minutes": 1,
+      "what": [
+        "El Colegio de Registradores constata en octubre una caída interanual del 30,5 % de las hipotecas sobre vivienda en Aragón.",
+        "En España, las compraventas de vivienda bajan un 22,7 % y las hipotecas un 19,8 %, con datos provisionales.",
+        "Mientras tanto, el INE sitúa en un 14,2 % la subida anual de precios en Aragón, aunque solo un 3,2 % en el último trimestre."
+      ],
+      "why": "Menos operaciones con precios aún al alza indican un freno por el coste del crédito y la capacidad de pago. Qué significa para ti: en un mercado más frío puede haber más margen para negociar, pero la financiación es más exigente.",
+      "views": [
+        {
+          "label": "Lectura de los registradores",
+          "text": "Hablan de un cambio de tendencia: las compraventas caen con más fuerza y las hipotecas se desaceleran algo después."
+        },
+        {
+          "label": "Lectura de los precios",
+          "text": "Los datos del INE muestran que, pese a la menor actividad, los precios siguen subiendo a doble dígito en Aragón."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/registradores-confirman-cambio-tendencia-hipotecas-se-desploman-aragon-2074762.html"
+        },
+        {
+          "name": "Capital.es",
+          "url": "https://capital.es/economia/las-compraventas-de-vivienda-caen-un-22-7-y-las-hipotecas-un-19-8-en-octubre-de-2026/240753"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Autónomos",
+      "title": "El Gobierno en funciones prorrogará las cuotas de autónomos en 2027, solo con la subida del MEI",
+      "dek": "Falta decidir en qué norma con rango de ley se incluye.",
+      "read_minutes": 1,
+      "what": [
+        "Según Europa Press, el Gobierno planea repetir la prórroga de 2026, quizá en el real decreto-ley de pensiones.",
+        "Las cuotas solo subirían por el MEI, que pasa del 0,9 % al 1 %.",
+        "Los autónomos societarios y familiares sí verían más cuota por la subida del SMI.",
+        "El secretario de Estado de la Seguridad Social ya había apuntado a mantener las bases, sin publicarse aún tablas para 2027."
+      ],
+      "why": "Evita un cambio de tramos antes de que haya Gobierno nuevo, pero la medida no está formalizada. Qué significa para ti: quien tenga o planee un proyecto propio debe contar con una cuota casi igual a la actual.",
+      "views": [
+        {
+          "label": "Asociaciones de autónomos",
+          "text": "Dan por hecho que se prorrogará, como en 2026, dado el calendario y la falta de Gobierno estable."
+        },
+        {
+          "label": "Ministerio de Seguridad Social",
+          "text": "Aún no da el extremo por cerrado, aunque su secretario de Estado transmitió tranquilidad sobre las bases."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-prorrogara-cuotas-autonomos-2027-segundo-ano-consecutivo-20261204124112.html"
+        },
+        {
+          "name": "Autónomos y Emprendedor",
+          "url": "https://www.autonomosyemprendedor.es/autonomos/seguridad-social/seguridad-social-tranquiliza-autonomos-apunta-que-mantendra-mismas-cuotas-2027/20261203170503057183.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Finanzas",
+      "label": "Economía · España",
+      "title": "La OCDE prevé que España supere en 2026 y 2027 la senda de gasto pactada con Bruselas",
+      "dek": "Mejora, no obstante, su previsión de PIB para 2027 hasta el 1,9 %.",
+      "read_minutes": 1,
+      "what": [
+        "Las previsiones sitúan el déficit en el 1,8 % del PIB en 2028.",
+        "El gasto público crecería un 2,4 % en 2026 y un 1,5 % en 2027, por encima de lo comprometido con la UE.",
+        "La OCDE atribuye la mejora del déficit sobre todo al ciclo y a la retirada de ayudas, no a un ajuste del gasto.",
+        "Eleva dos décimas el PIB de 2027 y sube la inflación una décima, hasta el 3,8 %, según Cinco Días."
+      ],
+      "why": "El aviso llega con el nuevo Gobierno por formarse: condiciona su margen fiscal frente a Bruselas. Qué significa para ti: una senda fiscal ajustada puede influir en impuestos y ayudas futuras.",
+      "views": [
+        {
+          "label": "Diagnóstico de la OCDE",
+          "text": "Señala que el gasto no se frena y que la corrección del déficit depende del crecimiento económico."
+        },
+        {
+          "label": "Dato macro positivo",
+          "text": "Destaca el empleo y mantiene una economía más dinámica que la de sus socios europeos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html"
+        },
+        {
+          "name": "Heraldo de Aragón (Europa Press)",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/04/ocde-eleva-dos-decimas-su-prevision-pib-espana-para-2027-hasta-1-9-situa-2028-1-8-2074617.html"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Mundo",
+      "label": "Italia · Sociedad",
+      "title": "El informe Censis describe a los jóvenes italianos como una generación «rica en potencial y pobre en oportunidades»",
+      "dek": "El 35,2 % de los de 18 a 34 años declara ansiedad o depresión.",
+      "read_minutes": 1,
+      "what": [
+        "Censis presenta en Roma su 60.º informe sobre la situación social.",
+        "El 31,8 % de los jóvenes dice sentirse solo, frente al 17,6 % de los mayores.",
+        "El instituto añade que la población de 18 a 34 años seguirá bajando."
+      ],
+      "why": "Retrata las dificultades de acceso a oportunidades de los jóvenes en Italia, un mercado de referencia para quien piense en trabajar allí. Qué significa para ti: conviene contrastar salarios y oferta de empleo cualificado antes de plantear un destino.",
+      "views": [
+        {
+          "label": "Lectura de Censis",
+          "text": "Habla de una «generación perdida» con más soledad y ansiedad y pocas oportunidades."
+        },
+        {
+          "label": "Lectura de la prensa italiana",
+          "text": "La Sicilia lo enmarca en una sociedad individualista y de autogestión, con miedo a la crisis y malestar social."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/2026/12/04/italys-young-are-lost-lonely-and-anxious-says-censis-report_5ad4da01-ffb8-473a-bef1-f446a388d6be.html"
+        },
+        {
+          "name": "La Sicilia (inglés)",
+          "url": "https://en.lasicilia.it/news/news/3095745/the-censis-alarm-young-people-are-a-lost-generation-alone-in-anxiety-and-increasingly-fewer-we-are-a-do-it-yourself-and-individualistic-society.html"
+        }
+      ]
+    }
+  ]
+}

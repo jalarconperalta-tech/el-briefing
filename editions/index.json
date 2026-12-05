@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-05",
+      "stories": 8,
+      "opportunities": 1,
+      "headlines": [
+        "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
+        "Armengol presidirá una gestora del PSOE de 22 miembros que ratifica hoy el Comité Federal",
+        "Belarra convoca una asamblea extraordinaria de Podemos en marzo y dejará la dirección"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "stories": 8,
       "opportunities": 1,
