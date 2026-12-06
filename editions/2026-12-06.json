@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-06",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "PP y Vox avanzan en la negociación del Gobierno: según la prensa, el PP habría ofrecido cuatro ministerios y una vicepresidencia, con Defensa como posible punto de fricción.",
+    "El Comité Federal del PSOE ratifica la gestora presidida por Armengol y la nueva dirección promete una oposición «intransigente».",
+    "El precio de la vivienda usada sube un 10,4 % en noviembre, con menos subidas en las grandes capitales, y Zaragoza cede suelo en Arcosur para 700 pisos públicos de alquiler."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox negocian el Gobierno: cuatro ministerios en juego y Defensa como posible punto de fricción",
+      "dek": "Tras la primera reunión de Feijóo y Abascal, la prensa filtra el reparto de carteras; ninguno de los dos partidos lo ha confirmado.",
+      "read_minutes": 2,
+      "what": [
+        "Feijóo y Abascal pactaron un equipo negociador reducido, centrado en los aspectos programáticos y con discreción, según los comunicados difundidos tras su reunión.",
+        "Según El Debate, el PP habría ofrecido a Vox cuatro ministerios (entre ellos Defensa, Cultura, Familia y Agricultura) y una vicepresidencia para Abascal. Es una filtración sin confirmar.",
+        "El País apunta que el PP contempla que Abascal prefiera quedarse fuera del Ejecutivo y que Vox pida Defensa.",
+        "PP y Vox también negocian la Mesa del Congreso, que se constituye el 23 de diciembre. El PP habla de tener Gobierno en enero."
+      ],
+      "why": "Sin los diputados de Vox no hay mayoría para investir a Feijóo, de modo que el reparto de carteras y el contenido del acuerdo marcarán la agenda legislativa de los próximos años. Qué significa para ti: el pacto condicionará medidas de vivienda, fiscalidad y ahorro; conviene seguir qué se acuerda sobre ellas antes de tomar decisiones que dependan de ayudas o deducciones.",
+      "views": [
+        {
+          "label": "Línea del PP (según lo publicado)",
+          "text": "Presenta la negociación como una vía rápida hacia un Gobierno estable, con un equipo reducido, reserva de las carteras de Estado y voluntad de cerrar el acuerdo en enero."
+        },
+        {
+          "label": "Línea de Vox (según lo publicado)",
+          "text": "Insiste en que su prioridad es el contenido del acuerdo antes que los cargos y utiliza la aritmética parlamentaria como argumento para fijar sus condiciones, entre ellas las migratorias."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-limites-del-pp-ante-vox-violencia-machista-ayudas-por-arraigo-y-estabilidad-del-gobierno.html"
+        },
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261206/claves-negociacion-feijooabascal-pp-ofrece-defensa-cultura-familia-agricultura-buscan-discrecion_489042.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://es.euronews.com/2026/12/03/feijoo-abascal-celebran-primera-reunion-crean-equipo-negociador-formar-gobierno-espana"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Comité Federal del PSOE ratifica la gestora de Armengol y la nueva dirección promete una oposición «intransigente»",
+      "dek": "Novedad respecto a ayer: la gestora queda aprobada por unanimidad y sus primeros mensajes fijan el tono de la etapa tras la dimisión de Sánchez.",
+      "read_minutes": 1,
+      "what": [
+        "El Comité Federal aprobó por unanimidad la composición de la gestora, que pilotará el relevo de Sánchez.",
+        "Armengol pidió hacer oposición defendiendo el legado del Gobierno saliente.",
+        "Pilar Alegría, líder del PSOE de Aragón, anunció una oposición «intransigente» con un Gobierno de PP y Vox. Illa pidió una nueva dirección «útil» en vivienda y servicios públicos.",
+        "Un análisis de El País sobre el 29N señala que la derecha creció en barrios humildes y entre votantes que cambiaron de bloque."
+      ],
+      "why": "La gestora gestionará el partido hasta el nuevo proceso de dirección y, desde el Congreso, será la principal fuerza de oposición. Su estrategia influirá en cómo se negocian las leyes de vivienda y fiscalidad en la legislatura.",
+      "views": [
+        {
+          "label": "Mensaje de la nueva dirección",
+          "text": "Defiende el balance de los gobiernos de Sánchez, apela a la unidad y la lealtad internas y anuncia una oposición exigente frente al Ejecutivo que formen PP y Vox."
+        },
+        {
+          "label": "Lectura del voto del 29N",
+          "text": "El análisis de El País atribuye el resultado a abstencionistas y a antiguos votantes de PSOE y Sumar que cambiaron de bloque, aunque muchos siguen declarándose de izquierdas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-illa-reinvindica-legado-sanchez-pide-nuevo-psoe-haga-pluralidad-espana-fortaleza-20261205105905.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-alegria-reivindica-magnifico-legado-sanchez-llama-oposicion-intransigente-francoenstein-pp-vox-20261205121544.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El precio de la vivienda usada sube un 10,4 % en noviembre, pero se modera en las grandes capitales",
+      "dek": "Según idealista, el metro cuadrado alcanza un máximo de 2.981 euros; Teruel, Ciudad Real y Pontevedra lideran las subidas entre capitales.",
+      "read_minutes": 1,
+      "what": [
+        "El precio medio de la vivienda usada en España fue de 2.981 €/m², un 10,4 % más que hace un año y un nuevo máximo; en octubre la subida fue del 11,2 %.",
+        "Entre las capitales, Teruel (18,4 %), Ciudad Real (18,3 %) y Pontevedra (15,7 %) registran los mayores aumentos; 51 de 52 capitales suben, y solo San Sebastián baja (−0,4 %).",
+        "Los datos son de precio de oferta y no de compraventas cerradas, por lo que no son comparables con los de INE o registradores."
+      ],
+      "why": "El ritmo de subida se frena, pero los precios siguen en máximos, lo que presiona el esfuerzo de compra y el acceso a la primera vivienda. Qué significa para ti: si planeas comprar, compara siempre con precios de cierre y con los datos de tu mercado local, y revisa cuánto financia el aval ICO antes de fijar presupuesto.",
+      "views": [
+        {
+          "label": "Lectura de moderación",
+          "text": "La desaceleración de la subida anual y el aumento menor en las grandes capitales apuntan a un mercado que empieza a enfriarse en las zonas más caras."
+        },
+        {
+          "label": "Lectura de tensión",
+          "text": "Los precios siguen en máximos históricos y 51 de las 52 capitales analizadas registran alzas, lo que mantiene el problema de acceso a la vivienda."
+        }
+      ],
+      "sources": [
+        {
+          "name": "idealista/news",
+          "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/02/927063-el-precio-de-la-vivienda-usada-sube-a-doble-digito-10-4-en-noviembre-pese-a-la"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/05/vivienda-dispara-10-4-afloja-grandes-capitales.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/03/precio-vivienda-usada-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Impuesto a la banca: el PP lo rechaza pero los analistas esperan una revisión, no una supresión inmediata",
+      "dek": "El gravamen quedó prorrogado para 2027 por decreto el 24 de noviembre; la banca confía en que el nuevo Gobierno lo reforme.",
+      "read_minutes": 1,
+      "what": [
+        "El Gobierno socialista prorrogó el gravamen para 2027 por real decreto-ley el 24 de noviembre, con una recaudación prevista de unos 1.400 millones.",
+        "PP y Vox votaron en contra cuando se aprobó; Feijóo ha dicho que retirará los tributos que se repercutan al consumidor.",
+        "Jefferies prevé una reforma de su estructura y base, no una eliminación total inmediata, por razones de consolidación fiscal. Bruselas avisa de que el margen fiscal es limitado.",
+        "Goldman Sachs calcula que suprimirlo elevaría de media un 5 % el beneficio neto estimado de 2027 de los bancos que cubre."
+      ],
+      "why": "Su futuro afecta a la recaudación, a las condiciones del crédito y a la cotización de los bancos. Novedad respecto al 1 de diciembre: el análisis de qué plazo y alcance es realista. Qué significa para ti: si inviertes en bolsa, es un factor más de riesgo regulatorio en el sector bancario; la información es general y no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "PP y banca",
+          "text": "Defienden retirar el gravamen o reformarlo, con el argumento de que los tributos a las entidades acaban repercutiéndose en el consumidor y frenan el crédito."
+        },
+        {
+          "label": "PSOE",
+          "text": "Prorrogó el gravamen para 2027 y planteó hacerlo permanente, con el argumento de que el sector obtiene beneficios récord y contribuye a la recaudación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Independiente",
+          "url": "https://www.elindependiente.com/economia/2026/12/02/cotizacion-bancos-ibex-bolsa-cambio-gobierno-pp-vox-impuesto/"
+        },
+        {
+          "name": "elEconomista",
+          "url": "https://www.eleconomista.es/banca-finanzas/noticias/14034089/12/26/la-banca-confia-en-que-el-futuro-gobierno-rescate-la-cuenta-financia-europa-y-extinga-el-impuestazo.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/invertir-en-banca-espanola-ante-el-nuevo-ciclo-politico-fin-del-impuesto-al-sector-y-mas-credito.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "Zaragoza cede al Gobierno de Aragón una parcela de Arcosur para 700 viviendas públicas de alquiler",
+      "dek": "El cambio de parcela eleva de unas 400 a 700 las viviendas previstas en el programa autonómico Más Vivienda.",
+      "read_minutes": 1,
+      "what": [
+        "El Gobierno municipal cambia la parcela S-9 por la E-20 (unos 29.700 m²) y la asigna al programa Más Vivienda.",
+        "El suelo se licitará con colaboración privada; terminada la concesión, el Gobierno de Aragón traspasará al Ayuntamiento la parte de pisos que corresponda a su aportación de suelo.",
+        "El paquete incluye también proyectos de urbanización y pantallas acústicas en el barrio."
+      ],
+      "why": "Amplía la oferta de alquiler asequible en un barrio con mucha demanda, aunque los plazos de licitación y construcción son largos. Qué significa para ti: es una vía de acceso a vivienda asequible a medio plazo; conviene seguir la licitación y los requisitos de acceso.",
+      "views": [
+        {
+          "label": "Gobierno municipal",
+          "text": "Presenta la operación como un impulso a la vivienda pública, las conexiones y la protección acústica de Arcosur."
+        },
+        {
+          "label": "Críticas previas de la oposición",
+          "text": "PSOE y ZeC han cuestionado antes otras actuaciones en Arcosur, como la línea de transporte, por falta de presupuesto o de proyecto."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/05/zaragoza-cede-gobierno-aragon-parcela-arcosur-construir-700-viviendas-publicas-alquiler-2074955.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-gobierno-municipal-destaca-impulso-arcosur-materia-vivienda-conexiones-proteccion-acustica-20261205132147.html"
+        },
+        {
+          "name": "Onda Aragonesa",
+          "url": "https://www.ondaaragonesa.com/noticias/zaragoza/arcosur-suma-700-viviendas-nuevas-infraestructuras/20261205130127013442.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Bruselas completa el pago de los fondos de recuperación a Italia y compara con el avance de España",
+      "dek": "La Comisión dio luz verde al último pago de 28.400 millones; el plan italiano suma 194.400 millones y cierra el 31 de diciembre.",
+      "read_minutes": 1,
+      "what": [
+        "La Comisión Europea evaluó positivamente la décima y última solicitud de pago italiana, de 28.400 millones de euros.",
+        "Italia cumplió los 376 hitos y objetivos de su plan: 71.800 millones en subvenciones y 122.600 millones en préstamos.",
+        "El Mundo señala que Bruselas estudia cuánto recibirá finalmente España, con una ejecución que podría rondar el 60 %.",
+        "Los préstamos italianos empiezan a devolverse en septiembre de 2032."
+      ],
+      "why": "Cierra el mayor ciclo de inversión pública europea reciente en Italia, con efecto en infraestructuras y transición energética. Qué significa para ti: para un perfil financiero interesado en Italia, la inversión asociada a energía e infraestructuras es una señal de actividad del sector.",
+      "views": [
+        {
+          "label": "Gobierno italiano",
+          "text": "Afirma que ha cumplido todos sus compromisos y asegurado todos los recursos sin perder un solo euro."
+        },
+        {
+          "label": "Comparativa con España",
+          "text": "El Mundo plantea que España, con una ejecución parcial, recibirá menos fondos; el Gobierno español revisó antes a la baja los préstamos solicitados."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Comisión Europea",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619"
+        },
+        {
+          "name": "Beloud (El Mundo)",
+          "url": "https://www.beloud.com/news/150991459"
+        }
+      ]
+    }
+  ]
+}

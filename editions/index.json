@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "stories": 6,
+      "opportunities": 0,
+      "headlines": [
+        "PP y Vox negocian el Gobierno: cuatro ministerios en juego y Defensa como posible punto de fricción",
+        "El Comité Federal del PSOE ratifica la gestora de Armengol y la nueva dirección promete una oposición «intransigente»",
+        "El precio de la vivienda usada sube un 10,4 % en noviembre, pero se modera en las grandes capitales"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "stories": 8,
       "opportunities": 1,
