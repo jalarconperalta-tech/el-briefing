@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-07",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Feijóo dice que espera cerrar con Vox un acuerdo programático antes del 23 de diciembre, cuando se constituyen las Cortes, aunque sitúa la investidura después de Reyes.",
+    "Sánchez y Feijóo se saludan en el Congreso y prometen verse para el traspaso de poderes, mientras el PP pide al Gobierno en funciones que no conceda indultos.",
+    "El Euríbor se mantiene en el 3,36 % y el mercado descuenta una subida de tipos del BCE el 17 de diciembre; además, la edad legal de jubilación llega a los 67 años el 1 de enero."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Feijóo confía en cerrar con Vox un acuerdo programático antes del 23 de diciembre y sitúa la investidura tras Reyes",
+      "dek": "El líder del PP defiende un Gobierno de coalición; Vox no ha desvelado todavía la fórmula con la que apoyará a los populares.",
+      "read_minutes": 2,
+      "what": [
+        "PP y Vox quieren cerrar el acuerdo programático antes del 23 de diciembre, día en que se constituyen las Cortes y se reparten las Mesas del Congreso y del Senado.",
+        "Feijóo afirma que una coalición da «teóricamente» más estabilidad y que aún no se ha hablado de cargos, solo de programa. Reconoce la dificultad de «cruzar dos culturas» políticas.",
+        "Según elDiario.es, Abascal ha planteado peticiones programáticas, entre ellas la «remigración»; Feijóo responde que no se ha concretado nada y que la posición del PP es el Pacto Europeo de Retorno.",
+        "La investidura no se espera antes de Reyes. Abascal no acudió a los actos del Día de la Constitución y envió una delegación."
+      ],
+      "why": "Sin los diputados de Vox no hay mayoría para investir a Feijóo, así que el contenido del pacto marcará la agenda legislativa. Qué significa para ti: el acuerdo condicionará medidas de vivienda, fiscalidad y ahorro; conviene esperar a ver qué se pacta sobre ellas antes de tomar decisiones que dependan de ayudas o deducciones.",
+      "views": [
+        {
+          "label": "Línea del PP (según lo publicado)",
+          "text": "Presenta la coalición como la fórmula más estable, con un acuerdo por escrito que se hará público al firmarse y con voluntad de cerrarlo antes de Nochebuena."
+        },
+        {
+          "label": "Línea de Vox (según lo publicado)",
+          "text": "Mantiene la discreción sobre la fórmula de apoyo y traslada demandas de contenido, entre ellas las migratorias, antes que un reparto de cargos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/06/feijoo-quiere-cerrar-acuerdo-programatico-abascal-23-diciembre-situa-investidura-reyes.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Sánchez y Feijóo se saludan en el Congreso y prometen verse para el traspaso de poderes; el PP pide que no haya indultos",
+      "dek": "Tras el acto del Día de la Constitución, ambos hablan de una transición «ejemplar» mientras el PP exige contención al Gobierno en funciones.",
+      "read_minutes": 1,
+      "what": [
+        "Sánchez y Feijóo se saludaron en el Congreso y acordaron verse en los próximos días para hablar de la transición.",
+        "Sánchez afirmó que el traspaso será «ejemplar, como corresponde a la democracia española».",
+        "Feijóo sostiene que, para que lo sea, el Ejecutivo en funciones debe abstenerse de hacer nombramientos o adjudicar contratos.",
+        "El PP pidió además que no se concedan indultos, después de que Sánchez admitiera que no descarta el del exfiscal general García Ortiz."
+      ],
+      "why": "El periodo en funciones fija qué decisiones puede tomar el Gobierno saliente y cómo se organiza el relevo, con efecto en nombramientos y contratos públicos hasta la investidura.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Defiende su legado y asegura que garantizará un traspaso de poderes ordenado y respetuoso con las instituciones."
+        },
+        {
+          "label": "Línea del PP",
+          "text": "Acepta reunirse para la transición, pero exige que el Ejecutivo saliente no nombre cargos, no adjudique contratos y no conceda indultos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-pide-gobierno-funciones-no-conceda-indultos-admitir-sanchez-no-descarta-garcia-ortiz-20261206161228.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El Euríbor se mantiene en el 3,36 % y el mercado descuenta una subida de tipos del BCE el 17 de diciembre",
+      "dek": "Lane calificó de «prudente» un nuevo alza; las hipotecas variables que se revisen en enero pagarían unos 86 euros más al mes en un ejemplo medio.",
+      "read_minutes": 1,
+      "what": [
+        "El Euríbor a 12 meses cerró en el 3,359 % el 3 de diciembre, frente al 2,267 % de media de diciembre de 2025.",
+        "El economista jefe del BCE, Philip Lane, dijo que sería «prudente» subir los tipos en la reunión del 17 de diciembre. La inflación de la eurozona fue del 3,7 % en noviembre.",
+        "Para una hipoteca de 150.000 euros a 25 años con diferencial del 0,75 %, la cuota pasaría de unos 713 a unos 799 euros mensuales en la revisión anual (simulación orientativa).",
+        "Analistas y el Panel de Funcas sitúan el Euríbor por encima del 3 % durante 2027."
+      ],
+      "why": "El Euríbor marca la cuota de las hipotecas variables y el coste de financiar una compra, y ya incorpora parte de la subida esperada. Qué significa para ti: si vas a pedir una hipoteca, compara cuotas con el Euríbor actual y con escenarios algo más altos; el ahorro de bajo riesgo (Letras, depósitos) también se beneficia de tipos más altos. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Lectura de presión sobre las cuotas",
+          "text": "El BCE ve la inflación demasiado alta y cada décima de subida del Euríbor encarece la hipoteca media unos 125 euros al año."
+        },
+        {
+          "label": "Lectura de techo en la inflación",
+          "text": "Lane espera que la inflación toque techo a comienzos de 2027 y mejore después, lo que limitaría el recorrido de nuevas subidas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Rankia",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7578233-euribor-hoy-4-diciembre-2026"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/03/subida-tipos-bce-diciembre-euribor-3479928/"
+        },
+        {
+          "name": "Economía y Finanzas",
+          "url": "https://www.economiafinanzas.com/el-euribor-repite-en-el-3359-y-elevara-unos-89-euros-al-mes-la-hipoteca-de-150-000-euros-que-se-revise-en-enero/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda condiciona la deducción por invertir en startups a que la empresa ya tenga el certificado de empresa emergente",
+      "dek": "Según El Mundo, el criterio de Tributos limita el beneficio a las ampliaciones de capital posteriores a la certificación de Enisa.",
+      "read_minutes": 1,
+      "what": [
+        "Según El Mundo, recogido por argentinos.es, Hacienda aplica la deducción solo a las ampliaciones de capital formalizadas después de obtener el certificado de empresa emergente de Enisa.",
+        "El criterio procede de respuestas a consultas de la Dirección General de Tributos. Un socio de Auren Legal recuerda que solo cuentan las ampliaciones posteriores al certificado.",
+        "Las guías especializadas sitúan la deducción en el 50 % de lo invertido, con una base máxima anual de 100.000 euros, y señalan que la deducción general del IRPF puede aplicarse sin certificado.",
+        "Un estudio encargado por el Gobierno, citado por El Mundo, cifra en 4 millones lo deducido en tres años, frente a los más de 2.000 previstos."
+      ],
+      "why": "El orden de los pasos (certificado primero, capital después) condiciona quién puede aplicar la deducción y afecta al diseño de rondas de inversión en empresas nuevas. Qué significa para ti: útil como tema fiscal y para cualquier proyecto emprendedor; conviene confirmar el criterio con la AEAT o un asesor antes de actuar.",
+      "views": [
+        {
+          "label": "Criterio de Hacienda",
+          "text": "Exige que la sociedad ya sea empresa emergente certificada cuando se formaliza la ampliación de capital para aplicar el beneficio."
+        },
+        {
+          "label": "Matiz de asesores",
+          "text": "Algunas guías sostienen que la deducción general del artículo 68.1 de la Ley del IRPF puede aplicarse sin certificado, y que el criterio es restrictivo y está en discusión."
+        }
+      ],
+      "sources": [
+        {
+          "name": "argentinos.es (reproduce El Mundo)",
+          "url": "https://argentinos.es/hacienda-estrecha-el-cerco-sobre-las-deducciones-fiscales-para-crear-startups/"
+        },
+        {
+          "name": "Ecosistema Startup",
+          "url": "https://ecosistemastartup.com/hacienda-cierra-la-deduccion-fiscal-a-fundadores-de-startups/"
+        },
+        {
+          "name": "Legia",
+          "url": "https://legia.es/guias/ley-startups-2026-incentivos-fiscales"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Economía · España",
+      "title": "La edad legal de jubilación llega a los 67 años el 1 de enero y sube la cotización del MEI",
+      "dek": "Quien acredite 38 años y seis meses cotizados podrá seguir retirándose a los 65.",
+      "read_minutes": 1,
+      "what": [
+        "El 1 de enero de 2027 termina el periodo transitorio y la edad ordinaria de jubilación pasa a 67 años.",
+        "Se mantiene la jubilación a los 65 para quien acredite al menos 38 años y seis meses cotizados.",
+        "La cotización del Mecanismo de Equidad Intergeneracional sube del 0,9 % al 1 %, con 0,83 puntos a cargo de la empresa y 0,17 del trabajador.",
+        "El periodo de cálculo de la pensión se amplía gradualmente: se podrán usar las bases de 308 meses seleccionando las 304 mejores, o mantener los 25 años actuales."
+      ],
+      "why": "Son cambios ya aprobados que afectan al momento de retiro y a la cotización de todos los trabajadores. Qué significa para ti: el aumento del MEI supone una pequeña subida de la cotización; conviene revisar la proyección de vida laboral en la Seguridad Social al planificar el ahorro a largo plazo.",
+      "views": [
+        {
+          "label": "Lectura de sostenibilidad",
+          "text": "Los cambios se presentan como parte del calendario pactado para reforzar la financiación del sistema de pensiones."
+        },
+        {
+          "label": "Lectura de coste para el trabajador",
+          "text": "Retrasar la edad ordinaria y subir las cotizaciones aumenta el esfuerzo de quienes cotizan, con la excepción de las carreras largas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/jubilacion-a-los-67-anos-y-aumento-de-cotizaciones-novedades-sobre-pensiones-para-2027/"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/06/jubilacion-67-anos-aumento-cotizaciones-novedades-pensiones-2027-2075205.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/06/jubilacion-67-anos-2027-3/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "Meloni y Le Pen se reúnen en Roma para recomponer relaciones, con Ucrania como principal diferencia",
+      "dek": "Le Pen almorzó con la primera ministra italiana y habló después en el festival Atreju de Hermanos de Italia.",
+      "read_minutes": 1,
+      "what": [
+        "Meloni y Le Pen compartieron un almuerzo privado el 6 de diciembre en Roma, tras años de relaciones tensas.",
+        "Le Pen intervino ante varios miles de personas, con Meloni en primera fila, y rechazó la idea de un declive inexorable de Europa.",
+        "Meloni mantiene su apoyo militar a Kiev y las sanciones a Rusia; Le Pen se opone a más ayuda financiera a Ucrania.",
+        "Las fricciones previas incluyen la crisis migratoria de 2023 y los reproches de Le Pen por los desembarcos en Lampedusa."
+      ],
+      "why": "El acercamiento muestra cómo las derechas europeas tantean alianzas de cara a las elecciones de 2027, con posibles efectos en la política de la UE hacia Ucrania y migración.",
+      "views": [
+        {
+          "label": "Línea de Meloni",
+          "text": "Apuesta por mantener el respaldo a Ucrania y las sanciones a Rusia, y por reparar el vínculo con Le Pen sin renunciar a esa posición."
+        },
+        {
+          "label": "Línea de Le Pen",
+          "text": "Se declara honrada por la acogida, reclama un nuevo impulso europeo y se opone a ampliar la ayuda financiera a Kiev."
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (vía The Washington Post)",
+          "url": "https://www.washingtonpost.com/world/2026/12/06/italy-meloni-france-le-pen-meeting-rome/2f61cf44-f18a-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "name": "Reuters (vía Yahoo News)",
+          "url": "https://uk.news.yahoo.com/meloni-le-pen-seek-mend-080931351.html"
+        }
+      ]
+    }
+  ]
+}
