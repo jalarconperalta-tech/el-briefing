@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-08",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "PP y Vox anuncian que impulsarán una comisión de investigación en el Congreso sobre las garantías del sistema electoral y que impugnarán ante la Junta Electoral Central el resultado de Melilla.",
+    "El PP ha enviado al Gobierno en funciones 93 requerimientos para el traspaso de poderes; Moncloa dice que solo aceptará los que encajen en la ley.",
+    "Hacienda admite que quien transforme un local en vivienda habitual puede aplicar ventajas del IRPF, y el ministro de Economía italiano pide a los fondos de pensión que inviertan más dentro del país."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral e impugnarán el resultado de Melilla",
+      "dek": "Los dos partidos la plantean para el inicio de la legislatura tras las denuncias por posibles irregularidades en el censo; el PSOE defiende la solidez del sistema.",
+      "read_minutes": 2,
+      "what": [
+        "PP y Vox promoverán de forma conjunta una comisión de investigación en el Congreso, al inicio de la legislatura, tras la preocupación por posibles irregularidades censales y electorales.",
+        "Según lo publicado, revisaría la actualización del censo, las posibles inscripciones indebidas en Melilla, la coordinación entre administraciones y la custodia y trazabilidad del voto emitido desde el extranjero.",
+        "Ambos partidos también quieren impugnar ante la Junta Electoral Central el resultado de Melilla y pedirle las medidas que le correspondan.",
+        "El PSOE ha respondido que defiende la seguridad del sistema electoral y ha pedido al PP estar «a la altura»."
+      ],
+      "why": "Una comisión de investigación sobre el sistema electoral sería una de las primeras iniciativas de la nueva mayoría y marca el tono de la relación con el PSOE al inicio de la legislatura. La impugnación depende de lo que decida la Junta Electoral Central, y por ahora son anuncios de intención.",
+      "views": [
+        {
+          "label": "Línea de PP y Vox (según lo publicado)",
+          "text": "Plantean que la comisión sirva para garantizar la integridad del sistema y preservar la confianza en él, y recurren el resultado de Melilla por las posibles irregularidades censales."
+        },
+        {
+          "label": "Línea del PSOE (según lo publicado)",
+          "text": "Defiende la seguridad del sistema electoral y pide al PP responsabilidad institucional ante la situación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/elecciones/elecciones-generales/2026/12/07/pp-vox-impulsaran-comision-investigacion-sobre-garantias-sistema-electoral-e-impugaran-resultados-melilla.html"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261207/pp-vox-recurriran-resultado-melilla-crearan-comision-investigacion-solidez-sistema-electoral/1003744486128_0.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El PP envía 93 requerimientos al Gobierno en funciones para el traspaso de poderes y Moncloa rechaza los que considere ilegales",
+      "dek": "El documento pide, entre otras cosas, no conceder indultos ni hacer nombramientos; el Ejecutivo dice que revisará cada punto.",
+      "read_minutes": 2,
+      "what": [
+        "El texto, de diez páginas y ocho bloques, reúne 93 requerimientos: no conceder indultos, no adquirir compromisos extraordinarios de gasto y no hacer nombramientos que excedan el despacho ordinario.",
+        "También pide frenar traspasos de competencias a las comunidades, evitar operaciones societarias extraordinarias de la SEPI y recibir información sobre la ejecución presupuestaria y los convenios vigentes.",
+        "Moncloa responde que no aceptará exigencias «ilegales o insidiosas», que revisará una por una y que solo atenderá las compatibles con la ley.",
+        "El Gobierno en funciones afirma además que prepara un dossier con los expedientes abiertos para entregarlo al nuevo Ejecutivo."
+      ],
+      "why": "Define hasta dónde puede llegar el Gobierno saliente antes de la investidura y qué información recibirá el entrante, con efecto sobre indultos, nombramientos y contratos públicos. Es la continuación de las reuniones anunciadas ayer, con una novedad: el PP ha puesto sus condiciones por escrito y el Gobierno ha contestado.",
+      "views": [
+        {
+          "label": "Línea del PP (según lo publicado)",
+          "text": "Sostiene que un Gobierno en funciones debe limitarse al despacho ordinario y no adoptar decisiones discrecionales que corresponderían al futuro Ejecutivo."
+        },
+        {
+          "label": "Línea del Gobierno en funciones (según lo publicado)",
+          "text": "Sostiene que ejercerá las competencias que le reconoce la ley y que ningún candidato puede recortarlas de forma arbitraria, y que el traspaso será «ejemplar»."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/07/93-requerimientos-pp-gobierno-funciones-traspaso-poderes.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-funciones-replica-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes-20261207121343.html"
+        },
+        {
+          "name": "COPE",
+          "url": "https://www.cope.es/actualidad/espana/noticias/93-exigencias-feijoo-sanchez-traspaso-poderes-veto-indultos-gasto-extraordinario-nuevos-nombramientos-20261207_3489350.html"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/07/feijoo-blinda-el-traspaso-de-poderes-con-93-exigencias-a-sanchez-reclama-conocer-sus-planes-en-cada-consejo-de-ministros-y-que-no-comprometa-al-futuro-gobierno/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Vivienda",
+      "title": "Hacienda permite aplicar ventajas del IRPF a quien convierta un local comercial en su vivienda habitual",
+      "dek": "Una consulta de la Dirección General de Tributos admite la exención por reinversión en ese caso; otras respuestas matizan cuándo vale la reducción del 60 % en alquiler.",
+      "read_minutes": 1,
+      "what": [
+        "Según elEconomista, una consulta de Tributos del 29 de octubre indica que quien compra un local y lo transforma en su vivienda habitual puede aplicar la exención por reinversión de la venta de otra vivienda.",
+        "Tributos considera vivienda habitual cualquier edificación que se use como tal, aunque no cumpla requisitos urbanísticos; se mantienen los requisitos de reinvestir en dos años y vivir en ella al menos tres.",
+        "Para alquilar la vivienda resultante, la reducción del 60 % exige que la obra sea una rehabilitación estructural; una reforma de distribución e instalaciones se queda en el 50 %.",
+        "En IVA, la consulta V1621-25 trata la venta posterior por un promotor como primera entrega sujeta a IVA si la obra es una rehabilitación."
+      ],
+      "why": "Aclara qué tratamiento fiscal puede tener una de las vías que se discuten para aumentar la oferta de vivienda, y dónde está el límite entre reforma y rehabilitación. Qué significa para ti: si manejas la compra o reforma de un inmueble, conviene confirmar el criterio con la AEAT o un asesor, porque las consultas vinculantes dependen de cada caso.",
+      "views": [
+        {
+          "label": "Criterio de Tributos (según lo publicado)",
+          "text": "Admite la exención y las ventajas cuando el inmueble acaba siendo vivienda habitual, con los mismos requisitos y límites que cualquier otra vivienda."
+        },
+        {
+          "label": "Matiz de despachos y asesores",
+          "text": "Recuerdan que las respuestas se refieren a casos concretos y que la reducción del 60 % no se aplica a reformas meramente estéticas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elEconomista",
+          "url": "https://www.eleconomista.es/legal/noticias/14034057/12/26/hacienda-permite-beneficios-fiscales-por-convertir-un-local-comercial-en-vivienda.html"
+        },
+        {
+          "name": "elEconomista",
+          "url": "https://www.eleconomista.es/legal/noticias/14028565/11/26/hacienda-permite-exenciones-en-el-irpf-por-transformar-pisos-turisticos-y-locales-en-viviendas.html"
+        },
+        {
+          "name": "Gómez-Acebo & Pombo",
+          "url": "https://ga-p.com/publicaciones/transformacion-de-locales-comerciales-en-viviendas-consecuencias-a-efectos-del-iva/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Giorgetti pide a los fondos de pensión complementarios que inviertan más en empresas italianas",
+      "dek": "El ministro de Economía cifra en unos 200.000 millones los activos de esos fondos, en su mayoría colocados fuera de Italia.",
+      "read_minutes": 1,
+      "what": [
+        "Giancarlo Giorgetti hizo el llamamiento el 7 de diciembre en Atreju, la fiesta de Hermanos de Italia, dirigido a los gestores de los fondos de pensión complementarios.",
+        "Dijo que no pide necesariamente comprar deuda pública, sino invertir en empresas productivas italianas que lo merezcan, incluido el ahorro procedente del TFR (indemnización por fin de relación laboral).",
+        "Cifró los activos en unos 200.000 millones, «en su gran mayoría» invertidos fuera del país, y calificó el reparto actual de ilógico.",
+        "No anunció ninguna medida, incentivo ni cambio normativo concreto."
+      ],
+      "why": "Muestra la línea del Gobierno italiano para canalizar ahorro interno hacia su economía, pero de momento es un llamamiento sin instrumento legal. Qué significa para ti: es un dato de contexto sobre el mercado de capitales italiano, útil si te interesa trabajar o invertir allí. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Línea de Giorgetti (según lo publicado)",
+          "text": "Defiende que el ahorro de los trabajadores depende de una Italia que funcione y crezca, y por eso debe invertirse más dentro del país."
+        },
+        {
+          "label": "Contexto de los datos",
+          "text": "La mayor parte del patrimonio de los fondos está hoy colocada fuera de Italia y el llamamiento no incluye medidas que obliguen o incentiven a cambiarlo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (edición en inglés)",
+          "url": "https://www.ansa.it/english/news/business/2026/12/07/giorgetti-appeals-to-pension-funds-to-invest-in-italy_24708e1e-dab4-48dd-91cf-47eab9438f79.html"
+        },
+        {
+          "name": "Pollar",
+          "url": "https://pollar.news/en/event/giorgetti-urges-italy-pension-investment"
+        }
+      ]
+    }
+  ]
+}
