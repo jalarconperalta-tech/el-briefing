@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-09",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "PP y Vox han presentado sus recursos por el resultado de Melilla del 29N; los expedientes ya están en la Junta Electoral Central, que debe resolver en pocos días.",
+    "Feijóo detalla que quiere unir el Ingreso Mínimo Vital y los subsidios por desempleo en una renta de activación ligada a formación y búsqueda de empleo, aún sin cuantías.",
+    "El euríbor de noviembre cerró en el 3,31 % y Hernández de Cos admite que puede hacer falta subir tipos, lo que encarecería unos 90 euros al mes una hipoteca variable media.",
+    "Para ti: las Letras del Tesoro a 12 meses superan el 3 % y el aval ICO para la primera vivienda sigue vigente hasta fin de 2027."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Tendencia",
+      "title": "Letras del Tesoro a 12 meses: rentabilidad por encima del 3 %, la más alta desde julio de 2024",
+      "fit": "Encaja con quien busca un destino de bajo riesgo para ahorro que tiene un objetivo cercano, como la entrada de una vivienda.",
+      "detail": "En la subasta del 1 de diciembre, el tipo medio a 12 meses fue del 3,071 % (marginal 3,096 %), con una demanda de unos 7.440 millones frente a 4.000 adjudicados. El Tesoro celebra hoy una subasta de letras a 3 y 9 meses y ha anunciado dos subastas más de letras antes de acabar el año.",
+      "action": "Consultar en tesoro.es el calendario de subastas y los resultados, y comparar con depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        {
+          "name": "Tesoro Público",
+          "url": "https://www.tesoro.es/en/deuda-publica/subastas/resultado-ultimas-subastas/letras-del-tesoro"
+        },
+        {
+          "name": "elEconomista",
+          "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14032617/12/26/las-letras-del-tesoro-a-12-meses-suben-al-307-en-subasta-el-interes-mas-alto-desde-julio-de-2024.html"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    },
+    {
+      "id": "o2",
+      "kind": "Ayuda",
+      "deadline": "Plazo: 31 dic 2027",
+      "title": "Aval ICO para la primera vivienda de jóvenes y familias con menores, prorrogado hasta el 31 de diciembre de 2027",
+      "fit": "Encaja con un perfil joven que prepara la compra de su primera vivienda con hipoteca y poca entrada.",
+      "detail": "Una adenda del convenio entre el Ministerio de Vivienda y el ICO, publicada en el BOE el 2 de julio de 2026, amplía hasta el 31 de diciembre de 2027 el plazo para formalizar operaciones. El aval es una garantía parcial del Estado sobre la hipoteca, no una ayuda directa. Los requisitos de edad y patrimonio conviene confirmarlos en el texto oficial.",
+      "action": "Leer la resolución en el BOE y consultar con las entidades adheridas si ofrecen la línea y en qué condiciones.",
+      "sources": [
+        {
+          "name": "BOE",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14404"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/economia/el-aval-ico-para-comprar-la-primera-vivienda-se-amplia-hasta-2027-jovenes-y-familias-ganan-dos-anos-para-solicitarlo-20261019.html"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox recurren el escrutinio de Melilla y el caso llega a la Junta Electoral Central",
+      "dek": "La Junta Electoral de Zona ya ha remitido los expedientes; la JEC debe oír a las partes y resolver en unos pocos días.",
+      "read_minutes": 2,
+      "what": [
+        "El 8 de diciembre, PP y Vox registraron recursos contra la resolución de la Junta Electoral de Zona que, el domingo, rechazó sus reclamaciones sobre el escrutinio general del viernes. Alegaban «anomalías» y posibles delitos.",
+        "Vox pide anular el resultado en varias mesas y repetir las elecciones; la Junta de Zona consideró que no había base para remitir los hechos a la Fiscalía, aunque deja abierta la denuncia directa ante los tribunales.",
+        "Según el artículo 108 de la LOREG, la JEC da audiencia a las partes un máximo de dos días y resuelve al día siguiente; después se proclaman los electos.",
+        "En Melilla, el PSOE ganó por primera vez en 33 años: 20.149 votos al Congreso frente a 15.368 del PP y 3.701 de Vox, con un diputado y dos senadores en juego."
+      ],
+      "why": "La novedad respecto a ayer es que el recurso ya está en la JEC, con plazos cortos y legalmente tasados. El resultado afecta a un diputado y dos senadores, y marca el tono del inicio de legislatura.",
+      "views": [
+        {
+          "label": "Línea de PP y Vox (según lo publicado)",
+          "text": "Sostienen que hubo irregularidades en el voto y el recuento, piden que la JEC actúe y no descartan acudir a los tribunales si no anula los resultados."
+        },
+        {
+          "label": "Junta Electoral de Zona (según lo publicado)",
+          "text": "Rechazó las reclamaciones por falta de datos suficientes para derivarlas a la Fiscalía, y señaló que los partidos pueden denunciar directamente ante la justicia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261208/pp-vox-presentan-recursos-junta-electoral-central-impugnar-elecciones-melilla_489594.html"
+        },
+        {
+          "name": "The Objective",
+          "url": "https://theobjective.com/espana/politica/2026-12-08/pp-vox-recursos-jec-resultados-29-n-melilla/"
+        },
+        {
+          "name": "COPE",
+          "url": "https://www.cope.es/emisoras/melilla/noticias/pp-vox-presentan-recursos-junta-electoral-impugnar-29n-melilla-20261208_3489777.html"
+        },
+        {
+          "name": "El Independiente",
+          "url": "https://www.elindependiente.com/espana/2026/12/08/pp-y-vox-recurren-ante-la-junta-electoral-para-impugnar-los-resultados-del-29n-en-melilla/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Feijóo propone unir el Ingreso Mínimo Vital y los subsidios por desempleo en una «renta de activación»",
+      "dek": "La prestación única iría ligada a un acuerdo de formación y búsqueda de empleo; no hay cuantías ni calendario.",
+      "read_minutes": 2,
+      "what": [
+        "El líder del PP planteó la idea al presentar su programa y ahora se concreta como una prestación única que sustituiría al IMV y a los subsidios.",
+        "Sería compatible con trabajar desde el primer día y exigiría firmar un acuerdo de formación y búsqueda de empleo con seguimiento verificable; rechazar ofertas de forma reiterada y sin causa justificada supondría perder la ayuda.",
+        "Según COPE, podría afectar a más de 3,5 millones de personas; el IMV llega hoy a unos 2,7 millones en más de 900.000 hogares.",
+        "No se han concretado cuantías, requisitos ni qué pasaría con los actuales beneficiarios."
+      ],
+      "why": "Sería una de las reformas de protección social más amplias de la legislatura, pero por ahora es una propuesta sin texto. Su alcance dependerá de los pactos con Vox y de los detalles que aún faltan.",
+      "views": [
+        {
+          "label": "Línea del PP (según lo publicado)",
+          "text": "Defiende simplificar las ayudas y que aceptar un empleo mejore siempre los ingresos del hogar, con un compromiso de formación y búsqueda activa de trabajo."
+        },
+        {
+          "label": "Contexto sobre el sistema actual (según lo publicado)",
+          "text": "Se recuerda que el IMV ya permite compatibilizar ingresos laborales (los primeros 6.000 euros no computan) y que los subsidios ya exigen aceptar ofertas adecuadas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "COPE",
+          "url": "https://www.cope.es/emisoras/catalunya/noticias/feijoo-unira-ingreso-minimo-vital-subsidios-desempleo-unica-renta-activacion-perderan-rechazan-ofertas-empleo-20261207_3489375.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/08/feijoo-agrupara-ingreso-minimo-vital-subsidios-desempleo-renta-activacion-perdera-si-rechazan-ofertas-trabajo-2067773.html"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/05/ingreso-minimo-vital-tras-la-victoria-del-pp-que-cambia-quien-lo-seguira-cobrando-y-que-es-la-renta-de-activacion/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "title": "Hernández de Cos admite que puede ser necesario subir tipos y el euríbor de noviembre cierra en el 3,31 %",
+      "dek": "El candidato a presidir el BCE lo recoge en respuestas por escrito al Parlamento Europeo; el BCE decide el 17 de diciembre.",
+      "read_minutes": 1,
+      "what": [
+        "Ante el choque de precios, Hernández de Cos escribe que «puede ser necesario subir los tipos», sin comprometer una senda y decidiendo reunión a reunión.",
+        "El euríbor a 12 meses promedió el 3,314 % en noviembre, frente al 2,217 % de un año antes y 0,75 puntos más que en octubre.",
+        "Una hipoteca variable de 150.000 euros a 25 años con diferencial de un punto pasaría de 728 a 818 euros al mes, unos 90 más.",
+        "La facilidad de depósito está en el 2,50 % y la inflación de la zona euro fue del 3,7 % en noviembre, según el avance de Eurostat."
+      ],
+      "why": "El mercado ya descuenta en buena parte una subida, y la cuota de las hipotecas variables se actualiza según la media del euríbor en el mes de revisión. Qué significa para ti: si tu proyecto incluye una hipoteca, conviene simular cuotas con euríbor y tipos más altos y comparar fija, variable y mixta; hay que tener en cuenta que, pasados tres años, cambiar de variable a fija no puede llevar comisión.",
+      "views": [
+        {
+          "label": "Lectura de Hernández de Cos (según lo publicado)",
+          "text": "Subir tipos puede ser necesario si los precios siguen presionando, sin fijar de antemano una senda."
+        },
+        {
+          "label": "Lectura del mercado (según lo publicado)",
+          "text": "Descuenta con alta probabilidad una subida de 25 puntos básicos el 17 de diciembre, que ya estaría reflejada en el euríbor actual."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "url": "https://www.estrelladigital.es/economia/hernandez-de-cos-subidas-tipos-bce-hipoteca-variable-euribor-3314/20261208064500454798.html"
+        },
+        {
+          "name": "Euribor.com.es",
+          "url": "https://www.euribor.com.es/2026/12/08/hernandez-de-cos-no-descarta-subir-tipos-90-euros-mas-de-hipoteca"
+        },
+        {
+          "name": "Rankia",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7573287-euribor-hoy-1-diciembre-2026"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "La recaudación tributaria sigue en máximos: Hacienda ingresa en 2026 más que en todo 2018",
+      "dek": "Los últimos datos de la Agencia Tributaria muestran un alza del 10 % anual, con el IRPF y Sociedades al frente.",
+      "read_minutes": 1,
+      "what": [
+        "Según El Debate, con datos de la Agencia Tributaria, los ingresos acumulados suman 248.326 millones de euros, un 10 % más que un año antes.",
+        "El IRPF aporta 118.068 millones (+12,5 %), Sociedades 18.877 millones (+25,8 %) y el IVA 81.181 millones (+8,1 %).",
+        "Los impuestos especiales sobre hidrocarburos caen un 13,2 % por medidas temporales de alivio y el impuesto a la banca recauda 1.351 millones (-5,1 %).",
+        "Un estudio citado atribuye parte del aumento a la inflación y a no ajustar los tramos del IRPF, con un coste para los contribuyentes de unos 24.184 millones."
+      ],
+      "why": "El dato condiciona el margen del próximo Gobierno para rebajar impuestos o gastar más, y alimenta el debate sobre la deflactación del IRPF. Qué significa para ti: si declaras IRPF, aumenta el interés de aprovechar deducciones y fórmulas de ahorro fiscal antes del cierre del año.",
+      "views": [
+        {
+          "label": "Explicación citada en el análisis",
+          "text": "La recaudación crece sobre todo por la inflación y por no ajustar los tramos del IRPF, de modo que muchos contribuyentes pagan más sin aumento real de su renta."
+        },
+        {
+          "label": "Matiz de los datos",
+          "text": "No todas las figuras suben: los impuestos sobre hidrocarburos y el de la banca bajan, y el IRPF concentra más de la mitad del aumento según Artículo 14."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/economia/20261209/nuevo-record-recaudacion-hacienda-ingresa-20-impuestos-ocho-meses-2026-todo-2018_486492.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/economia/hacienda-hace-caja-con-los-salarios-y-las-pensiones-el-irpf-aporta-mas-del-53-del-aumento-de-la-recaudacion-record-20261201.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Mundo",
+      "label": "Italia · Banca",
+      "title": "Intesa Sanpaolo pagará más en efectivo a los accionistas de MPS si alcanza el 90 % de la oferta",
+      "dek": "La mejora, que el banco califica de definitiva, busca permitir la exclusión de bolsa de Monte dei Paschi.",
+      "read_minutes": 1,
+      "what": [
+        "Si Intesa llega al 90 % del capital de MPS, pagará 1,55 euros en efectivo por acción en lugar de 1,25, unos 900 millones más.",
+        "El canje base es de 1,664 acciones nuevas de Intesa por cada acción de MPS; con la mejora, cada título valdría 10,99 euros, frente a un precio de mercado de 10,84.",
+        "La oferta tiene un valor de 32.600 millones, que sube a 33.500 millones con el pago condicionado, y vence el 22 de enero.",
+        "El 90 % no es condición para que la oferta prospere, solo para el pago adicional."
+      ],
+      "why": "Sería una de las mayores operaciones bancarias de Europa y reordenaría el sector financiero italiano. Por ahora es una oferta abierta, con aceptaciones iniciales bajas según la prensa. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Posición de Intesa (según lo publicado)",
+          "text": "Presenta las condiciones como definitivas y vincula el pago extra a la salida de bolsa de MPS, que facilitaría una integración posterior."
+        },
+        {
+          "label": "Posición del mercado (según lo publicado)",
+          "text": "Las aceptaciones iniciales son bajas y los grandes inversores se esperan a decidir más cerca del cierre del plazo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (vía AOL)",
+          "url": "https://www.aol.com/articles/italys-intesa-pay-more-cash-163810000.html"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/intesa-sanpaolo-launches-345bn-cashandshare-offer-for-monte-dei-paschi-5043303"
+        }
+      ]
+    }
+  ]
+}

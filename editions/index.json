@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "stories": 5,
+      "opportunities": 2,
+      "headlines": [
+        "PP y Vox recurren el escrutinio de Melilla y el caso llega a la Junta Electoral Central",
+        "Feijóo propone unir el Ingreso Mínimo Vital y los subsidios por desempleo en una «renta de activación»",
+        "Hernández de Cos admite que puede ser necesario subir tipos y el euríbor de noviembre cierra en el 3,31 %"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "stories": 4,
       "opportunities": 0,
