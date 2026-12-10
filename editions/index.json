@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "stories": 6,
+      "opportunities": 1,
+      "headlines": [
+        "La Junta Electoral Central estudia el viernes los recursos de PP y Vox por el resultado de Melilla",
+        "La fundación de Vox reclama una «coalición bien entendida» con el PP y un eje mediterráneo con Le Pen y Meloni",
+        "El euríbor baja del 3,3 % a una semana de la reunión del BCE y la media de diciembre se acerca a la de noviembre"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "stories": 5,
       "opportunities": 2,

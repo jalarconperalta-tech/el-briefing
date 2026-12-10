@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-10",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "La Junta Electoral Central estudia el viernes los recursos de PP y Vox por Melilla; la Junta de Zona ya los rechazó y PP y Vox impulsan además una comisión de investigación.",
+    "La fundación de Vox pide una coalición con el PP y un eje mediterráneo con Le Pen y Meloni; Abascal interviene el sábado en Roma.",
+    "El euríbor cae al 3,296 % antes de que el BCE decida el 17 de diciembre y la Fed sube tipos hasta el 4-4,25 %.",
+    "Para ti: las Letras del Tesoro a 9 meses rozan el 3 %, su nivel más alto desde 2024."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Tendencia",
+      "title": "Letras del Tesoro: la rentabilidad a 9 meses roza el 3 %, la más alta en más de dos años",
+      "fit": "Encaja con quien busca un destino de bajo riesgo para ahorro que tiene un objetivo cercano, como la entrada de una vivienda.",
+      "detail": "En la subasta del 9 de diciembre el Tesoro colocó 1.520,82 millones en letras a 9 meses con un interés marginal del 2,987 % (peticiones de 2.771 millones) y 795,23 millones a 3 meses al 2,732 %. La semana anterior, las letras a 12 meses adjudicaron al 3,096 %. Las letras están ligadas a las expectativas de subida del BCE.",
+      "action": "Consultar en tesoro.es los resultados y el calendario de subastas, y comparar con depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/las-letras-del-tesoro-a-nueve-meses-rozan-el-3-y-pagan-el-interes-mas-alto-en-mas-de-dos-anos.html"
+        },
+        {
+          "name": "Tesoro Público",
+          "url": "https://www.tesoro.es/en/deuda-publica/subastas/resultado-ultimas-subastas/letras-del-tesoro"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La Junta Electoral Central estudia el viernes los recursos de PP y Vox por el resultado de Melilla",
+      "dek": "Ambos partidos elevan a la JEC las quejas ya rechazadas por la Junta de Zona; el PSOE las niega y PP y Vox piden además una comisión de investigación.",
+      "read_minutes": 2,
+      "what": [
+        "La JEC se reúne este viernes y, entre otros asuntos, debatirá los recursos de PP y Vox contra el resultado del 29N en Melilla, donde el PSOE logró el único diputado y los dos senadores tras 33 años de dominio del PP.",
+        "Los escritos no son idénticos. Comparten dos argumentos: un cruce de frontera que consideran inusual de españoles desde Marruecos por Beni Enzar y una supuesta inducción del voto dentro de los centros.",
+        "La Junta Electoral de Zona ya desestimó ambas reclamaciones. Fuentes de esa Junta citadas por El País creen probable que la JEC también las rechace porque parte de lo pedido excede sus competencias.",
+        "PP y Vox impulsan además una comisión de investigación en el Congreso sobre las garantías del sistema electoral, según Vozpópuli."
+      ],
+      "why": "Los plazos de la JEC son cortos y, si rechaza los recursos, el litigio podría seguir en los tribunales. El resultado afecta a un diputado y dos senadores en un Congreso en el que PP y Vox suman 184 escaños, y llega mientras negocian el futuro Gobierno.",
+      "views": [
+        {
+          "label": "PP y Vox (según sus recursos)",
+          "text": "Sostienen que hubo un tránsito fronterizo atípico y presión al voto dentro de los colegios, y piden a la JEC que aclare lo ocurrido y actúe dentro de sus competencias."
+        },
+        {
+          "label": "PSOE (según la delegada del Gobierno)",
+          "text": "Sabrina Moh califica las acusaciones de «totalmente falsas» y recuerda que en Ceuta también subió mucho la participación sin que hubiera reclamaciones; allí ganó el PP."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/los-argumentos-de-pp-y-vox-contra-el-resultado-de-melilla-supuesta-inscripcion-de-electores-ausentes-y-un-triple-transito-en-frontera.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/politica/la-junta-electoral-de-melilla-tumba-los-recursos-de-pp-y-vox-por-el-29n-y-no-repetira-las-elecciones/"
+        },
+        {
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/politica/pp-y-vox-impulsan-una-comision-de-investigacion-sobre-el-censo-y-piden-impugnar-el-resultado-melilla.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La fundación de Vox reclama una «coalición bien entendida» con el PP y un eje mediterráneo con Le Pen y Meloni",
+      "dek": "La Fundación Disenso fija su visión del futuro Gobierno mientras PP y Vox negocian primero el programa; Abascal viaja a Roma el sábado.",
+      "read_minutes": 2,
+      "what": [
+        "La Fundación Disenso, presidida por Santiago Abascal, defiende un Gobierno de PP y Vox y pide «no anteponer el egoísmo de partido»; subraya que ambos suman 184 diputados.",
+        "Se desmarca de las coaliciones de PSOE con Podemos y Sumar: dice que Vox tiene «cuerpo doctrinal propio» y que aquellas fuerzas no daban la mayoría por sí solas.",
+        "Plantea un «eje mediterráneo» de España, Francia e Italia con Le Pen y Meloni como aliadas y pide aprovechar los lazos internacionales de Vox en el Gobierno.",
+        "Según El País, Abascal intervendrá el sábado en Atreju, el festival juvenil de Fratelli d'Italia, en Roma; Le Pen habló allí de una alianza de Italia, Francia y España para dar «una nueva dirección» a la UE. Vox aún no ha dicho si quiere entrar en el Gobierno."
+      ],
+      "why": "La propuesta marca la agenda de la negociación entre PP y Vox, que de momento trata el programa y después los cargos. Su dimensión europea importa porque una política exterior alineada con Roma y París podría cambiar posiciones de España en Bruselas en asuntos como el Pacto Verde.",
+      "views": [
+        {
+          "label": "Fundación Disenso (según Europa Press y El Mundo)",
+          "text": "Considera que solo una coalición bien entendida aprovechará la «oportunidad histórica» tras el 29N y que el Gobierno debe contar con la red internacional de Vox para reorganizar el papel de España en Europa."
+        },
+        {
+          "label": "Lectura de El País",
+          "text": "Interpreta el planteamiento como parte de un proyecto para «deconstruir» la integración europea y devolver poder a los Estados, y señala que Abascal aún no ha confirmado si aceptará un cargo en el Gobierno."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-fundacion-vox-aboga-gobierno-coalicion-llama-no-anteponer-egoismo-tener-ambicion-20261209124406.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "title": "El euríbor baja del 3,3 % a una semana de la reunión del BCE y la media de diciembre se acerca a la de noviembre",
+      "dek": "El dato diario es del 3,296 %; la media provisional del mes es del 3,326 %, de la que saldrán las revisiones hipotecarias de enero.",
+      "read_minutes": 1,
+      "what": [
+        "El euríbor a 12 meses se situó el miércoles en el 3,296 %, siete milésimas menos que el día anterior y por debajo de la media de noviembre (3,314 %, la más alta desde julio de 2024).",
+        "La media provisional de diciembre es del 3,326 %, frente al 2,267 % de diciembre de 2025. Las revisiones de enero se calcularán con la media final del mes.",
+        "Para una hipoteca de 150.000 euros a 25 años con euríbor más un punto, la cuota pasaría de unos 732 a unos 819 euros al mes en una revisión anual (unos 87 euros más).",
+        "El BCE decide el 17 de diciembre: el mercado daba en octubre cerca de un 80 % de probabilidad a una subida de 25 puntos básicos hasta el 2,75 %."
+      ],
+      "why": "La subida del BCE ya está en buena parte descontada, así que lo que más puede mover el euríbor es el mensaje sobre 2027. Qué significa para ti: si prevés una hipoteca variable, conviene simular cuotas con euríbor más altos y comparar fija, mixta y variable; la decisión del 17 de diciembre es la fecha clave.",
+      "views": [
+        {
+          "label": "Si el BCE hace una pausa larga (Expansión)",
+          "text": "El euríbor podría moderarse y diciembre cerraría por debajo de noviembre, poniendo fin a la racha de subidas de la media mensual."
+        },
+        {
+          "label": "Si el BCE abre la puerta a más subidas (Expansión)",
+          "text": "El euríbor podría superar el 3,4 % por primera vez desde 2024 y encarecer más las revisiones de principios de 2027."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/09/euribor-hoy-9-diciembre-euribor-cae-3-3-alivia-parcialmente-hipotecados.html"
+        },
+        {
+          "name": "Merca2",
+          "url": "https://www.merca2.es/2026/12/07/euribor-hoy-media-mensual-3339-2568526/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda podrá embargar el saldo completo de una cuenta si procede de ingresos no protegidos, y el SMI sube a 1.286 euros en enero",
+      "dek": "Se protege la parte del salario o la pensión que no supera el SMI; el resto de ingresos de la cuenta es embargable.",
+      "read_minutes": 1,
+      "what": [
+        "Está prohibido embargar la parte del salario o la pensión que no supere el SMI, hoy en 1.221 euros brutos al mes en 14 pagas y 1.286 a partir del 1 de enero, según Heraldo.",
+        "Un criterio del TEAC establece que, si la cuenta recibe solo ingresos embargables, como una ayuda familiar, todo el saldo lo es; si se mezclan, se presume que lo primero que se gasta es la parte protegida.",
+        "Una resolución de la AEAT publicada en el BOE el 16 de junio regula el procedimiento para embargar telemáticamente dinero en cuentas de proveedores de servicios de pago.",
+        "La prestación por desempleo y otras prestaciones de la Seguridad Social tienen la misma protección que el sueldo."
+      ],
+      "why": "El embargo se hace por vía telemática y el límite que debe respetar Hacienda sube con el SMI en enero. Qué significa para ti: es útil para un episodio de divulgación fiscal; en la práctica, conviene separar en cuentas distintas los ingresos protegidos de otros ingresos y revisar en la sede electrónica si hay embargos.",
+      "views": [
+        {
+          "label": "Agencia Tributaria (según el BOE y el criterio del TEAC)",
+          "text": "Busca cobrar las deudas por vía telemática y puede embargar toda la parte de la cuenta que no proceda de ingresos protegidos."
+        },
+        {
+          "label": "Contribuyentes y asesores (según lo publicado)",
+          "text": "Recuerdan que el salario y la pensión hasta el SMI son inembargables y recomiendan comprobar en la sede electrónica si existe algún embargo sobre la cuenta."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/09/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-mayores-smi-2073381.html"
+        },
+        {
+          "name": "BOE",
+          "url": "https://www.boe.es/boe/dias/2026/06/16/pdfs/BOE-A-2026-13031.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Economía y BCE · Mercados",
+      "title": "La Fed sube los tipos 25 puntos básicos hasta el 4-4,25 % y anticipa más subidas en 2027",
+      "dek": "Es la segunda subida del año; el mercado la esperaba, pero las previsiones fortalecieron el dólar y el euro tocó los 1,08.",
+      "read_minutes": 1,
+      "what": [
+        "La Reserva Federal, presidida por Kevin Warsh, elevó el tipo de referencia 25 puntos básicos, hasta una horquilla del 4 % al 4,25 %, pese a las peticiones de Trump de rebajarlo.",
+        "Sus proyecciones apuntan a más subidas en 2027, hasta cerca del 4,6 % según elDiario.es, dos adicionales según Cinco Días.",
+        "El euro llegó a caer a 1,08 dólares, mínimos de 21 meses, y se movió después cerca de 1,087; el bono estadounidense a 10 años quedó por debajo del 5 %.",
+        "La Fed atribuye la decisión a una inflación que sigue elevada y describe la actividad económica como sólida."
+      ],
+      "why": "Tipos más altos en EE. UU. refuerzan el dólar y presionan a los bancos centrales europeos en un momento en que el BCE decide el 17 de diciembre. Qué significa para ti: para quien invierta en bolsa estadounidense, un dólar más fuerte y tipos más altos cambian el coste del dinero y los rendimientos del ahorro en euros.",
+      "views": [
+        {
+          "label": "Reserva Federal (según su comunicado)",
+          "text": "Defiende que la subida ayuda a devolver la inflación al 2 % y que la economía crece a un ritmo sólido."
+        },
+        {
+          "label": "Presidente Trump (según Europa Press)",
+          "text": "Afirma que la Fed «está haciendo todo lo posible por acabar» con lo que podría ser la mejor economía de la historia de EE. UU."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/reserva-federal-desoye-trump-vuelve-subir-tipos-interes-cuarto-punto-escalada-inflacion_1_13724883.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-09/la-bolsa-y-el-ibex-35.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Economía y BCE · Europa",
+      "title": "Lagarde sitúa en unos 3.000 euros el límite de tenencia de euros digitales por persona",
+      "dek": "El tope busca limitar la fuga de depósitos bancarios; no restringe el efectivo ni el dinero en cuentas tradicionales.",
+      "read_minutes": 1,
+      "what": [
+        "Christine Lagarde afirmó en un acto del Financial Times que cada persona podrá mantener unos 3.000 euros digitales.",
+        "El límite se aplica solo a la cuenta de euros digitales; el dinero en cuentas bancarias y el efectivo no quedan limitados.",
+        "El BCE ha explicado que el tope evita fugas de depósitos en un pánico bancario; Lagarde sostiene que el impacto sobre la demanda de depósitos no será «especialmente significativo».",
+        "La cifra no es nueva: los colegisladores pidieron el año pasado un análisis del BCE con topes de entre 500 y 3.000 euros."
+      ],
+      "why": "El euro digital sigue en negociación legislativa y la cifra aclara uno de los puntos más debatidos. Tiene interés para quien siga la regulación de pagos y de banca, aunque aún no hay fecha cerrada de implantación.",
+      "views": [
+        {
+          "label": "BCE (según Lagarde)",
+          "text": "Un límite bajo protege la estabilidad financiera y mantiene limitado el efecto sobre los depósitos."
+        },
+        {
+          "label": "Sector bancario (según Cinco Días)",
+          "text": "Teme que el euro digital desplace depósitos y reduzca su capacidad de conceder crédito a familias y empresas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/criptoactivos/2026-12-09/christine-lagarde-situa-en-3000-euros-el-limite-maximo-de-tenencia-del-euro-digital-por-persona.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://es.euronews.com/my-europe/2026/07/09/lagarde-a-euronews-mientras-avanzan-las-negociaciones-el-euro-digital-no-sustituira-al-efe"
+        }
+      ]
+    }
+  ]
+}
