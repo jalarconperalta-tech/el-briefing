@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-11",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "PP y Vox confirman las primeras reuniones presenciales: avanzan en el programa, pero aún no han hablado de si Vox entrará en el Gobierno; el PP apunta a un acuerdo antes del 23 de diciembre.",
+    "Ambos partidos coinciden en sustituir la Ley de Memoria Democrática por una «Ley de Concordia», y el PP confirma que derogará la amnistía de forma simbólica.",
+    "La negociación del presupuesto de la UE 2028-2034 pasa a la segunda quincena de enero tras la carta de Sánchez; Meloni la había calificado de «inaceptable».",
+    "En fiscalidad, Gestha prevé que se prorroguen las deducciones por coche eléctrico y eficiencia energética, que caducan el 31 de diciembre, y la OCDE sitúa la presión fiscal en España en el 37,6 % del PIB."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox confirman las primeras reuniones presenciales y avanzan en el programa, sin hablar aún de cargos",
+      "dek": "Un comunicado conjunto habla de «ánimo de entendimiento total»; el PP aspira a cerrar el acuerdo programático antes del 23 de diciembre, cuando se constituyen las Cortes.",
+      "read_minutes": 2,
+      "what": [
+        "PP y Vox difundieron el jueves un comunicado conjunto: los equipos negociadores han mantenido ya encuentros presenciales y las conversaciones «van en la línea correcta».",
+        "Avanzan en lo programático y en los «ejes de actuación» del nuevo Ejecutivo, pero aún no han abordado «las fórmulas de colaboración»: no se ha tratado si Vox entrará en el Gobierno ni con qué carteras.",
+        "Se comprometen a la discreción para evitar que el «ruido mediático» perjudique el clima y a hacer públicos todos los acuerdos que cierren. Según El Mundo, el siguiente paso serían reuniones sectoriales «punto por punto».",
+        "Feijóo espera cerrar el acuerdo programático antes del 23 de diciembre y la portavoz del PP, Ester Muñoz, aseguró que para esa fecha habrá pacto. El debate de investidura se sitúa tras Reyes."
+      ],
+      "why": "El acuerdo programático es la primera fase: después vendría el reparto de carteras, si Vox decide entrar. Los plazos coinciden con la constitución de las Cortes y con el traspaso de poderes con el Gobierno en funciones, que empieza el lunes 14 en La Moncloa. Qué significa para ti: las medidas fiscales y de vivienda que recojan en el programa condicionarán los cambios de impuestos y ayudas de 2027.",
+      "views": [
+        {
+          "label": "PP y Vox (comunicado conjunto)",
+          "text": "Dicen que las conversaciones avanzan en el ámbito programático, que el ánimo de entendimiento es «total» y que primero se acuerdan las ideas y medidas y después se tratan los cargos."
+        },
+        {
+          "label": "PSOE (según El País, citando a Europa Press)",
+          "text": "Acusa al PP de querer «reabrir conflictos» y de asumir posturas de Vox para poder formar Gobierno, y afirma que seguirá defendiendo los derechos y la convivencia conquistados."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-vox-avanzan-negociacion-va-linea-correcta-abascal-no-aclaran-si-entran-gobierno-20261210182119.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox preparan una «Ley de Concordia» para sustituir a la de Memoria Democrática, y el PP derogará la amnistía",
+      "dek": "Según El Mundo, ambos partidos coinciden en el texto sustitutivo; el PP precisa que la derogación de la amnistía sería simbólica y el PSOE avisa de que se reabren conflictos.",
+      "read_minutes": 2,
+      "what": [
+        "Fuentes de la negociación citadas por El Mundo señalan que PP y Vox no ven ningún «fleco» en este ámbito: elaborarán una Ley de Concordia que sustituya a la de Memoria Democrática, valore la Transición en su preámbulo y reconozca a «todas las víctimas».",
+        "La idea es mantener la búsqueda e identificación de desaparecidos y «blindar» la financiación de los trabajos en las fosas; según el diario, la mayor parte del resto del proceso de memoria decaería.",
+        "Ester Muñoz confirmó en Cope que el PP derogará también la ley de amnistía. El País subraya que será una derogación simbólica, porque no tiene efectos retroactivos sobre quienes ya han visto extinguida su responsabilidad penal.",
+        "El programa de Vox incluye derogar la Ley de Memoria Democrática (punto 46) y el del PP propone sustituirla por una «norma de concordia»."
+      ],
+      "why": "Sería uno de los primeros cambios legislativos de fondo del nuevo Gobierno, con mayoría absoluta de PP y Vox en el Congreso. Se trata de un acuerdo adelantado por fuentes de la negociación, aún sin texto ni calendario oficiales.",
+      "views": [
+        {
+          "label": "PP y Vox (según El Mundo y El País)",
+          "text": "Consideran que la ley vigente es «sectaria», que se pactó con Bildu y que amplía la represión franquista hasta los años 80; defienden una norma que equipare a todas las víctimas y honre la Transición."
+        },
+        {
+          "label": "PSOE (según Europa Press, recogido por El País)",
+          "text": "Sostiene que la amnistía de 2024 ha servido para impulsar la convivencia, el diálogo y la reconciliación en Cataluña, y acusa al PP de querer «reabrir conflictos»."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · Europa",
+      "title": "El presupuesto europeo 2028-2034 se aplaza a enero después de que Sánchez pidiera retirarlo de la cumbre de diciembre",
+      "dek": "Costa traslada el debate a la segunda quincena de enero y deja una minicumbre el día 16; el PP dice que se enteró de la carta por los medios.",
+      "read_minutes": 1,
+      "what": [
+        "Pedro Sánchez, presidente en funciones, escribió a António Costa para decir que no puede negociar ni comprometerse a un acuerdo sobre el Marco Financiero Plurianual en el actual contexto institucional.",
+        "Tras hablar con Feijóo y con otros dirigentes, Costa aplaza el debate a una reunión en la segunda quincena de enero de 2027; la fecha está por fijar. El día 16 de diciembre habrá una minicumbre con asuntos como los nombramientos del BCE.",
+        "El País y El Mundo recogen que la decisión sorprendió a Bruselas y a las representaciones de los Veintisiete, y que Costa habría expresado su disgusto.",
+        "Este lunes 14 Sánchez y Feijóo se reúnen en La Moncloa para iniciar el traspaso de poderes y abordar la posición de España en la cumbre."
+      ],
+      "why": "El presupuesto comunitario fija el reparto de los fondos agrícolas y de cohesión de los próximos siete años, de los que España es receptor. Posponerlo permite que lo negocie el Gobierno que salga de la investidura, previsiblemente tras Reyes.",
+      "views": [
+        {
+          "label": "Gobierno en funciones (Sánchez)",
+          "text": "Argumenta que la legislación española y la jurisprudencia del Tribunal Supremo impiden a un Ejecutivo en funciones adoptar decisiones que condicionen sustancialmente al siguiente."
+        },
+        {
+          "label": "PP (según El Mundo)",
+          "text": "Sin entrar en el contenido de la carta, quiere dejar constancia de que se enteró a través de los medios de comunicación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Meloni califica de «inaceptable» la propuesta de presupuesto de la UE y dice que un acuerdo está «lejos»",
+      "dek": "Lo dijo en el Parlamento italiano antes de que se aplazara la negociación; defiende su derecho de veto para proteger los intereses de Italia.",
+      "read_minutes": 1,
+      "what": [
+        "Meloni afirmó ante el Congreso italiano que la propuesta sobre la mesa para el presupuesto 2028-2034 les resulta «inaceptable» y que la posibilidad de un acuerdo está «aún lejos».",
+        "Aseguró que Italia no firmará por un «plazo artificial» y que solo lo hará con «un acuerdo justo para Italia y sensato para Europa».",
+        "Según ANSA, defendió también ante el senador Mario Monti el uso del veto para proteger los intereses italianos en la UE.",
+        "Según Europa Press, Costa preveía enviar un nuevo borrador esta semana; después se supo que el debate pasa a enero."
+      ],
+      "why": "Italia comparte con España la defensa de la política agrícola y de cohesión frente a los llamados «frugales», como Países Bajos o Alemania, que piden más recortes. El aplazamiento da más tiempo a una negociación con posiciones muy alejadas.",
+      "views": [
+        {
+          "label": "Italia (Meloni)",
+          "text": "Pide apoyos fuertes para las políticas tradicionales y rechaza cerrar un acuerdo solo por cumplir un calendario."
+        },
+        {
+          "label": "«Frugales» (según Europa Press)",
+          "text": "Países como Países Bajos o Alemania reclaman más recortes en el volumen del presupuesto común."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-meloni-considera-inaceptable-actual-propuesta-proximo-presupuesto-ue-20261210131633.html"
+        },
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/2026/12/10/meloni-defends-use-of-veto-to-protect-italy-interests-in-eu_2b9125b3-bef5-44ac-a4a8-f46a904c2de6.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Gestha prevé que se prorroguen las deducciones del IRPF por coche eléctrico y eficiencia energética, que caducan el 31 de diciembre",
+      "dek": "El sindicato de técnicos de Hacienda publica su decálogo de cierre de año con los incentivos que vencen y las novedades de los últimos reales decretos-ley.",
+      "read_minutes": 2,
+      "what": [
+        "Gestha cree probable que el nuevo Gobierno prorrogue las deducciones por compra de coche eléctrico y por mejora de la eficiencia energética; si no, terminan el 31 de diciembre.",
+        "Coche eléctrico nuevo: 15 % de deducción, con precio máximo de 45.000 euros más IVA y base máxima de 20.000. Debe matricularse antes del 31 de diciembre de 2026, o en 2027 si se paga un 25 % a cuenta antes de esa fecha.",
+        "Eficiencia energética en vivienda: 20 % o 40 % según la mejora (hasta 5.000 o 7.500 euros) y 60 % en edificios residenciales. La deducción se aplica en 2026 si el certificado se obtiene antes de fin de año. El autoconsumo renovable (10 % o 20 %) y el punto de recarga (15 %) solo se mantienen en 2026.",
+        "Los pagos deben hacerse por medios bancarios, no en efectivo. Europa Press recoge además trucos de la AEDAF, como negociar retribución en especie antes del 31 de diciembre."
+      ],
+      "why": "Las deducciones dependen de fechas muy concretas y de la prórroga que decida el nuevo Gobierno, que aún no está confirmada. Qué significa para ti: si vas a reformar una vivienda o instalar autoconsumo, conviene tener certificado, factura y pago bancarizado antes de fin de año y comprobar si se prorroga.",
+      "views": [
+        {
+          "label": "Si se prorrogan (Gestha lo considera probable)",
+          "text": "Las deducciones seguirían disponibles en la renta de 2027 sin necesidad de completar las obras o la matriculación antes de fin de año."
+        },
+        {
+          "label": "Si no se prorrogan",
+          "text": "Solo se podrán aplicar a lo realizado antes del 31 de diciembre, con las salvedades indicadas (pago a cuenta del 25 % en el coche, certificado en 2027 en eficiencia)."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press (Gestha)",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-gestha-cree-nuevo-gobierno-prorrogara-deducciones-vehiculo-electrico-eficiencia-energetica-20261210104311.html"
+        },
+        {
+          "name": "Europa Press (últimos días para ahorrar IRPF)",
+          "url": "https://www.europapress.es/economia/noticia-ultimos-dias-ahorrar-irpf-hacienda-hacer-antes-31-diciembre-deducciones-aplicar-renta-20261210144226.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "La presión fiscal en España sube al 37,6 % del PIB en 2025, el triple que la media de la OCDE",
+      "dek": "Es el máximo de la serie histórica en España; la media de la OCDE alcanza el 34,2 %, pero Francia o Italia siguen por encima.",
+      "read_minutes": 1,
+      "what": [
+        "Según la OCDE (Revenue Statistics 2026), la presión fiscal en España fue del 37,6 % del PIB en 2025, nueve décimas más que el año anterior; la media de la OCDE subió tres décimas, hasta un récord del 34,2 %.",
+        "La brecha con la media se amplía a 3,4 puntos, frente a seis décimas hace una década.",
+        "Desde 2010 España acumula 6,5 puntos de aumento; por delante en subida están Eslovaquia, Grecia y México.",
+        "Francia (44,2 %), Dinamarca y Austria (43,7 %) e Italia (43,1 %) lideran la tabla."
+      ],
+      "why": "El dato llega cuando el nuevo Gobierno se prepara para afrontar las cuentas de 2027. La presión fiscal mide impuestos y cotizaciones sociales respecto al PIB, no lo que paga cada contribuyente.",
+      "views": [
+        {
+          "label": "Lectura de Europa Press",
+          "text": "Subraya que el aumento español triplica el de la media de la OCDE y que la distancia con ella nunca había sido tan grande."
+        },
+        {
+          "label": "Lectura de elDiario.es",
+          "text": "Destaca que, pese al máximo, España sigue lejos de las grandes economías del euro, como Francia o Italia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/fiscal-00347/noticia-presion-fiscal-espana-376-distancia-media-ocde-342-crecer-triple-2025-20261210110056.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/presion-fiscal-espana-toco-maximos-2025-37-6-pib-lejos-grandes-euro_1_13726373.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-10/la-presion-fiscal-en-espana-crece-tres-veces-mas-que-la-de-la-ocde-y-se-situa-en-el-376.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "La vivienda se encarece un 10,5 % en las capitales de provincia en el tercer trimestre, con Teruel a la cabeza",
+      "dek": "El barómetro de Gloval sitúa el metro cuadrado en 2.365 euros; el INE da un 11,9 % interanual para el conjunto del país.",
+      "read_minutes": 1,
+      "what": [
+        "El valor medio del metro cuadrado en las capitales de provincia fue de 2.365 euros en el tercer trimestre, un 10,5 % más que hace un año y 1,6 puntos menos que en el trimestre anterior (Gloval, adelantado por Expansión).",
+        "Las mayores subidas fueron Teruel (18,44 %), Soria (17,93 %), Ciudad Real (17,89 %), Segovia (17,64 %) y Toledo (16,79 %); ninguna capital supera ya el 20 %.",
+        "Los precios subieron en todas las capitales y por encima del 10 % en 34, tres menos que en el trimestre anterior.",
+        "El índice del INE para el conjunto del país marcó un 11,9 % interanual en el tercer trimestre."
+      ],
+      "why": "El ritmo de subida se modera, pero los precios siguen creciendo con la oferta escasa y suben más en capitales de valores absolutos contenidos. Qué significa para ti: quien planifique una compra en los próximos años debe contar con precios todavía al alza, y comparar ahorro, hipoteca y ayudas antes de fijar el presupuesto.",
+      "views": [
+        {
+          "label": "Barómetro Gloval (capitales de provincia)",
+          "text": "Mide un 10,5 % interanual y ve una presión que ya no se concentra solo en los mercados tradicionalmente más caros."
+        },
+        {
+          "label": "INE (conjunto de España)",
+          "text": "Registra una subida del 11,9 % interanual en el tercer trimestre para el conjunto del país."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/11/vivienda-encarece-media-10-5-capitales-asi-estan-precios.html"
+        },
+        {
+          "name": "Alimarket (INE, tercer trimestre)",
+          "url": "https://www.alimarket.es/construccion/noticia_amp/435557/el-precio-de-la-vivienda-crece-un-12--en-el-tercer-trimestre-y-las-firmas-hipotecarias-suben-un-11-"
+        }
+      ]
+    }
+  ]
+}

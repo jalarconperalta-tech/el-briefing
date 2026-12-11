@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "stories": 7,
+      "opportunities": 0,
+      "headlines": [
+        "PP y Vox confirman las primeras reuniones presenciales y avanzan en el programa, sin hablar aún de cargos",
+        "PP y Vox preparan una «Ley de Concordia» para sustituir a la de Memoria Democrática, y el PP derogará la amnistía",
+        "El presupuesto europeo 2028-2034 se aplaza a enero después de que Sánchez pidiera retirarlo de la cumbre de diciembre"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "stories": 6,
       "opportunities": 1,
