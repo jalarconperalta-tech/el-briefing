@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "stories": 7,
+      "opportunities": 0,
+      "headlines": [
+        "Vox pone un plazo de mes y medio para que el nuevo Gobierno arranque mientras PP y Vox siguen con el programa, sin hablar aún de cargos",
+        "El Gobierno en funciones pide aplazar la votación de la UE sobre las sanciones a Delcy Rodríguez, en lugar de votar en contra como exigía el PP",
+        "La Junta Electoral Central rechaza los recursos de PP y Vox y no repetirá las elecciones en Melilla"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "stories": 7,
       "opportunities": 0,

@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-12",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Vox fija un plazo de mes y medio para que el nuevo Gobierno arranque, mientras PP y Vox siguen con el programa sin hablar aún de cargos.",
+    "El Gobierno en funciones pide aplazar la votación de la UE sobre las sanciones a Delcy Rodríguez y la JEC rechaza repetir las elecciones en Melilla.",
+    "El euríbor sube al 3,298 % y la media provisional de diciembre, 3,317 %, es la que se aplicará en las revisiones de enero.",
+    "Fiscalidad: el TEAC permite embargar el saldo completo si procede de ingresos no protegidos y la UE sube los impuestos mínimos al tabaco."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Vox pone un plazo de mes y medio para que el nuevo Gobierno arranque mientras PP y Vox siguen con el programa, sin hablar aún de cargos",
+      "dek": "Garriga apuesta por «un gobierno único» con acuerdo programático; Figaredo asegura que el pacto no está «ni siquiera cerca de estar redactado».",
+      "read_minutes": 2,
+      "what": [
+        "Ignacio Garriga (Vox) fijó un plazo de mes y medio para que el gobierno salido del 29N «eche a andar» y dijo que Vox aportará perfiles técnicos entre o no en el Ejecutivo.",
+        "Según Garriga, las partes aún están «abordando el programa» y no han tratado si Vox se integrará en el Gobierno.",
+        "José María Figaredo (Vox) afirmó que el acuerdo no está «ni siquiera cerca de estar redactado» y que se discute punto por punto.",
+        "ABC cuenta que ha habido varias reuniones presenciales entre delegaciones, la última el jueves por la tarde, y que la carpeta de nombres sigue cerrada."
+      ],
+      "why": "El calendario del acuerdo marca cuándo habrá investidura y qué medidas económicas, fiscales y de vivienda llegan al Gobierno de Feijóo. Por ahora hay poca información pública: ambos partidos mantienen el hermetismo.",
+      "views": [
+        {
+          "label": "Cómo lo cuenta ABC",
+          "text": "Destaca que la negociación avanza en secreto hacia un programa común, que Vox pone el foco en la política exterior a través de su fundación y que Feijóo ha activado su agenda internacional con contactos con Meloni, Merz, Milei y Rutte."
+        },
+        {
+          "label": "Cómo lo cuenta El País",
+          "text": "Se centra en el dilema de Abascal, que según fuentes de Vox entraría como vicepresidente si el pacto recoge sus banderas (desregulación, prioridad nacional y remigración), y en la duda sobre qué competencias asumiría."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-vox-fija-plazo-mes-medio-nuevo-gobierno-eche-andar-avanza-aportaran-perfiles-tecnicos-20261211095410.html"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.es/espana/feijoo-pone-marcha-agenda-internacional-contactos-milei-20261212012034-nt.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno en funciones pide aplazar la votación de la UE sobre las sanciones a Delcy Rodríguez, en lugar de votar en contra como exigía el PP",
+      "dek": "Moncloa alega que un Ejecutivo en funciones no debe condicionar al próximo; el PP había pedido que España votase en contra del levantamiento.",
+      "read_minutes": 1,
+      "what": [
+        "El Gobierno en funciones pidió al Consejo de Asuntos Exteriores de la UE que posponga la votación prevista para el lunes hasta que haya un Ejecutivo investido.",
+        "Moncloa dice que aplica el mismo principio que al pedir aplazar el marco financiero plurianual y que no impondrá a los 27 la voluntad de un partido que aún no gobierna.",
+        "El Ejecutivo avisó al PP de que, sin nuevo Gobierno y acuerdo antes del 10 de enero, 68 dirigentes venezolanos podrían quedar sin sanciones de forma indefinida.",
+        "Según El País, la oficina de Kaja Kallas solo ha dicho que «está valorando» la petición."
+      ],
+      "why": "La votación incluye la prórroga de un paquete de sanciones a 68 dirigentes venezolanos y el embargo de armas, así que el aplazamiento afecta a medidas más amplias que el caso de Delcy Rodríguez. También muestra cómo la transición de Gobierno condiciona decisiones en Bruselas.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Sostiene que debe cumplir la ley y la jurisprudencia del Supremo, evitar decisiones que condicionen al nuevo Ejecutivo y respetar a los socios; propuso votar la prórroga y que el nuevo Gobierno pida renovar las sanciones a Rodríguez."
+        },
+        {
+          "label": "PP (Feijóo)",
+          "text": "Exigió que España votase en contra del levantamiento de las sanciones a Delcy Rodríguez en el Consejo del lunes y que el Gobierno no cediera esa decisión, según informan los medios consultados."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-gobierno-pide-ue-aplazar-levantamiento-sanciones-delcy-rodriguez-exigia-pp-cumplir-ley-20261211180144.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La Junta Electoral Central rechaza los recursos de PP y Vox y no repetirá las elecciones en Melilla",
+      "dek": "Considera que no hay indicios objetivos de irregularidades ni base para trasladar el caso a la Fiscalía; el PP aún puede acudir a los tribunales.",
+      "read_minutes": 1,
+      "what": [
+        "La JEC desestimó los recursos de PP y Vox contra el escrutinio de Melilla del 29N, donde el PSOE se impuso con 20.149 votos frente a 6.943 en 2023.",
+        "La participación subió del 45 % al 70 %; la JEC afirma que ese aumento, por sí solo, no prueba una irregularidad invalidante.",
+        "Descarta trasladar el caso a la Fiscalía y recuerda que el PP puede acudir directamente a ella o a los tribunales.",
+        "Solo da la razón al PP en que sus reclamaciones se incorporen al acta y en que se conserve toda la documentación electoral."
+      ],
+      "why": "Cierra la vía administrativa sobre el único diputado de Melilla y las dudas sobre el 29N antes de que se constituyan las Cortes. Un recurso judicial posterior seguiría siendo posible.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Pedían revisar o repetir el escrutinio por las supuestas anomalías en el aumento de participación y en el voto; Vox solicitó anular mesas o toda la votación."
+        },
+        {
+          "label": "Junta Electoral Central",
+          "text": "Responde que las reclamaciones deben ser específicas y no una revisión general, y que sin indicios objetivos no cabe anular una votación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-jec-rechaza-recursos-pp-vox-contra-victoria-psoe-melilla-29n-20261211135038.html"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "title": "El euríbor sube al 3,298 % y la media provisional de diciembre, 3,317 %, es la que revisará las hipotecas en enero",
+      "dek": "Rompe la racha de bajadas de los últimos días; la media del mes queda más de un punto por encima de la de diciembre de 2025.",
+      "read_minutes": 1,
+      "what": [
+        "El euríbor a 12 meses cerró el viernes en el 3,298 %, 17 milésimas más que el jueves (3,281 %), según Expansión.",
+        "La media provisional de diciembre es del 3,317 %, tres milésimas por encima de la de noviembre y 1,05 puntos por encima de diciembre de 2025 (2,267 %).",
+        "Esa media es la que se aplica a las revisiones de enero. Expansión estima que, para 150.000 euros a 25 años con euríbor + 1 %, la revisión anual supondría unos 86 euros más al mes."
+      ],
+      "why": "En las hipotecas variables la cuota se revisa con la media del mes anterior, no con el dato diario, así que lo que importa es cómo cierre diciembre. Qué significa para ti: si estás comparando hipoteca fija y variable, un euríbor cerca del 3,3 % hace más cara la variable que hace un año; conviene simular la cuota con ese nivel y con subidas adicionales.",
+      "views": [
+        {
+          "label": "Lectura a corto plazo",
+          "text": "La subida diaria rompe la tendencia bajista y deja la media de diciembre casi igual a la de noviembre, lo que apunta a una revisión estable respecto al mes pasado."
+        },
+        {
+          "label": "Lectura interanual",
+          "text": "Frente a diciembre de 2025 el euríbor está más de un punto más alto, lo que encarece las cuotas de las revisiones que se hagan con esta media."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/11/euribor-hoy-11-de-diciembre-rompe-la-racha-bajista-y-se-acerca-de-nuevo-al-3-3.html"
+        },
+        {
+          "name": "Merca2",
+          "url": "https://www.merca2.es/2026/12/07/euribor-hoy-media-mensual-3339-2568526/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda puede embargar el saldo completo de una cuenta si procede de ingresos no protegidos; el SMI inembargable sube a 1.286 euros en enero",
+      "dek": "Un criterio del TEAC fija que, si el dinero de la cuenta proviene solo de ingresos embargables, todo el saldo lo es.",
+      "read_minutes": 1,
+      "what": [
+        "Salarios y pensiones son inembargables hasta el SMI: 1.221 euros brutos al mes ahora y 1.286 desde el 1 de enero de 2027, en 14 pagas, según Heraldo.",
+        "Según el criterio del TEAC, si se comprueba que el saldo procede solo de ingresos embargables, «la totalidad de dicho saldo será embargable».",
+        "Si en la cuenta se mezcla nómina o pensión con otro dinero y no se puede determinar el origen, se presume que lo primero que se gasta es la parte protegida.",
+        "Una ayuda familiar no tiene esa protección; el paro y otras prestaciones de la Seguridad Social sí, igual que el sueldo."
+      ],
+      "why": "La regla solo afecta a quien tiene deudas con la Agencia Tributaria y explica por qué el origen del dinero en cada cuenta es relevante. Qué significa para ti: si alguna vez hubiera una deuda pendiente, conviene saber de dónde procede el saldo y consultar en la sede electrónica si hay embargos sobre la cuenta.",
+      "views": [
+        {
+          "label": "Administración tributaria",
+          "text": "Según el TEAC, el criterio vincula a la AEAT y a las haciendas autonómicas y permite embargar el saldo cuando procede de ingresos no protegidos."
+        },
+        {
+          "label": "Garantías del contribuyente",
+          "text": "El dinero ahorrado de la parte protegida del sueldo o la pensión sigue siendo inembargable si en la cuenta no entra otro dinero."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/11/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        },
+        {
+          "name": "Supercontable",
+          "url": "https://www.supercontable.com/boletin/H/articulos/presuncion_gasto_facilita_hacienda_embargo_cuentas_corrientes_nuevo_criterio_teac.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Europa",
+      "title": "La UE acuerda subir los impuestos mínimos al tabaco y gravar vapeadores, tabaco calentado y bolsas de nicotina",
+      "dek": "El mínimo para los cigarrillos pasa de 90 a 200 euros por cada mil unidades a partir de 2032, con ajustes por país y periodos transitorios.",
+      "read_minutes": 1,
+      "what": [
+        "Los ministros de Economía y Finanzas de la UE alcanzaron el acuerdo tras levantar Malta el veto que bloqueaba el expediente desde noviembre.",
+        "El gravamen de referencia de los cigarrillos sube de 90 a 200 euros por cada mil unidades desde 2032; también aumenta el de tabaco de liar, puros y puritos.",
+        "Por primera vez tributan los líquidos de vapeo, el tabaco calentado y las bolsitas de nicotina.",
+        "Los mínimos se actualizarán cada tres años y los cigarrillos deberán tributar al menos el 60 % del precio medio, salvo países con 255 euros o más por cada mil."
+      ],
+      "why": "Cambia la normativa comunitaria, casi sin modificaciones desde 2011, y obliga a cada Estado a ajustar su fiscalidad. El efecto en los precios dependerá de cómo cada país aplique los mínimos y los plazos transitorios.",
+      "views": [
+        {
+          "label": "Presidencia irlandesa del Consejo",
+          "text": "Defiende que la reforma protege mejor la salud de los jóvenes y apunta a una generación libre de tabaco para 2040."
+        },
+        {
+          "label": "Malta (en noviembre)",
+          "text": "Había bloqueado el acuerdo por considerar desproporcionado el aumento de los gravámenes antes de levantar su veto."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/noticia-veintisiete-acuerdan-subir-impuestos-tabaco-gravar-nuevas-formas-consumo-vapeadores-20261211122807.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/ue-sube-impuestos-minimos-tabaco-euopa-crea-nuevas-tasas-vapeadores_1_13729227.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/fiscal/2026/12/11/ue-acuerda-subida-impuestos-minimos-tabaco.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Italia estudia reabrir el condono edilizio en la ley de presupuestos con 4,26 millones de solicitudes pendientes",
+      "dek": "Una enmienda de Fratelli d'Italia busca reabrir el plazo del condono de 2003; arquitectos e ingenieros piden apoyo técnico a los ayuntamientos.",
+      "read_minutes": 1,
+      "what": [
+        "Il Sole 24 Ore explica que una enmienda de Fratelli d'Italia propone reabrir el condono de 2003, sobre todo para Campania, dentro de la ley de presupuestos; por ahora es solo una propuesta.",
+        "Il Foglio cifra en 4.263.897 las solicitudes pendientes de los condonos de 1985, 1994 y 2003, de más de 15 millones presentadas.",
+        "Il Sole 24 Ore recuerda que del último condono solo se recaudó un tercio de lo previsto."
+      ],
+      "why": "Cada ley de presupuestos italiana suele traer una propuesta de este tipo, que afecta a la recaudación y a la carga de trabajo de los ayuntamientos. Seguirlo ayuda a entender el contexto fiscal del año previo a las elecciones italianas de 2027.",
+      "views": [
+        {
+          "label": "Fratelli d'Italia",
+          "text": "Quiere acabar con una disparidad de trato que, según la diputada Imma Vietri, penaliza a Campania desde hace más de veinte años."
+        },
+        {
+          "label": "Arquitectos e ingenieros",
+          "text": "Su presidente Alessandro Panci defiende cerrar los condonos, pero advierte de que sin apoyo técnico y financiero a los ayuntamientos la medida puede no dar resultado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Il Sole 24 Ore (inglés)",
+          "url": "https://en.ilsole24ore.com/art/the-idea-of-an-amnesty-is-back-on-the-table-but-only-a-third-of-the-expected-revenue-was-collected-from-the-last-amnesty-AJMxXc4B"
+        },
+        {
+          "name": "Il Foglio (inglés)",
+          "url": "https://www.ilfoglio.it/en/economy/2026/12/05/news/il-condono-edilizio-serve-ma-e-fatto-di-corsa-dicono-architetti-e-societa-di-ingegneria--415845"
+        }
+      ]
+    }
+  ]
+}
