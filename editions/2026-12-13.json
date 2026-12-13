@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-13",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "La Junta Electoral Central rechaza los recursos de Vox contra el voto exterior y ordena proclamar a los electos antes del 16 de diciembre.",
+    "Puigdemont vuelve a Cataluña tras nueve años y PP y Vox cargan contra la amnistía.",
+    "El BCE subirá previsiblemente los tipos el jueves hasta el 2,75 %, con el euríbor en el 3,3 %.",
+    "En vivienda, el alquiler sube con más fuerza en capitales pequeñas como Huesca y Zaragoza."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La Junta Electoral Central desestima los recursos de Vox contra el voto exterior en 35 provincias y ordena proclamar a los electos",
+      "dek": "Rechaza las comprobaciones generalizadas que pedía Vox; la proclamación debe producirse como máximo el 16 de diciembre.",
+      "read_minutes": 2,
+      "what": [
+        "La JEC resolvió este sábado los recursos de Vox contra los acuerdos de 35 juntas provinciales sobre el voto de residentes ausentes (CERA) del 29N y ordenó proclamar a los candidatos según el escrutinio general.",
+        "Vox pedía comprobaciones documentales generalizadas y alegaba que el aumento de votos del PSOE en el censo exterior era un indicio aritmético de posibles irregularidades.",
+        "La Junta responde que el artículo 108.2 de la ley electoral limita estas reclamaciones a las incidencias recogidas en las actas.",
+        "Según el calendario electoral, el miércoles 16 de diciembre es la fecha máxima para proclamar electos; después se abren tres días para recurrir ante los tribunales."
+      ],
+      "why": "Despeja el último trámite administrativo para que los diputados reciban sus credenciales y se constituyan las Cortes, paso previo a la investidura. Queda abierta la vía contencioso-electoral.",
+      "views": [
+        {
+          "label": "Vox",
+          "text": "Sostiene que el incremento de votos del PSOE en el voto exterior respecto a comicios anteriores es desproporcionado y pide verificaciones, también posteriores a la proclamación si hiciera falta, a través de la Oficina del Censo Electoral."
+        },
+        {
+          "label": "Junta Electoral Central",
+          "text": "Sostiene que la vía del artículo 108 se limita a incidencias reflejadas en las actas y que no ampara una revisión general del escrutinio; ordena proclamar a los electos según el resultado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-junta-electoral-central-desestima-recursos-vox-contra-escrutinio-voto-exterior-35-provincias-20261212144248.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/elecciones-generales-espana/voto-cera-plazos-recursos-vox/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Puigdemont regresa a Cataluña tras nueve años al amparo de la amnistía, y PP y Vox cargan contra la ley",
+      "dek": "Habló en el Parlament ante unas 7.800 personas en la Ciutadella, según los Mossos, y llamó a retomar el procés.",
+      "read_minutes": 2,
+      "what": [
+        "El expresidente catalán volvió este sábado a Barcelona en un vuelo fletado, tras nueve años fuera, con la amnistía aplicada por el Tribunal Supremo y sin pasar por un juzgado.",
+        "En el Parlament defendió su hoja de ruta, pidió perdón por sus «carencias» y por no materializar la independencia de 2017.",
+        "Fuera, en el Parc de la Ciutadella, le esperaban unas 7.800 personas según los Mossos.",
+        "Fuentes del PP lo calificaron de «último ejemplo de degradación» del Gobierno de Sánchez y de «justicia divina» que regrese cuando Sánchez «se va»."
+      ],
+      "why": "Reabre el debate sobre la amnistía justo cuando PP y Vox negocian un programa de Gobierno que, según informaron los medios estos días, prevé derogarla. Junts recupera a su líder en plena reconfiguración del mapa parlamentario.",
+      "views": [
+        {
+          "label": "Partido Popular",
+          "text": "Presenta el regreso como consecuencia de una ley que, a su juicio, sirvió para investir a quien no ganó las elecciones, y lo sitúa en los «últimos días del sanchismo»."
+        },
+        {
+          "label": "Puigdemont",
+          "text": "Presenta el regreso como el cierre de nueve años de exilio sin pisar ningún juzgado ni cárcel española, y propone retomar el procés tras la derrota de 2017."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-ve-regreso-puigdemont-ultimo-ejemplo-degradacion-gobierno-sanchez-20261212133341.html"
+        },
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/12/puigdemont-regreso-amnistia-cataluna/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Economía · BCE",
+      "title": "El BCE subirá previsiblemente los tipos 25 puntos básicos el jueves, hasta el 2,75 %, con el euríbor en el 3,3 %",
+      "dek": "Su economista jefe lo adelantó en una entrevista; sería la tercera subida del año tras las de junio y septiembre.",
+      "read_minutes": 2,
+      "what": [
+        "Philip Lane, economista jefe del BCE, dijo a Le Monde que, salvo sorpresa en los datos, quiere subir los tipos el 17 de diciembre del 2,50 % al 2,75 %.",
+        "La inflación de la eurozona bajó en noviembre al 3,7 % desde el 4 %, pero Lane advierte de que el encarecimiento de la energía (en torno al 20 % desde marzo) aún puede trasladarse a alimentos, bienes y servicios.",
+        "El euríbor a 12 meses cerró noviembre en el 3,314 %; la Reserva Federal subió esta semana al 4,25 %.",
+        "Expertos consultados por Expansión prevén que los tipos altos duren y que la renta fija recupere atractivo para el ahorrador minorista."
+      ],
+      "why": "El BCE marca el coste de las hipotecas variables y la rentabilidad del ahorro de bajo riesgo. La subida está descontada, así que lo relevante será la señal sobre 2027. Qué significa para ti: si ahorras para una entrada, Letras o depósitos seguirán rentando más; si vas a pedir hipoteca, simula la cuota con un euríbor por encima del 3 %.",
+      "views": [
+        {
+          "label": "Banco Central Europeo",
+          "text": "Defiende una respuesta «proporcionada y mesurada» para evitar que la inflación energética se propague a otros precios, tras esperar a medir el efecto desde marzo."
+        },
+        {
+          "label": "Otras lecturas del mercado",
+          "text": "Algunos analistas consideran que el endurecimiento llega tarde y otros que llega demasiado lejos; los gestores consultados apuntan a un nivel estructuralmente más alto de tipos y a más presión sobre empresas endeudadas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/09/bce-subida-tipos-de-cos-3483627/"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/12/12/afectan-tipos-interes-altos-inversor-minorista.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · Alquiler",
+      "title": "Las pequeñas capitales lideran la subida del alquiler: Huesca +17,2 % y Zaragoza +8,9 % interanual en noviembre",
+      "dek": "Según Idealista, la media nacional sube un 6 % hasta 15,2 euros por metro cuadrado; Palencia encabeza con un 19,7 %.",
+      "read_minutes": 1,
+      "what": [
+        "El precio de los nuevos alquileres subió un 6 % interanual en noviembre y un 0,6 % en el mes, hasta 15,2 €/m².",
+        "Palencia (19,7 %), Huesca (17,2 %), Castellón (12,8 %) y Zamora (12,5 %) lideran las subidas; Zaragoza (8,9 %) y Teruel (9,2 %) superan la media.",
+        "Suben los precios en 50 de las 51 capitales analizadas; solo cae Lleida (-4,3 %), zona tensionada con límite de precios.",
+        "En Barcelona los alquileres se estabilizan y en Madrid crecen por debajo del 5 %."
+      ],
+      "why": "El mercado se desplaza a ciudades medianas por la menor oferta y los precios de partida más bajos, y la presión llega a capitales de Aragón. Qué significa para ti: si comparas comprar y alquilar en una capital pequeña, los alquileres crecen a doble dígito en varias; conviene contrastar con precios de compra antes de decidir.",
+      "views": [
+        {
+          "label": "Lectura del mercado",
+          "text": "Atribuye el alza al desplazamiento de población desde las grandes urbes, a la menor oferta disponible y a los precios de partida más bajos."
+        },
+        {
+          "label": "Lectura regulatoria",
+          "text": "Señala que Lleida, la única capital con descenso, está declarada zona tensionada y sujeta a la limitación de precios de la ley de Vivienda."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/12/pequenas-capitales-lideran-crecimiento-precio-alquiler.html"
+        },
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/02/precio-alquiler-noviembre-espana/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "Meloni reúne en Roma a Le Pen y Abascal en Atreju, la fiesta de Hermanos de Italia, con la mirada puesta en España",
+      "dek": "Abascal intervino este sábado, por tercera vez en el foro, tras las elecciones del 29N; Meloni inauguró el evento con un mensaje sobre la política migratoria española.",
+      "read_minutes": 1,
+      "what": [
+        "Meloni inauguró Atreju en el Circo Máximo de Roma y criticó la regularización migratoria de Sánchez; dijo que «Europa habla nuestro idioma».",
+        "Abascal afirmó que tras el 29N termina «un ciclo de división» y criticó la regulación europea y el Pacto Verde.",
+        "Le Pen intervino el domingo en el mismo foro."
+      ],
+      "why": "Muestra la red de alianzas de la derecha europea en un momento en que PP y Vox negocian un programa de Gobierno en España. Meloni ha pedido más centros de repatriación en terceros países, un asunto que también aparece en el debate español sobre el reglamento europeo de retorno.",
+      "views": [
+        {
+          "label": "Meloni y Vox",
+          "text": "Presentan el resultado español como un mensaje de cambio y defienden endurecer la política migratoria y reducir la regulación europea."
+        },
+        {
+          "label": "Cómo lo cuenta elDiario.es",
+          "text": "Destaca el tono del discurso de Abascal sobre «la civilización occidental», los cánticos contra Sánchez en la sala y su crítica al «cordón sanitario»."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html"
+        },
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/05/meloni-le-pen-abascal-atreju/"
+        }
+      ]
+    }
+  ]
+}

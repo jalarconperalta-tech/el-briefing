@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "stories": 5,
+      "opportunities": 0,
+      "headlines": [
+        "La Junta Electoral Central desestima los recursos de Vox contra el voto exterior en 35 provincias y ordena proclamar a los electos",
+        "Puigdemont regresa a Cataluña tras nueve años al amparo de la amnistía, y PP y Vox cargan contra la ley",
+        "El BCE subirá previsiblemente los tipos 25 puntos básicos el jueves, hasta el 2,75 %, con el euríbor en el 3,3 %"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "stories": 7,
       "opportunities": 0,
