@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Sánchez y Feijóo se reúnen hoy en Moncloa para empezar el traspaso de poderes, en un clima de desconfianza mutua.",
+    "PP y Vox dicen avanzar en el programa de Gobierno, pero no todas las medidas fiscales anunciadas tienen el mismo recorrido hasta el BOE.",
+    "En Italia, más de 100.000 personas marcharon en Roma contra el encarecimiento de la vida y la crisis de vivienda, con disturbios al final."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Sánchez y Feijóo se reúnen en Moncloa para iniciar el traspaso de poderes en un clima de desconfianza",
+      "dek": "El líder del PP pedirá un equipo negociador formal; el presidente en funciones ofrece un equipo de transición ministerial.",
+      "read_minutes": 2,
+      "what": [
+        "La reunión está prevista para las 10:00 de este lunes en La Moncloa, casi dos años después de su último encuentro, según El País.",
+        "Feijóo pedirá la designación formal de un equipo negociador para intercambiar documentación; Sánchez ofrecerá un equipo de transición ministerial, según elDiario.es.",
+        "El PP envió antes un documento con exigencias, entre ellas que el Gobierno en funciones no adquiera compromisos de gasto ni haga nombramientos que condicionen al nuevo Ejecutivo.",
+        "También está pendiente la posición de España en el Consejo Europeo del 17 y 18 de diciembre."
+      ],
+      "why": "El traspaso fija cómo se coordinan dos equipos que llevan semanas intercambiando reproches y marca el tono hasta la investidura. Lo que se acuerde sobre información y nombramientos limita o amplía el margen del Gobierno en funciones.",
+      "views": [
+        {
+          "label": "Moncloa",
+          "text": "Sostiene que no está obligada a aceptar todas las condiciones del PP y que el traspaso debe moverse dentro de lo que permite la ley; considera ilegal que el PP pretenda gobernar antes de la investidura."
+        },
+        {
+          "label": "Génova (PP)",
+          "text": "Sostiene que el Gobierno no le informa de nada y que es imprescindible empezar ya el intercambio de documentación, con un equipo negociador designado formalmente y garantías de neutralidad."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Qué medidas fiscales de PP y Vox podrían llegar al BOE: el presupuesto, las autonomías y la UE actúan como filtros",
+      "dek": "Vox asegura que la negociación avanza «de forma positiva» y quiere cerrar el pacto programático cuanto antes.",
+      "read_minutes": 2,
+      "what": [
+        "Según Expansión, no todas las promesas tributarias de PP y Vox tienen las mismas opciones de aprobarse.",
+        "Los filtros señalados son el rigor presupuestario, el marco competencial de las comunidades autónomas y las limitaciones de la normativa europea.",
+        "La portavoz de Vox en la negociación, Ainhoa García, dijo que las conversaciones avanzan de manera adecuada y que espera cerrar el acuerdo lo antes posible, según Europa Press."
+      ],
+      "why": "Separar lo anunciado de lo viable ayuda a saber qué cambios de impuestos son realistas en 2027 y cuáles dependen de otras administraciones o de Bruselas. Qué significa para ti: conviene esperar al texto concreto del acuerdo antes de mover decisiones de ahorro o de inversión por una promesa fiscal.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Presentan un programa con rebajas y cambios tributarios y defienden que la negociación avanza con rapidez para tener un acuerdo cerrado lo antes posible."
+        },
+        {
+          "label": "Análisis de Expansión",
+          "text": "Plantea que la viabilidad de cada medida depende del margen presupuestario, de las competencias autonómicas y del marco europeo, de modo que no todas llegarían al BOE."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/14/semaforo-medidas-fiscales-traen-pp-vox-llegaran-boe.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-antes-posible-20261213133403.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Mundo",
+      "label": "Italia · Sociedad",
+      "title": "Más de 100.000 personas marchan en Roma contra el encarecimiento de la vida y el rearme, con disturbios y 8 agentes heridos",
+      "dek": "La Unión Sindical de Base convocó la marcha, que acabó en San Giovanni con 22 manifestantes identificados.",
+      "read_minutes": 1,
+      "what": [
+        "La marcha del sábado, convocada por USB y organizaciones sociales y estudiantiles, protestó por la subida de precios, la crisis de vivienda y el gasto en armamento; los organizadores pedían la dimisión de Meloni.",
+        "Al final del recorrido, un grupo lanzó objetos y petardos contra la Policía, que respondió con cañones de agua.",
+        "Ocho agentes resultaron heridos, 22 personas fueron identificadas y un joven de 21 años fue arrestado, según ANSA.",
+        "La Policía había identificado a 130 personas en controles preventivos."
+      ],
+      "why": "El coste de la vivienda y de la vida es también el eje de la protesta social en Italia, un dato útil para entender el clima económico del país. No consta aún una respuesta oficial del Gobierno en las fuentes consultadas.",
+      "views": [
+        {
+          "label": "Organizadores",
+          "text": "Sostienen que la movilización responde al encarecimiento de la vida y a la falta de vivienda pública, y acusan al Gobierno de haber dispuesto una respuesta policial premeditada."
+        },
+        {
+          "label": "Fuerzas de seguridad",
+          "text": "Sostienen que un centenar de manifestantes lanzó objetos contundentes desde la cola de la marcha y que por eso intervinieron con agua; cifran en ocho los agentes heridos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/miles-personas-toman-roma-exigir-dimision-meloni-subida-precios-crisis-vivienda_1_13732717.html"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html"
+        }
+      ]
+    }
+  ]
+}
