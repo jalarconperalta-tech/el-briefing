@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "stories": 8,
+      "opportunities": 0,
+      "headlines": [
+        "Sánchez y Feijóo acuerdan un equipo de trabajo conjunto para el traspaso tras más de dos horas de reunión",
+        "Detenidos un concejal del PSOE de Zaragoza y un exdirector del INAGA por presuntos sobornos en permisos de renovables",
+        "El BCE decide el jueves y se espera una subida al 2,75 % con el euríbor en torno al 3,3 %"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "stories": 3,
       "opportunities": 0,
