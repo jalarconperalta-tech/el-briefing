@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "stories": 6,
+      "opportunities": 0,
+      "headlines": [
+        "Sánchez celebrará el lunes su último Consejo de Ministros y llevará los decretos al nuevo Pleno, donde PP y Vox suman mayoría absoluta",
+        "El concejal del PSOE investigado en el caso Forestalia no entrega el acta y seguirá en el Ayuntamiento de Zaragoza como edil no adscrito",
+        "El BCE sube mañana los tipos al 2,75 % mientras el euríbor ronda el 3,3 % y Natixis descarta más subidas en 2027"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "stories": 8,
       "opportunities": 0,

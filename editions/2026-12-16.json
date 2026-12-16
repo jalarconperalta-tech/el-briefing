@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-16",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Sánchez celebrará el lunes su último Consejo de Ministros y llevará sus decretos al nuevo Pleno, donde PP y Vox suman mayoría absoluta.",
+    "El concejal del PSOE investigado en el caso Forestalia no entrega el acta y seguirá en el Ayuntamiento de Zaragoza como no adscrito.",
+    "El BCE sube mañana los tipos al 2,75 % con el euríbor en el 3,3 %, y el Gobierno aprueba subir un 3,5 % las pensiones de 2027."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 2,
+      "title": "Sánchez celebrará el lunes su último Consejo de Ministros y llevará los decretos al nuevo Pleno, donde PP y Vox suman mayoría absoluta",
+      "dek": "Moncloa quiere renovar el plan de ayudas por la guerra de Irán, que decae el 1 de enero, aunque admite dudas sobre el encaje legal de aprobar decretos en funciones.",
+      "what": [
+        "Según Expansión, el lunes será previsiblemente el último Consejo de Ministros del Gobierno en funciones antes de la investidura de Feijóo.",
+        "Los decretos que se aprueben ese día no pasarán por la Diputación Permanente, sino por el nuevo Pleno del Congreso, que se constituye el miércoles 23.",
+        "La Diputación Permanente se reúne el martes 22 y votará los decretos aprobados en las últimas semanas, entre ellos el de pensiones y la prórroga de las cuotas de autónomos.",
+        "En ese paquete figura también un aumento de la deducción del IRPF por provisiones y gastos de difícil justificación para autónomos y pymes, según Expansión."
+      ],
+      "why": "El nuevo Pleno podrá convalidar o derogar lo que apruebe el lunes, con PP y Vox en mayoría absoluta, así que el contenido de esos decretos puede durar pocas semanas. Qué significa para ti: las ayudas a carburantes y otras medidas del plan actual caducan el 1 de enero si nadie las renueva.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Defiende renovar el escudo social por el conflicto en Oriente Próximo y asegura, por boca de la portavoz Elma Saiz, que lo que apruebe tendrá respaldo jurídico."
+        },
+        {
+          "label": "Partido Popular",
+          "text": "Su programa incluye medidas propias, como una exención del IVA en alimentos mientras duren los efectos del conflicto, y su mayoría en el nuevo Pleno le permite decidir sobre los decretos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/el-congreso-aprobara-las-ultimas-leyes-de-sanchez-24-horas-antes-de-que-pp-y-vox-se-hagan-con-el-control-20261211.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/politica/congreso-y-senado/congreso-diputacion-permanente-22-diciembre-nuevas-cortes/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Aragón · Política",
+      "read_minutes": 1,
+      "title": "El concejal del PSOE investigado en el caso Forestalia no entrega el acta y seguirá en el Ayuntamiento de Zaragoza como edil no adscrito",
+      "dek": "El PSOE lo apartó del grupo y lo expulsó tras su detención; la alcaldesa Chueca habla de daño reputacional y pide explicaciones al partido.",
+      "what": [
+        "Alfonso Gómez Gámez comunicó a la Secretaría General del Pleno que no renuncia al acta y que pasa a ser concejal no adscrito, según Heraldo de Aragón.",
+        "Su grupo lo había apartado el día anterior; El Mundo añade que fue expulsado del partido y que ignora la petición de dejar el consistorio.",
+        "La portavoz socialista, Lola Ranera, reconoció que no llegó a ver el expediente interno que el partido abrió al concejal en una investigación anterior.",
+        "Es una novedad respecto a la edición de ayer, que recogía la detención. Los hechos son presuntos y la causa sigue abierta."
+      ],
+      "why": "Un concejal investigado conserva voto en el pleno municipal mientras no renuncie, lo que afecta a las mayorías del Ayuntamiento y al debate presupuestario en curso.",
+      "views": [
+        {
+          "label": "PSOE",
+          "text": "Defiende la contundencia con la que actuó al apartarlo del grupo y expulsarlo, y explica que el expediente interno anterior concluyó sin pruebas contra él."
+        },
+        {
+          "label": "Alcaldesa de Zaragoza",
+          "text": "Lamenta el daño reputacional para la ciudad por la detención y pide al PSOE que explique cómo gestionó el caso."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/15/tormenta-politica-ayuntamiento-zaragoza-vox-zec-piden-acta-alfonso-gomez-si-se-queda-sera-edil-no-adscrito-2077315.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/aragon/2026/12/15/6b21166ae9cf4ad0218b4583.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-chueca-lamenta-dano-reputacional-zaragoza-detencion-concejal-gomez-gamez-pide-explicaciones-psoe-20261215134544.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "read_minutes": 1,
+      "title": "El BCE sube mañana los tipos al 2,75 % mientras el euríbor ronda el 3,3 % y Natixis descarta más subidas en 2027",
+      "dek": "La subida de 25 puntos básicos se da por descontada; el debate pasa a cuánto durará el ciclo y a cómo afecta a las cuotas variables.",
+      "what": [
+        "Según Expansión, el BCE elevará los tipos 25 puntos básicos hasta el 2,75 %, el nivel más alto desde febrero de 2025, y entrará en una fase más restrictiva.",
+        "El euríbor a 12 meses cotizó hoy el 3,306 % y la media de diciembre se sitúa en el 3,313 %, una milésima menos que en noviembre.",
+        "Con ese nivel, una hipoteca variable de 150.000 euros a 25 años con euríbor más 1 % pagaría unos 85 euros más al mes que hace un año, según los cálculos de Expansión.",
+        "Natixis considera improbable una subida en marzo y no prevé nuevas alzas durante todo 2027, según Cinco Días."
+      ],
+      "why": "Las hipotecas variables se revisan con la media mensual del euríbor, no con el dato diario, así que el cierre de diciembre fija lo que se paga en las próximas revisiones. Qué significa para ti: si vas a financiar una vivienda, compara la cuota fija con la variable usando el euríbor actual y un margen de seguridad.",
+      "views": [
+        {
+          "label": "Halcones del BCE",
+          "text": "Miembros del Consejo, como el presidente del Bundesbank, sostienen que hace falta una política más restrictiva para devolver la inflación al 2 %."
+        },
+        {
+          "label": "Previsión de Natixis",
+          "text": "Estima que el ciclo se frena pronto: no ve alzas en marzo ni a lo largo de 2027, con la inflación ya relajándose."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/2026/12/16/bce-subira-manana-tipos-2-75-entrara-fase-restrictiva.html"
+        },
+        {
+          "name": "Expansión · Euríbor",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/15/euribor-hoy-vuelve-andadas-supera-3-3-asi-queda-hipoteca-variable-subida.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/natixis-cree-imposible-que-el-bce-suba-tipos-en-marzo-y-no-preve-alzas-en-todo-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "read_minutes": 1,
+      "title": "Meloni, en el G20 de Miami: la moratoria en el desarrollo de la IA «no es un tabú» y el acuerdo arancelario con EE. UU. debe respetarse",
+      "dek": "La primera ministra italiana pide mantener el diálogo con Washington mientras la cumbre cierra con una declaración de mínimos de la que se aparta Brasil.",
+      "what": [
+        "Meloni afirmó al margen del G20 que el debate sobre la IA aún no se ha desarrollado del todo y que una moratoria en ciertos ámbitos es una opción que Italia plantea, según ANSA.",
+        "Sobre aranceles, dijo que el acuerdo alcanzado con Estados Unidos debe respetarse y que hay que mantener el diálogo, según ANSA.",
+        "El G20 cerró con la Declaración Doral, un texto de mínimos que incluye responder a los riesgos laborales y de ciberseguridad de la IA; Brasil no la firmó, según Expansión."
+      ],
+      "why": "La posición de Italia pesa en cómo la UE gestiona su relación comercial con EE. UU. y en el debate regulatorio sobre IA, dos asuntos con efecto en empresas y empleo en el país.",
+      "views": [
+        {
+          "label": "Sobre la IA",
+          "text": "Meloni defiende abrir la discusión sobre una posible moratoria en algunos ámbitos, sin presentarla como decisión tomada."
+        },
+        {
+          "label": "Sobre los aranceles",
+          "text": "Meloni pide cumplir el pacto con EE. UU. y seguir negociando, sin plantear una ruptura."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/world/2026/12/15/a-moratorium-on-ai-development-is-not-a-taboo-says-meloni_c6c01b9e-563f-4615-bd91-2c5fe2a90c4a.html"
+        },
+        {
+          "name": "ANSA (inglés) · Aranceles",
+          "url": "https://www.ansa.it/english/news/2026/12/15/tariff-deal-with-us-must-be-respected-keep-dialogue-going-says-meloni_28e3c887-4bf9-453e-afc1-7ba302690484.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/15/g20-pacta-responder-riesgos-laborales-ciberseguridad-ia.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Economía · Pensiones",
+      "read_minutes": 1,
+      "title": "El Gobierno aprueba subir un 3,5 % las pensiones en 2027 y mantiene congeladas las bases de autónomos, con una cuota algo mayor por el MEI",
+      "dek": "El real decreto-ley llega a 12,8 millones de pensionistas; las mínimas y no contributivas suben entre el 8,8 % y el 14,2 %.",
+      "what": [
+        "El Consejo de Ministros aprobó ayer el decreto, que será efectivo en enero, según la portavoz Elma Saiz recogida por Heraldo de Aragón.",
+        "El 3,5 % coincide con la inflación media tras confirmar el INE el 4 % de noviembre, según elDiario.es.",
+        "Los autónomos mantienen las bases de 2026 por segundo año, pero el Mecanismo de Equidad Intergeneracional sube del 0,9 % al 1 %, según Europa Press y Expansión.",
+        "En la base mínima, la subida de la cuota va de 65 céntimos a 1,93 euros al mes, según Expansión. El decreto se ratifica en la Diputación Permanente del 22 de diciembre."
+      ],
+      "why": "Fija lo que cobrarán los pensionistas desde enero y lo que cotizarán los autónomos en 2027 mientras el Gobierno está en funciones. Qué significa para ti: si trabajas por cuenta propia o piensas hacerlo, la cuota apenas cambia, pero conviene revisar el tramo de ingresos que te corresponde.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Presenta la subida como la aplicación de la fórmula ligada al IPC, con más revalorización para las pensiones mínimas y no contributivas."
+        },
+        {
+          "label": "Lectura sobre autónomos",
+          "text": "Expansión señala que, aun con las cotizaciones congeladas, en los tramos más bajos la cuota puede superar el 42 % de los ingresos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/15/gobierno-aprueba-subida-3-5-pensiones-2027-2077329.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/pensiones-subiran-3-5-2027-aumentan-minimas-no-contributivas-imv_1_13736640.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html"
+        },
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-cuanto-pagaran-autonomos-2027-asi-quedan-cotizaciones-aprobacion-subida-pensiones-20261215174042.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Política",
+      "label": "Aragón · Presupuestos",
+      "read_minutes": 1,
+      "title": "El presupuesto de Zaragoza para 2027 supera los 1.100 millones, con 335 para personal y 26 para calles y plazas",
+      "dek": "PP y Vox defienden unas cuentas centradas en seguridad, transformación urbana, vivienda y comercio; el PSOE critica que no cuadran.",
+      "what": [
+        "El proyecto sigue su tramitación en las comisiones plenarias, según Europa Press Aragón.",
+        "Destina unos 26 millones a renovar calles y plazas y 335 millones al pago del personal, según Heraldo de Aragón.",
+        "Las áreas han expuesto este martes sus líneas, con la vivienda entre las prioridades anunciadas."
+      ],
+      "why": "Es el marco de gasto del Ayuntamiento el próximo año y se debate con una situación política municipal alterada por el caso Forestalia, que afecta al equilibrio del pleno.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Presentan un presupuesto de récord con inversión en seguridad, urbanismo, vivienda y apoyo al comercio."
+        },
+        {
+          "label": "PSOE",
+          "text": "Lo califica de ejercicio de propaganda y sostiene que las cifras de personal podrían quedarse cortas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-presupuesto-zaragoza-2027-apuesta-seguridad-transformacion-urbana-vivienda-apoyo-comercio-20261215200507.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/15/mas-destacado-presupuesto-zaragoza-2027-26-millones-para-renovar-calles-plazas-335-millones-para-personal-2077547.html"
+        }
+      ]
+    }
+  ]
+}
