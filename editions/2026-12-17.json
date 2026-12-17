@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-17",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Vox entra hoy por primera vez en la Moncloa para el traspaso de poderes, mientras PP y Vox aprueban el primer presupuesto autonómico conjunto en Castilla y León.",
+    "La compraventa de viviendas cae un 22,4 % en octubre y el BCE decide hoy una subida de tipos con el euríbor en el 3,3 %.",
+    "Bruselas lleva a España ante el TJUE por los datos fiscales de plataformas digitales y la Bolsa pide activar la cuenta de ahorro e inversión europea."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 2,
+      "title": "Vox entra por primera vez en la Moncloa: asiste hoy a la reunión de los equipos de traspaso entre el Gobierno en funciones y el PP",
+      "dek": "La secretaria general adjunta de Vox acompañará a los negociadores de Sánchez y Feijóo, aunque su partido aclara que ir no le compromete a entrar en un Gobierno.",
+      "what": [
+        "Según Europa Press, Montserrat Lluís representará a Vox en la reunión presencial de este jueves en la Moncloa, la primera de los equipos negociadores del traspaso de poderes.",
+        "Por el Gobierno en funciones asistirán el ministro Félix Bolaños y el jefe de gabinete de Sánchez, Diego Rubio; por el PP, Alma Ezcurra y Marta Varela.",
+        "Feijóo trasladó a Sánchez seis peticiones el lunes, entre ellas información sobre cuentas públicas, fondos europeos y política exterior, según elDiario.es y El Español.",
+        "PP y Vox siguen negociando un programa común; según Vox, los cargos se tratarán después."
+      ],
+      "why": "La reunión ordena el relevo de información entre el Ejecutivo saliente y el entrante, y deja ver cómo se reparten papeles PP y Vox antes de cerrar un acuerdo de investidura. Qué significa para ti: el contenido del programa pactado marcará las medidas fiscales y de vivienda que lleguen al BOE en 2027.",
+      "views": [
+        {
+          "label": "Partido Popular",
+          "text": "Invitó a Vox al traspaso para que conozca el estado de las cuentas y los asuntos exteriores, y lo presenta como parte de una transición ordenada."
+        },
+        {
+          "label": "Vox",
+          "text": "Acepta acudir para conocer el estado real de las cosas, pero sostiene que eso no le compromete a entrar en un Gobierno de coalición."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · Presupuestos",
+      "read_minutes": 1,
+      "title": "Castilla y León aprueba el primer presupuesto de PP y Vox y Huesca incorpora la «prioridad nacional» a sus subvenciones",
+      "dek": "Dos pactos autonómico y local muestran cómo se traducen en cuentas públicas los acuerdos entre ambos partidos.",
+      "what": [
+        "Las Cortes de Castilla y León rechazaron las 1.500 enmiendas de la oposición y aprobaron los presupuestos de 2027, según El Mundo.",
+        "La oposición pretendía cambiar el destino de unos 600 millones de euros y critica el «rodillo» parlamentario.",
+        "En Huesca, Vox se abstendrá en las cuentas de 2027 a cambio de cuatro compromisos, entre ellos incluir la «prioridad nacional» en la ordenanza de subvenciones, según Europa Press Aragón.",
+        "El pacto de Huesca elimina también la subvención de cooperación al desarrollo, aunque mantiene la partida repartida entre otros departamentos."
+      ],
+      "why": "Son los primeros presupuestos con Vox en gobiernos autonómicos y municipales en 2027, y anticipan los puntos de negociación que pueden llegar al ámbito nacional. Qué significa para ti: los criterios de reparto de subvenciones pueden cambiar según el territorio, así que conviene leer las bases de cada convocatoria.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Defienden la bondad del presupuesto y la escasa mejora que, a su juicio, suponían las enmiendas; en Huesca presentan el pacto como una vía para tener cuentas aprobadas."
+        },
+        {
+          "label": "Oposición",
+          "text": "Denuncia nula receptividad a sus propuestas y critica que las cuentas incluyan bonificaciones fiscales que reducen la recaudación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22d703fc6c8363048b4597.html"
+        },
+        {
+          "name": "Europa Press Aragón",
+          "url": "https://www.europapress.es/aragon/noticia-pp-vox-acuerdan-presupuestos-huesca-2027-incorporacion-prioridad-nacional-subvenciones-20261216143251.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "read_minutes": 1,
+      "title": "La compraventa de viviendas cae un 22,4 % en octubre, su mayor descenso en tres años, con bajadas en las 17 comunidades",
+      "dek": "El INE contabiliza 52.172 operaciones; en los diez primeros meses del año el acumulado retrocede un 5,7 %.",
+      "what": [
+        "Las viviendas usadas bajaron un 23,6 % (40.507 operaciones) y las nuevas un 17,7 % (11.665), según el INE recogido por Europa Press.",
+        "Las mayores caídas fueron Cantabria (-31,9 %), País Vasco y Baleares (-30,3 %); las menores, Navarra (-14 %) y Extremadura (-16,3 %).",
+        "Es el segundo mes seguido de descensos tras el -13,4 % de septiembre.",
+        "En tasa mensual, la compraventa bajó un 4,4 % respecto a septiembre."
+      ],
+      "why": "Con tipos al alza, la menor actividad puede ser el primer síntoma de un cambio de ciclo, aunque el dato de un mes no lo confirma. Qué significa para ti: una demanda más débil puede dar más margen de negociación al comprar, pero la hipoteca también está más cara.",
+      "views": [
+        {
+          "label": "Lectura del mes",
+          "text": "El dato de octubre muestra caídas de dos dígitos en todas las comunidades y es el peor mes en tres años."
+        },
+        {
+          "label": "Lectura del año",
+          "text": "El acumulado de enero a octubre baja un 5,7 %, una caída mucho más moderada que la de un solo mes."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Europa Press",
+          "url": "https://www.europapress.es/economia/construccion-y-vivienda-00342/noticia-compraventa-viviendas-registra-octubre-mayor-caida-tres-anos-224-20261216092517.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/16/compraventa-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/16/compraventa-viviendas-cae-octubre-mayor-caida-tres-anos-2077614.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "read_minutes": 1,
+      "title": "El BCE decide hoy y se espera una subida al 2,75 % con el euríbor en el 3,3 %, que fija las revisiones hipotecarias de enero",
+      "dek": "La media provisional de diciembre se sitúa en el 3,314 %, más de un punto por encima de la de hace un año.",
+      "what": [
+        "El euríbor a 12 meses subió el miércoles al 3,323 %, según Expansión; la media provisional de diciembre es del 3,314 %.",
+        "Con esa media, una hipoteca variable de 150.000 euros a 25 años con euríbor más 1 % costaría unos 818 euros al mes, unos 86 más que hace un año con revisión anual.",
+        "Cinco Días recoge que la inflación bajó al 3,7 % en noviembre y el crecimiento se ha frenado al 0,4 % trimestral.",
+        "Los analistas citados por el diario ponen el foco en si el BCE seguirá subiendo en 2027."
+      ],
+      "why": "Las hipotecas variables se revisan con la media mensual del euríbor, no con el dato diario, así que el cierre de diciembre fija las cuotas de enero. Qué significa para ti: al comparar una hipoteca fija con una variable conviene usar el euríbor actual y un margen de seguridad.",
+      "views": [
+        {
+          "label": "Argumento para subir",
+          "text": "El economista jefe del BCE, Philip Lane, calificó una subida de 25 puntos básicos de «apropiada y comedida», con la inflación aún sobre el 3,5 %."
+        },
+        {
+          "label": "Argumento para frenar",
+          "text": "La economía está más fría de lo previsto, con un crecimiento del 0,4 % y un petróleo que ha bajado de 110 a 84 dólares desde octubre."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html"
+        },
+        {
+          "name": "Expansión · Euríbor",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/16/euribor-hoy-16-diciembre-euribor-enfila-maximos.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Europa",
+      "read_minutes": 1,
+      "title": "Bruselas lleva a España ante el TJUE y pide una multa por no aplicar por completo el intercambio de datos fiscales de plataformas digitales",
+      "dek": "La Comisión considera insuficientes los esfuerzos de España para trasponer la directiva DAC7, que afecta a apps de compraventa y alquiler.",
+      "what": [
+        "La Comisión Europea denunció este miércoles a España ante el Tribunal de Justicia de la UE y solicitará una sanción económica, según The Objective.",
+        "La directiva obliga a intercambiar entre administraciones los datos de vendedores y arrendadores en plataformas como las de compraventa o alquiler de inmuebles.",
+        "El plazo de trasposición venció el 31 de diciembre de 2022; el expediente se abrió el 27 de enero de 2023 y el dictamen motivado es de julio de 2023.",
+        "Bruselas dice que la trasposición incompleta crea incertidumbre legal para plataformas y contribuyentes."
+      ],
+      "why": "El caso apunta a un mayor control de la información fiscal de quien vende o alquila a través de plataformas. Qué significa para ti: si obtienes ingresos por alquilar o vender en apps, conviene declararlos, porque esos datos se cruzan con Hacienda.",
+      "views": [
+        {
+          "label": "Comisión Europea",
+          "text": "Sostiene que la transposición incompleta impide el funcionamiento pleno de la directiva y que los esfuerzos de las autoridades han sido insuficientes."
+        },
+        {
+          "label": "Situación en España",
+          "text": "Según los medios, España inició en 2025 los intercambios internacionales de datos de 2024, sin que las fuentes recojan una respuesta oficial a la denuncia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Objective",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-tjue-ley-informacion-fiscal/"
+        },
+        {
+          "name": "Diario de León",
+          "url": "https://www.diariodeleon.es/internacional/261216/2106223/bruselas-denuncia-espana-tjue-ley-informacion-fiscal-sobre-plataformas.html"
+        },
+        {
+          "name": "Valencia Plaza",
+          "url": "https://valenciaplaza.com/valenciaplaza/europa/bruselas-denuncia-a-espana-ante-tjue-por-la-ley-de-informacion-fiscal-sobre-plataformas"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · Ahorro",
+      "read_minutes": 1,
+      "title": "La Bolsa pide al nuevo Gobierno desarrollar la cuenta de ahorro e inversión europea, con plusvalías exentas hasta 10.000 euros",
+      "dek": "El consejero delegado de BME dice que 2027 «debe ser el año del despliegue» de un producto que aún no se puede contratar.",
+      "what": [
+        "Juan Flames pidió «desarrollo reglamentario» y oferta comercial para la cuenta, según Cinco Días y Demócrata.",
+        "Las plusvalías de lo invertido en valores o fondos europeos quedan exentas hasta 10.000 euros, con una reducción del 20 % por encima, si se mantienen al menos cinco años.",
+        "Las aportaciones no pueden superar los 150.000 euros, según Cinco Días.",
+        "El diseño incluye ETF elegibles y permite reorganizar la cartera sin tributar en cada operación."
+      ],
+      "why": "La cuenta busca mover ahorro de depósitos hacia activos europeos con ventaja fiscal, pero depende de un desarrollo normativo que ahora corresponde al Gobierno que salga de las elecciones. Qué significa para ti: es una opción a vigilar para ahorro a largo plazo, aunque todavía no está disponible. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "BME",
+          "text": "Defiende que el producto puede ser el mayor elemento transformador en décadas del ahorro minorista y pide acelerar su puesta en marcha."
+        },
+        {
+          "label": "Situación normativa",
+          "text": "El producto está creado por decreto, pero falta el desarrollo reglamentario y la oferta de las entidades, según las fuentes."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/flames-bme-pide-al-nuevo-gobierno-que-ponga-en-marcha-la-cuenta-de-ahorro-e-inversion.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/economia/bme-reclama-al-nuevo-gobierno-activar-la-cuenta-de-ahorro-europea-y-su-oferta-comercial/"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Política",
+      "label": "Aragón · Vivienda",
+      "read_minutes": 1,
+      "title": "Las ayudas al alquiler joven de Zaragoza suben un 32,6 % en solicitudes y solo un 9,2 % se deniegan por ingresos",
+      "dek": "Tras cambiar los requisitos, el Ayuntamiento recibió 1.148 solicitudes frente a 866 de 2025 y reparte 1,6 millones de euros.",
+      "what": [
+        "Los cambios en las bases eliminaron las casillas 435 y 460 de la renta como criterio de ingresos, según Aragón Digital.",
+        "Las cuantías son de 3.300 euros (ingresos de 8.400 a 18.900) o de 2.200 euros (de 18.901 a 27.300), sin superar el alquiler justificado.",
+        "Por esa causa se denegó el 9,2 % de las solicitudes frente al 50 % de las denegaciones del año anterior, según Heraldo de Aragón.",
+        "Falta por resolver el último de los cinco lotes en que se divide la convocatoria."
+      ],
+      "why": "Muestra que ampliar los requisitos de renta aumenta la demanda de este tipo de ayudas. Qué significa para ti: la convocatoria de 2026 cerró el 20 de octubre, así que conviene vigilar las bases de la siguiente, que el Ayuntamiento dice que puede ajustar.",
+      "views": [
+        {
+          "label": "Concejalía de Juventud",
+          "text": "Atribuye el aumento de solicitudes al efecto de los cambios en las bases, pensados para llegar a más jóvenes."
+        },
+        {
+          "label": "Matiz de los datos",
+          "text": "Las cifras de denegación no incluyen el último lote, todavía por resolver, por lo que el porcentaje final puede variar."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/17/sube-concesion-ayudas-para-emanciparse-zaragoza-solo-un-9-2-se-deniegan-por-los-ingresos-2077764.html"
+        },
+        {
+          "name": "Aragón Digital",
+          "url": "https://www.aragondigital.es/articulo/zaragoza/ayudas-emanciparse-zaragoza-suman-282-solicitudes-mas-que-2025/202610271354281018205.html"
+        },
+        {
+          "name": "Ayuntamiento de Zaragoza",
+          "url": "https://www.zaragoza.es/sede/servicio/tramite/25840"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "read_minutes": 1,
+      "title": "El Senado italiano aprueba el decreto de seguridad contra protestas violentas, que limita las redes sociales a menores de 13 años",
+      "dek": "El texto, ya definitivo, endurece las penas por disturbios y presume capacidad penal a partir de los 14 años.",
+      "what": [
+        "El Senado aprobó el decreto con 106 votos a favor y 62 en contra, según la información recogida por Briev; la Cámara lo había aprobado antes con voto de confianza.",
+        "Prevé hasta siete años de cárcel por participar en grupos con palos o bengalas y de cuatro a doce para organizadores o instigadores en línea.",
+        "Los menores de 13 no podrán usar redes sociales y los de 13 a 15 solo con cuenta gestionada por sus tutores.",
+        "Las multas a los padres van de 500 a 2.000 euros."
+      ],
+      "why": "Italia endurece el orden público tras las protestas juveniles y se suma al debate europeo sobre menores y redes sociales. Es contexto para quien siga la política italiana y su impacto en la regulación digital.",
+      "views": [
+        {
+          "label": "Gobierno italiano",
+          "text": "Presenta el decreto como una respuesta de seguridad a los disturbios y una protección de los menores en el entorno digital."
+        },
+        {
+          "label": "Oposición y organizaciones de derechos",
+          "text": "Advierten de que las medidas pueden restringir el derecho a protestar."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/16/senate-approves-security-decree-targetting-violent-protests_39be7c10-08e7-49cd-a278-bf1f18df269d.html"
+        },
+        {
+          "name": "Briev",
+          "url": "https://briev.ai/story/italian-senate-passes-decree-tightening-rules-on-youth-protests-b02938e2"
+        }
+      ]
+    }
+  ]
+}

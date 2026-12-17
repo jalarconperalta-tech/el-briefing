@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "stories": 8,
+      "opportunities": 0,
+      "headlines": [
+        "Vox entra por primera vez en la Moncloa: asiste hoy a la reunión de los equipos de traspaso entre el Gobierno en funciones y el PP",
+        "Castilla y León aprueba el primer presupuesto de PP y Vox y Huesca incorpora la «prioridad nacional» a sus subvenciones",
+        "La compraventa de viviendas cae un 22,4 % en octubre, su mayor descenso en tres años, con bajadas en las 17 comunidades"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "stories": 6,
       "opportunities": 0,
