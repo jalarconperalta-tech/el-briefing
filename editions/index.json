@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "stories": 5,
+      "opportunities": 0,
+      "headlines": [
+        "Primera reunión del traspaso en la Moncloa: el Gobierno y el PP la llaman «cordial y productiva», pero PP y Vox no reciben ningún documento",
+        "La Fiscalía Europea y la UDEF piden documentación en la sede de Vox por los contratos de asistentes de Buxadé; Vox niega que fuera un registro",
+        "El BCE sube los tipos al 2,75 %, la tercera subida del año, y retrasa el objetivo de inflación del 2 % hasta 2029"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "stories": 8,
       "opportunities": 0,

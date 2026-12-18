@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-18",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Gobierno en funciones, el PP y Vox celebran la primera reunión del traspaso de poderes, sin que PP y Vox reciban documentos.",
+    "La Fiscalía Europea y la UDEF piden documentación en la sede de Vox por los asistentes de Buxadé, que Vox niega que sea un registro.",
+    "El BCE sube los tipos al 2,75 % con el euríbor en torno al 3,3 %, y la Agencia Tributaria alerta de consultas masivas de datos de contribuyentes y del riesgo de estafas."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 2,
+      "title": "Primera reunión del traspaso en la Moncloa: el Gobierno y el PP la llaman «cordial y productiva», pero PP y Vox no reciben ningún documento",
+      "dek": "El encuentro duró unos 80 minutos y reunió por primera vez a equipos del Gobierno en funciones, el PP y Vox.",
+      "what": [
+        "Según Telecinco y Última Hora, asistieron Félix Bolaños y Diego Rubio por el Gobierno, Alma Ezcurra y Marta Varela por el PP y Montserrat Lluís por Vox.",
+        "PP y Vox señalan que no recibieron el informe de unas 50 páginas anunciado ni otro documento, según El Debate y Expansión.",
+        "El Gobierno responde que prepara dosieres sobre los asuntos abiertos de cada ministerio y una respuesta a las peticiones de información de Feijóo.",
+        "Expansión recoge que los equipos económicos e internacionales volverán a verse el martes, con el foco en el Consejo Europeo de enero y los Presupuestos de 2027."
+      ],
+      "why": "El traspaso marca cuánta información económica y exterior recibe el Ejecutivo entrante antes de formarse el Gobierno, y su ritmo condiciona los Presupuestos de 2027. Qué significa para ti: de esos Presupuestos dependen las medidas fiscales y de vivienda que se aprueben el año que viene.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Describe la reunión como cordial y productiva y asegura que está preparando los dosieres por ministerios y la respuesta a las peticiones del PP."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Reconocen el buen clima, pero lamentan que no se entregara ningún documento en esta primera cita y piden la información prometida."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telecinco",
+          "url": "https://www.telecinco.es/noticias/espana/20261217/puntos-claves-reunion-gobierno-pp-traspaso-poderes_18_020998792.html"
+        },
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261217/gobierno-funciones-no-entrega-pp-vox-solo-papel-primera-reunion-traspaso_492959.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html"
+        },
+        {
+          "name": "Última Hora",
+          "url": "https://www.ultimahora.es/noticias/nacional/2026/12/17/2772239/gobierno-califican-cordial-productiva-reunion-para-traspaso-poderes.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 1,
+      "title": "La Fiscalía Europea y la UDEF piden documentación en la sede de Vox por los contratos de asistentes de Buxadé; Vox niega que fuera un registro",
+      "dek": "La investigación, bajo secreto, llega un día después de que se pidiera suspender la inmunidad del eurodiputado.",
+      "what": [
+        "Según elDiario.es, agentes de la UDEF y de la Fiscalía Europea acudieron a la sede nacional de Vox para recabar documentos sobre contratos de asistentes parlamentarios en la Eurocámara.",
+        "Se investigan presuntos delitos de fraude al presupuesto de la UE, malversación y falsedad documental.",
+        "La UDEF abandonó la sede tras obtener los datos solicitados por la Fiscalía, según Infobae.",
+        "El Parlamento Europeo debe decidir si levanta la inmunidad de Jorge Buxadé para que pueda ser citado como investigado."
+      ],
+      "why": "El caso se suma a la negociación del futuro Gobierno PP-Vox porque afecta a un dirigente con posible peso en él, como plantea El Mundo. De momento es una investigación sin imputación firme y bajo secreto de sumario.",
+      "views": [
+        {
+          "label": "Fuentes de la investigación",
+          "text": "Según elDiario.es, los agentes acudieron a recoger documentación de contratos de asistentes europeos como parte de una causa por fraude a fondos de la UE."
+        },
+        {
+          "label": "Vox",
+          "text": "Sostiene que no hubo registro, sino un requerimiento de documentación que ya se facilitó hace dos años en una inspección en la UE."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html"
+        },
+        {
+          "name": "elDiario.es · UDEF",
+          "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/la-udef-abandona-la-sede-de-vox-tras-obtener-los-datos-solicitados-por-la-fiscalia/"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "read_minutes": 1,
+      "title": "El BCE sube los tipos al 2,75 %, la tercera subida del año, y retrasa el objetivo de inflación del 2 % hasta 2029",
+      "dek": "Lagarde evita comprometer nuevas subidas en 2027; el euríbor, que fija las hipotecas variables, ya ronda el 3,3 %.",
+      "what": [
+        "El BCE elevó 25 puntos básicos el tipo de la facilidad de depósito hasta el 2,75 %, según el Banco de España y Heraldo de Aragón.",
+        "Sus proyecciones sitúan la inflación en el 3,1 % en 2026 y 2027, en el 2,3 % en 2028 y en el 2 % en 2029, según la prensa económica.",
+        "Cinco Días señala que Lagarde deja abiertas posibles subidas en 2027; la inflación de la eurozona bajó al 3,7 % en noviembre.",
+        "El euríbor a 12 meses superó el 3,33 % el jueves y la media provisional de diciembre es del 3,314 %, según Expansión."
+      ],
+      "why": "Las hipotecas variables se revisan con el euríbor, no con el tipo oficial, y el mercado ya había descontado esta subida, por lo que el efecto inmediato es limitado. Qué significa para ti: al comparar hipoteca fija y variable conviene contar con un euríbor por encima del 3 % durante 2027, según los analistas.",
+      "views": [
+        {
+          "label": "Argumento para seguir subiendo",
+          "text": "La inflación sigue por encima del 3 % y el BCE no ve el 2 % hasta 2029, por lo que no descarta más subidas."
+        },
+        {
+          "label": "Argumento para frenar",
+          "text": "El crecimiento se ha enfriado y el petróleo ha bajado, lo que según algunos analistas pone en duda las subidas que descuenta el mercado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Banco de España",
+          "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-bce/decisiones-politica-monetaria/el-bce-sube-los-tipos-25-puntos-basicos-en-diciembre.html"
+        },
+        {
+          "name": "BCE",
+          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/17/bce-sube-los-tipos-interes-25-puntos-basicos-2078029.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/17/euribor-hoy-17-diciembre-euribor-diario-incrementa-nuevo-supera-3-33.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "read_minutes": 1,
+      "title": "La Agencia Tributaria reconoce consultas masivas no autorizadas de nombres y NIF en su web entre el 4 y el 9 de diciembre",
+      "dek": "Hacienda dice que no se vieron declaraciones, cuentas ni contraseñas, y alerta de posibles estafas con esos datos.",
+      "what": [
+        "Las consultas se hicieron a través de la ayuda para presentar el modelo 289, que devolvía nombre y apellidos a partir de un NIF, según elDiario.es.",
+        "Según la Agencia, el acceso se hizo con certificados electrónicos válidos de colaboradores sociales que podrían haber sido sustraídos.",
+        "Podían verse datos de personas que nunca habían presentado ese modelo; la Agencia bloqueó y cerró el formulario.",
+        "Hacienda recomienda no pulsar enlaces ni dar claves o datos bancarios en correos o SMS, y entrar siempre por la sede electrónica."
+      ],
+      "why": "Un nombre y un NIF pueden servir para dar credibilidad a correos o SMS fraudulentos, por ejemplo con falsas devoluciones. Qué significa para ti: ante cualquier aviso de Hacienda, entra por la sede electrónica y no por enlaces recibidos; la Agencia dice que nunca pide datos confidenciales por correo.",
+      "views": [
+        {
+          "label": "Agencia Tributaria",
+          "text": "Afirma que no se accedió a declaraciones, cuentas bancarias ni contraseñas, y que un NIF y un nombre no bastan para operar en su sede."
+        },
+        {
+          "label": "Riesgo señalado",
+          "text": "La propia Agencia y los medios advierten de que los datos pueden usarse para suplantaciones y phishing."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/17/agencia-tributaria-sufrio-su-web-consultas-masivas-no-autorizadas-datos-personales-2078089.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Mundo",
+      "label": "Italia · Fiscalidad",
+      "read_minutes": 1,
+      "title": "La coalición de Meloni acuerda suavizar la «exit tax» a grandes patrimonios que trasladan su residencia fuera de Italia",
+      "dek": "El cambio se tramita como enmienda a los presupuestos de 2027 y aún no es definitivo.",
+      "what": [
+        "La propuesta original grava con un 26 % las plusvalías latentes de quien tiene al menos 800.000 euros en inversiones financieras y fija su residencia fiscal en el extranjero.",
+        "Según Reuters, la diputada Ylenja Lucaselli (Hermanos de Italia) dijo el jueves que la coalición alcanzó un acuerdo amplio para reducir su alcance.",
+        "Las fuentes difieren en los detalles: una habla de elevar el umbral a 2 millones y limitarla a traslados a paraísos fiscales fuera del EEE.",
+        "El texto final depende de la votación parlamentaria de los presupuestos."
+      ],
+      "why": "Italia ajusta un impuesto pensado para grandes fortunas tras las críticas de asesores patrimoniales, que temían frenar la llegada de residentes ricos. Qué significa para ti: afecta solo a patrimonios elevados, pero muestra cómo cambia la fiscalidad italiana para quien se plantee residir allí.",
+      "views": [
+        {
+          "label": "Coalición de Gobierno",
+          "text": "Sostiene que el impuesto debe acotarse para no ahuyentar capital y limitarse a los traslados a jurisdicciones de baja tributación."
+        },
+        {
+          "label": "Asesores patrimoniales",
+          "text": "Argumentaban que la versión inicial podía revertir los esfuerzos de Italia por atraer residentes de alto patrimonio."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (vía Euronext)",
+          "url": "https://live.euronext.com/en/financial-news/italian-lawmakers-move-soften-exit-tax-after-criticism"
+        },
+        {
+          "name": "Global Banking & Finance",
+          "url": "https://www.globalbankingandfinance.com/italy-moves-closer-softening-exit-tax-wealthy-moving-abroad/"
+        }
+      ]
+    }
+  ]
+}
