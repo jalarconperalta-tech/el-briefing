@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "stories": 6,
+      "opportunities": 0,
+      "headlines": [
+        "El Gobierno en funciones envía a PP y Vox unas 2.200 páginas de documentación para el traspaso de poderes",
+        "El Gobierno agrupará las prórrogas de los escudos económicos en un decreto ley el lunes, que deberá convalidar un Congreso con mayoría de PP y Vox",
+        "El euríbor sube por cuarto día seguido hasta el 3,348 % mientras la firma de hipotecas cae con fuerza en octubre"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "stories": 5,
       "opportunities": 0,

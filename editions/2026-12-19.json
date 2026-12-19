@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-19",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Gobierno en funciones envía a PP y Vox unas 2.200 páginas de documentación para el traspaso y prepara un decreto ley con las prórrogas de los escudos económicos, que deberá convalidar el nuevo Congreso.",
+    "El euríbor a 12 meses sube por cuarto día seguido hasta el 3,348 % y la firma de hipotecas cae con fuerza en octubre, también en Aragón.",
+    "Un criterio del TEAC permite a Hacienda embargar todo el saldo de una cuenta que no se acredite como ingreso protegido, y las ayudas aragonesas a la compra de VPO de 2026 se retrasan al próximo año con carácter retroactivo."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 2,
+      "title": "El Gobierno en funciones envía a PP y Vox unas 2.200 páginas de documentación para el traspaso de poderes",
+      "dek": "El envío llega tras la primera reunión de los equipos y después de que el PP trasladara un documento con 93 peticiones.",
+      "what": [
+        "Según El País, el paquete reúne datos e informes solicitados por PP y Vox, entre ellos el marco financiero plurianual europeo y los acuerdos sobre Gibraltar y Ceuta.",
+        "El PP había remitido al Gobierno un documento de diez páginas con 93 exigencias para ordenar el traspaso, según varios medios.",
+        "El Ejecutivo sostiene que el traspaso se hará conforme a la normativa y que facilitará la información necesaria al equipo del PP.",
+        "Vox participa en los trabajos de transición con una representante propia."
+      ],
+      "why": "La cantidad y el contenido de la información que recibe el Ejecutivo entrante marcan con qué datos arranca la legislatura, sobre todo en asuntos económicos y exteriores. Qué significa para ti: de esa transición depende el calendario de las medidas fiscales y de vivienda que apruebe el nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Presenta el envío como cumplimiento de lo prometido: afirma que el traspaso se desarrolla conforme a la normativa y que entrega la información que se le ha pedido."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Habían reclamado más información y acceso previo a las decisiones del Gobierno en funciones, y condicionan la valoración del traspaso a la utilidad real de lo recibido."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
+        },
+        {
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/politica/el-gobierno-se-hace-el-ofendido-por-las-peticiones-del-pp-para-el-traspaso-de-poderes-y-defiende-que-sera-ejemplar.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/politica/vea-aqui-documento-integro-traspaso-poderes/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "read_minutes": 1,
+      "title": "El Gobierno agrupará las prórrogas de los escudos económicos en un decreto ley el lunes, que deberá convalidar un Congreso con mayoría de PP y Vox",
+      "dek": "El paquete reúne los escudos antiquiebra y antiopa y otras medidas urgentes pendientes.",
+      "what": [
+        "Según Cinco Días, el Ejecutivo en funciones aprobará el lunes un decreto ley de «medidas urgentes» con varias prórrogas pendientes.",
+        "Entre ellas figuran los escudos antiquiebra y antiopa.",
+        "El decreto deberá ser convalidado por el nuevo Congreso, donde PP y Vox suman mayoría absoluta."
+      ],
+      "why": "Si el Congreso no convalida el decreto, las prórrogas decaen; por eso el voto de PP y Vox será la primera prueba de su relación con el Gobierno saliente. Es un paso previo a los Presupuestos de 2027.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Agrupa en un solo texto las medidas con vencimiento próximo para evitar que caduquen y las somete a la convalidación del nuevo Pleno."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Con mayoría absoluta en el Congreso, deciden si convalidan, tramitan como proyecto de ley o derogan el decreto de un Gobierno que ya está en funciones."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html"
+        },
+        {
+          "name": "Ara",
+          "url": "https://es.ara.cat/politica/sanchez-aprueba-nuevo-escudo-social-necesitara-aval-congreso_1_5600410.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · Hipotecas",
+      "read_minutes": 1,
+      "title": "El euríbor sube por cuarto día seguido hasta el 3,348 % mientras la firma de hipotecas cae con fuerza en octubre",
+      "dek": "En Aragón el descenso interanual de la firma de hipotecas es del 28,6 %, el segundo mayor tras Galicia.",
+      "what": [
+        "Según Expansión, el euríbor a 12 meses avanzó 17 milésimas hasta el 3,348 %, su nivel más alto desde el 4 de diciembre.",
+        "La media provisional de diciembre queda en el 3,318 %, más de un punto por encima de la de diciembre de 2025 (2,267 %); de esa media salen las revisiones de enero.",
+        "Heraldo de Aragón sitúa en el 28,6 % la caída interanual de las hipotecas en Aragón en octubre, tras empeorar su evolución anterior; las agencias recogen una bajada nacional cercana al 20 %.",
+        "Cinco Días señala que las entidades mantienen en escaparate las hipotecas fijas, con bonificaciones, y que los préstamos mixtos presentan las condiciones iniciales más atractivas."
+      ],
+      "why": "El euríbor marca el coste de las hipotecas variables y la referencia de las nuevas fijas, y su subida coincide con un mercado que se enfría. Qué significa para ti: al comparar ofertas conviene mirar el coste total con las bonificaciones exigidas, no solo el tipo anunciado.",
+      "views": [
+        {
+          "label": "Lectura de mercado",
+          "text": "El encarecimiento del crédito reduce la posibilidad de ver hipotecas fijas por debajo del 3 % en 2027, según Cinco Días."
+        },
+        {
+          "label": "Lectura del dato",
+          "text": "La caída de octubre rompe dos meses de ascensos y apunta a un enfriamiento de la demanda, que algunos analistas relacionan con el alza del crédito."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/18/euribor-hoy-18-de-diciembre-cuarta-subida-seguida-hasta-el-3-348.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-19/el-encarecimiento-del-credito-amenaza-las-hipotecas-por-debajo-del-3-en-2027.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/18/firma-hipotecas-aragon-desciende-un-28-6-tras-empeorar-su-evolucion-interanual-octubre-2078190.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "read_minutes": 1,
+      "title": "Las ayudas aragonesas a la compra de VPO de 2026 se retrasan al próximo año y se abonarán con carácter retroactivo",
+      "dek": "Sirven para cubrir gastos y parte de la entrada, en función de los ingresos del comprador.",
+      "what": [
+        "Según Heraldo de Aragón, el Gobierno de Aragón publicará el próximo año las subvenciones de 2026 para jóvenes que compran vivienda protegida.",
+        "Se concederán con carácter retroactivo, de modo que cubrirán compras ya realizadas.",
+        "En julio el Ejecutivo aragonés anunció que subía el módulo de la VPO y que el fondo de «Compra tu vivienda» pasaba de 1,5 a 4 millones de euros al año."
+      ],
+      "why": "El retraso aplaza el cobro de una ayuda con la que muchos compradores contaban para la entrada y los gastos. Qué significa para ti: si compras VPO en Aragón, conserva escrituras y justificantes de gastos para pedir la ayuda retroactiva cuando se publique la convocatoria.",
+      "views": [
+        {
+          "label": "Gobierno de Aragón",
+          "text": "Mantiene las ayudas y las publicará el próximo año con efectos retroactivos, tras ampliar su dotación en 2026."
+        },
+        {
+          "label": "Compradores afectados",
+          "text": "Señalan que muchos jóvenes contaban con ese dinero para afrontar la compra y piden que no se demore más."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/18/ayudas-compra-vpo-aragon-2026-se-retrasan-muchos-jovenes-contaban-dinero-2078259.html"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/aragon/actualidad/20260728/aragon-sube-precio-modulo-vpo-aumenta-ayudas-acceder-compra-vivienda/1003744336298_0.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "read_minutes": 1,
+      "title": "Hacienda podrá embargar el saldo completo de una cuenta si no se acredita que procede de ingresos protegidos, según un criterio del TEAC",
+      "dek": "La Agencia Tributaria insiste en que el salario mínimo sigue siendo inembargable y que no hay reforma legal.",
+      "what": [
+        "El TEAC fijó el criterio en unificación el 30 de abril de 2026 (resoluciones 2088/2024 y 4803/2024), según medios especializados.",
+        "La Agencia presume que el importe del salario mínimo es lo primero que se gasta; el resto del saldo es embargable si procede de otros ingresos.",
+        "Ante un embargo ya no basta con un saldo bajo: el contribuyente debe acreditar el origen protegido del dinero.",
+        "Heraldo de Aragón lo resume como la retirada del saldo completo cuando procede de ingresos superiores al SMI."
+      ],
+      "why": "El cambio es interpretativo, pero traslada al contribuyente la carga de probar el origen de los fondos. Qué significa para ti: separar en cuentas distintas la nómina y otros ingresos, y guardar extractos y justificantes, facilita defenderse ante un embargo.",
+      "views": [
+        {
+          "label": "Agencia Tributaria",
+          "text": "Sostiene que el SMI sigue siendo inembargable y que el criterio solo aclara cómo tratar saldos con ingresos de distinto origen."
+        },
+        {
+          "label": "Medios especializados",
+          "text": "Advierten de que la carga de la prueba pasa al contribuyente y recomiendan documentar el origen de cada ingreso."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/18/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        },
+        {
+          "name": "Supercontable",
+          "url": "https://www.supercontable.com/boletin/G/articulos/TEAC_impide_embargar_saldo_cuentas_que_procede_salario_embargado.html"
+        },
+        {
+          "name": "Merca2",
+          "url": "https://www.merca2.es/2026/05/29/nuevo-criterio-embargo-cuentas-autonomos-2026-2385756/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "read_minutes": 1,
+      "title": "El Banco de Italia mantiene sus previsiones: el PIB crecerá un 0,9 % en 2026 y un 0,7 % en 2027",
+      "dek": "Las cifras ajustadas por días laborables confirman las proyecciones de octubre.",
+      "what": [
+        "Según ANSA, el escenario base prevé un 0,9 % en 2026, un 0,7 % en 2027, un 0,9 % en 2028 y un 0,8 % en 2029.",
+        "Sin el ajuste por días laborables, las proyecciones de octubre situaban el crecimiento en el 1,0 % en 2026 y el 0,7 % en 2027.",
+        "Il Sole 24 Ore recogía que el consumo se debilitaría por la inflación más alta."
+      ],
+      "why": "Un crecimiento por debajo del 1 % anual indica una economía que avanza despacio, lo que condiciona el mercado laboral y la inversión. Qué significa para ti: es un dato de contexto útil para quien valore trabajar en Italia en finanzas o energía.",
+      "views": [
+        {
+          "label": "Banco de Italia",
+          "text": "Mantiene el escenario de crecimiento moderado y reafirma las proyecciones de octubre."
+        },
+        {
+          "label": "Otros organismos",
+          "text": "El Istat prevé un 0,9 % y un 0,6 % en 2026 y 2027, y la OCDE un 0,8 % y un 0,6 %, cifras algo menores."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/2026/12/18/bank-of-italy-confirms-gdp-growth-forecasts-0.9-in-2026-and-0.7_e011c231-c8a8-4b03-8ac8-b22c096350e4.html"
+        },
+        {
+          "name": "Banca d'Italia",
+          "url": "https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Macroeconomic-projections-for-Italy-October-2026.pdf?language_id=1"
+        },
+        {
+          "name": "Il Sole 24 Ore (inglés)",
+          "url": "https://en.ilsole24ore.com/art/bankitalia-stima-crescita-pil-2026-all-1percento-09percento-corretto-giorni-lavorativi-AJNn30lB"
+        }
+      ]
+    }
+  ]
+}
