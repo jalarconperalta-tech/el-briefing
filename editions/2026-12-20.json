@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-20",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "PP y Vox prevén cerrar antes del miércoles el reparto de las mesas del Congreso y el Senado, que se constituyen el 23 de diciembre.",
+    "El Gobierno en funciones tiene listo el indulto a García Ortiz y el Consejo de Ministros del lunes también prorrogará medidas sociales.",
+    "El PSOE se divide sobre el calendario de su congreso extraordinario y en Italia la ayuda a Ucrania frena la coalición opositora."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox ultiman el reparto de las mesas del Congreso y el Senado antes de la constitución de las Cortes del 23 de diciembre",
+      "dek": "Los populares dan por hecho que cerrarán el acuerdo antes del miércoles, mientras siguen abiertas las negociaciones sobre el programa y el Gobierno.",
+      "read_minutes": 2,
+      "what": [
+        "El PP y Vox preparan su primer reparto de poder institucional: las mesas de ambas cámaras, que se constituyen el 23 de diciembre.",
+        "Según El País, los populares prevén cerrar el acuerdo antes del miércoles; la negociación del programa y de la composición del Gobierno sigue abierta.",
+        "Antes ya habían anunciado una comisión de investigación sobre las garantías del sistema electoral y la impugnación de los comicios de Melilla.",
+        "Entre ambos suman 186 diputados, pero la mayoría en la Mesa del Congreso depende de cómo se reparta."
+      ],
+      "why": "La Mesa decide el calendario y qué iniciativas llegan al pleno, así que su composición condiciona toda la legislatura, incluida la convalidación de los decretos del Gobierno saliente. Qué significa para ti: el ritmo con que se forme Gobierno influye en cuándo habrá decisiones sobre vivienda, ayudas y fiscalidad.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Defienden que su mayoría les corresponde para ocupar los puestos de las mesas y presentan el acuerdo como el primer paso para dar estabilidad a un futuro Gobierno, junto con la revisión del sistema electoral."
+        },
+        {
+          "label": "PSOE",
+          "text": "Reclama que Feijóo explique cuánto está dispuesto a ceder a Vox a cambio de su apoyo y sostiene que el pacto sobre el sistema electoral y Melilla cuestiona resultados ya proclamados."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
+        },
+        {
+          "name": "Qué.es",
+          "url": "https://www.que.es/2026/12/07/mesa-del-congreso-pp-vox/"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/politica/pp-y-vox-afrontan-ocho-dias-decisivos-para-repartirse-el-poder-en-el-congreso-y-el-senado/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno en funciones tiene listo el indulto a García Ortiz y espera la decisión de Sánchez, con el Consejo de Ministros del lunes como cita probable",
+      "dek": "El Supremo informó en contra del indulto; la Fiscalía vio bien conmutar la inhabilitación y Feijóo pidió no concederlo.",
+      "read_minutes": 2,
+      "what": [
+        "El País informa de que el Ejecutivo tiene preparados los argumentos jurídicos para aplicar la medida al exfiscal general, a la espera de Sánchez.",
+        "García Ortiz fue condenado por revelación de datos reservados, con dos años de inhabilitación para el cargo.",
+        "El Supremo emitió un informe desfavorable; la Fiscalía, uno favorable a conmutar la pena de inhabilitación.",
+        "El lunes 21 de diciembre el Consejo de Ministros también prorrogará medidas sociales, según El País."
+      ],
+      "why": "Es una de las últimas decisiones relevantes de un Gobierno en funciones que traspasa el poder al PP, y puede marcar el tono de la relación entre ambos bloques en la nueva legislatura.",
+      "views": [
+        {
+          "label": "Gobierno",
+          "text": "Sostiene que el indulto tiene respaldo jurídico y que no puede dejar de plantearse, según fuentes del Ejecutivo citadas por El País, y apunta al informe favorable de la Fiscalía."
+        },
+        {
+          "label": "Postura del PP",
+          "text": "Feijóo ha pedido expresamente que un Gobierno en funciones no indulte y recuerda el informe desfavorable del Supremo sobre la gravedad de la condena."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/indulto-ex-fiscal-general-queda-manos-gobierno-portazo-supremo_1_13295167.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/feijoo-pide-expresamente-al-gobierno-en-funciones-que-no-indulte-a-garcia-ortiz-20261206.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · PSOE",
+      "title": "El PSOE discute cuándo celebrar el congreso extraordinario: seis federaciones piden no alargar la interinidad más allá de febrero",
+      "dek": "Otras cuatro, entre ellas Castilla-La Mancha y Asturias, rechazan un proceso rápido y la dirección dejó el calendario en manos de la gestora.",
+      "read_minutes": 1,
+      "what": [
+        "Según elDiario.es, Andalucía, Murcia, Canarias, Madrid, Navarra y Euskadi quieren evitar que el liderazgo siga interino después de febrero.",
+        "Asturias, La Rioja, Castilla-La Mancha y Castilla y León se oponen a un proceso acelerado.",
+        "El partido había acordado dejar la fecha del congreso a la gestora para evitar un Comité Federal conflictivo."
+      ],
+      "why": "El calendario de la sucesión determina cuándo tendrá el PSOE un liderazgo estable frente al nuevo Gobierno de PP y Vox y cómo afronta las elecciones autonómicas y municipales de mayo.",
+      "views": [
+        {
+          "label": "Partidarios de acelerar",
+          "text": "Defienden resolver el liderazgo cuanto antes para dar certezas al partido y a su papel de oposición."
+        },
+        {
+          "label": "Partidarios de esperar",
+          "text": "Prefieren dejar los debates internos para después de las elecciones de mayo para no abrir una confrontación interna previa."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-ya-el-congreso-extraordinario_1_13746462.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/la-division-en-el-psoe-les-empuja-a-pactar-la-gestora-y-decidir-despues-la-fecha-del-congreso-20261203.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "La ayuda militar a Ucrania sigue bloqueando el programa común del PD y el Movimiento 5 Estrellas frente a Meloni",
+      "dek": "Las conversaciones entre Schlein y Conte no han producido un compromiso y las elecciones italianas podrían celebrarse en 2027.",
+      "read_minutes": 1,
+      "what": [
+        "Las dos fuerzas, que fueron por separado en 2022, buscan una coalición sin programa ni candidato acordados.",
+        "El PD apoya mantener la ayuda a Kiev; el M5S rechaza compromisos que supongan seguir enviando material militar.",
+        "El Gobierno de Meloni aprobó financiar a Ucrania en 2027 pero no convertirlo en partida permanente del presupuesto de la UE.",
+        "Los comicios podrían ser en la primavera de 2027, según elDiario.es, o en otoño, según otras fuentes."
+      ],
+      "why": "Una coalición dividida facilita a la actual mayoría su continuidad, lo que condiciona el marco económico y regulatorio de Italia a medio plazo. Qué significa para ti: interesa seguir la estabilidad política italiana si se contempla trabajar allí.",
+      "views": [
+        {
+          "label": "Partido Demócrata",
+          "text": "Plantea mantener el apoyo a Ucrania, enmarcado en la protección de civiles e infraestructuras, como condición para gobernar."
+        },
+        {
+          "label": "Movimiento 5 Estrellas",
+          "text": "Pide priorizar la vía diplomática y evitar nuevos compromisos de envío de armas en el programa común."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/ayuda-militar-ucrania-principal-obstaculo-union-izquierda-desbancar-meloni-italia_1_13747437.html"
+        },
+        {
+          "name": "Il Foglio (edición en inglés)",
+          "url": "https://www.ilfoglio.it/en/politics/2026/12/10/news/ecco-tutte-le-distanze-che-non-mettono-daccordo-il-campo-largo-su-kyiv--416269"
+        },
+        {
+          "name": "Il Sole 24 Ore (edición en inglés)",
+          "url": "https://en.ilsole24ore.com/art/broad-coalition-stumbling-block-ukraine-deadlock-pd-group-leaders-meeting-we-cannot-carry-on-like-this-AJzlqWkC"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Política",
+      "label": "Aragón · Energía",
+      "title": "La Guardia Civil detecta sistemas similares de cobro de comisiones por permisos renovables entre los tres ex altos cargos investigados en Aragón y el Miteco",
+      "dek": "Los detenidos de la semana pasada, entre ellos un concejal del PSOE en Zaragoza y el exdirector del Inaga, están bajo investigación y no hay condenas.",
+      "read_minutes": 1,
+      "what": [
+        "Según Heraldo, la investigación apunta a un mecanismo parecido en los casos de Eugenio Domínguez (ministerio), Jesús Lobera (Inaga) y Alfonso Gómez (Energía y Minas).",
+        "La Guardia Civil investiga presuntos delitos de prevaricación, cohecho, blanqueo y organización criminal en la tramitación de proyectos eólicos y fotovoltaicos.",
+        "Se trata de acusaciones en fase de instrucción: no hay sentencia."
+      ],
+      "why": "El caso afecta a la confianza en la tramitación ambiental de las renovables, un sector con peso en Aragón. Qué significa para ti: puede traducirse en más controles y retrasos de permisos para promotores del sector.",
+      "views": [
+        {
+          "label": "Investigación",
+          "text": "La Guardia Civil sostiene que informes técnicos desfavorables se ignoraron o devolvieron y que los cobros se articularon de forma similar."
+        },
+        {
+          "label": "Partidos",
+          "text": "El PSOE de Aragón pedirá al concejal que entregue su acta y su expulsión cautelar; los afectados mantienen la presunción de inocencia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/20/guardia-civil-detecta-sistemas-similares-corrupcion-por-las-renovables-entre-los-ex-altos-cargos-miteco-dga-implicados-2078660.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/detenidos-el-concejal-de-zaragoza-alfonso-gomez-psoe-y-el-exdirector-del-inaga-jesus-lobera-por-la-trama-de-las-renovables-20261214.html"
+        },
+        {
+          "name": "Energías Renovables",
+          "url": "https://www.energias-renovables.com/panorama/cinco-detenciones-relacionadas-con-la-autorizaci-n-20261215"
+        }
+      ]
+    }
+  ]
+}

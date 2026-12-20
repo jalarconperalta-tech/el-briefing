@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "stories": 5,
+      "opportunities": 0,
+      "headlines": [
+        "PP y Vox ultiman el reparto de las mesas del Congreso y el Senado antes de la constitución de las Cortes del 23 de diciembre",
+        "El Gobierno en funciones tiene listo el indulto a García Ortiz y espera la decisión de Sánchez, con el Consejo de Ministros del lunes como cita probable",
+        "El PSOE discute cuándo celebrar el congreso extraordinario: seis federaciones piden no alargar la interinidad más allá de febrero"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "stories": 6,
       "opportunities": 0,
