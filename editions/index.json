@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "stories": 6,
+      "opportunities": 1,
+      "headlines": [
+        "El Gobierno en funciones prevé indultar hoy al ex fiscal general García Ortiz",
+        "PP y Vox negocian las mesas de las Cortes y el término «remigración» antes del miércoles",
+        "El Gobierno en funciones aprueba hoy decretos ley que tendrá que convalidar el nuevo Congreso"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "stories": 5,
       "opportunities": 0,

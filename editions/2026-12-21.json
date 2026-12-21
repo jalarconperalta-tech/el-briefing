@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-21",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Gobierno en funciones prevé aprobar hoy, en su último Consejo de Ministros, el indulto al ex fiscal general García Ortiz y decretos que prorrogan medidas que caducan el 31 de diciembre.",
+    "PP y Vox negocian el reparto de las mesas del Congreso y el Senado antes de que las Cortes se constituyan el miércoles 23.",
+    "Las compraventas de vivienda cayeron un 22,4 % en octubre, la mayor bajada desde 2023, con hipotecas algo más caras; y quedan pocos días para el cierre fiscal del año.",
+    "Para ti: el calendario del Tesoro fija para el 12 de enero la próxima subasta de Letras a 6 y 12 meses, con peticiones online hasta el 5 de enero."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Inversión",
+      "deadline": "Subasta: 12 ene",
+      "title": "Próxima subasta de Letras del Tesoro a 6 y 12 meses, el 12 de enero",
+      "fit": "Encaja con quien quiere aparcar ahorro a corto plazo con riesgo bajo mientras planea una compra importante.",
+      "detail": "Según el calendario oficial del Tesoro, las Letras a 6 y 12 meses se subastan el 12 de enero de 2027 (emisión el 15 de enero); las de 3 y 9 meses, el 19 de enero. En la subasta del 1 de diciembre, la rentabilidad marginal a 12 meses fue del 3,096 %, según Rankia. Las peticiones online se admiten hasta el 5 de enero y las del Banco de España, hasta el 8.",
+      "action": "Consultar el calendario del Tesoro y comparar la rentabilidad de la última subasta con la de depósitos y cuentas remuneradas antes de decidir.",
+      "sources": [
+        { "name": "Tesoro Público", "url": "https://www.tesoro.es/deuda-publica/subastas/calendario" },
+        { "name": "Rankia", "url": "https://www.rankia.com/blog/mejores-depositos/7573672-letras-tesoro-diciembre-2026" }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno en funciones prevé indultar hoy al ex fiscal general García Ortiz",
+      "dek": "Sería una de las últimas decisiones del Ejecutivo saliente, en el Consejo de Ministros previo a las Cortes.",
+      "read_minutes": 1,
+      "what": [
+        "El Consejo de Ministros de este lunes, el último del año, aprobaría la medida de gracia para Álvaro García Ortiz, según El País y Expansión.",
+        "El Tribunal Supremo lo condenó por revelación de secretos en la causa sobre el empresario Alberto González Amador.",
+        "Según El Mundo, es la primera vez que un Gobierno saliente perdona a alguien que ejerció una alta magistratura del Estado; el diario cuenta 494 indultos de otros ejecutivos en funciones.",
+        "Tras el Consejo, la concesión debe formalizarse por real decreto y publicarse en el BOE."
+      ],
+      "why": "Es una decisión del Gobierno saliente sobre una condena firme del Supremo, justo cuando el PP y Vox se preparan para controlar el Congreso, y puede marcar el tono de la nueva legislatura.",
+      "views": [
+        { "label": "Gobierno y partidos que lo apoyan", "text": "Sostienen que el indulto es una facultad legal del Consejo de Ministros y que su tramitación es independiente del recurso de amparo pendiente ante el Constitucional." },
+        { "label": "PP y quienes lo critican", "text": "Sostienen que indultar a un condenado por el Supremo, desde un Gobierno en funciones, es una decisión que debería asumir sus consecuencias políticas." }
+      ],
+      "sources": [
+        { "name": "El País", "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html" },
+        { "name": "Expansión", "url": "https://www.expansion.com/economia/2026/12/20/gobierno-indultara-lunes-ex-fiscal-general-alvaro-garcia-ortiz.html" },
+        { "name": "El Mundo", "url": "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html" },
+        { "name": "El Plural", "url": "https://www.elplural.com/politica/espana/indulto-garcia-ortiz-mesa-ultimo-consejo-ministros-gobierno-sanchez_807760102" }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox negocian las mesas de las Cortes y el término «remigración» antes del miércoles",
+      "dek": "La XVI Legislatura arranca el 23 de diciembre; el PP necesita a Vox para sumar mayoría.",
+      "read_minutes": 1,
+      "what": [
+        "Las Cortes se constituyen el miércoles 23; PP y Vox quieren repartirse las mesas del Congreso y del Senado.",
+        "El PP tiene 132 escaños, 34 menos que la mayoría absoluta, según elDiario.es. La nueva fecha límite para un acuerdo más amplio es el 30 de diciembre.",
+        "Feijóo ha asumido el término «remigración» de Vox, pero intenta reformular su contenido; Vox habla de expulsar a millones de personas.",
+        "El PP resume en «24 páginas y un Excel» la documentación del traspaso; el Gobierno responde que es lo que se solicitó, según El Mundo."
+      ],
+      "why": "El reparto de las mesas es la primera prueba de la relación PP-Vox y condiciona el calendario de la investidura y de lo que el nuevo Congreso haga con los decretos del Gobierno saliente.",
+      "views": [
+        { "label": "Lectura de elDiario.es", "text": "Destaca que Vox impone sus términos en la negociación y que el PP intenta moderar su alcance sin romper el acuerdo." },
+        { "label": "Lectura de El Mundo", "text": "Destaca las quejas del PP por la escasa información recibida en el traspaso y la respuesta del Gobierno de que cumplió lo pedido." }
+      ],
+      "sources": [
+        { "name": "elDiario.es", "url": "https://www.eldiario.es/politica/pp-vox-apuran-plazos-primer-acuerdo-buscan-encajar-remigracion-impuesta-ultras_1_13746914.html" },
+        { "name": "El Mundo", "url": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html" }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno en funciones aprueba hoy decretos ley que tendrá que convalidar el nuevo Congreso",
+      "dek": "Entre ellos, la prórroga del escudo social, que caduca el 31 de diciembre.",
+      "read_minutes": 1,
+      "what": [
+        "Las medidas del escudo social expiran el 31 de diciembre; el Gobierno prevé prorrogarlas por real decreto ley.",
+        "Según las informaciones, incluirían la rebaja en carburantes y la moratoria contable; El Plural apunta a una prórroga de solo un mes.",
+        "La convalidación corresponderá a un Congreso con mayoría de PP y Vox, que puede validarlos o derogarlos."
+      ],
+      "why": "Si el Congreso no convalida los decretos en el plazo, las medidas decaen. Afecta a quien se beneficia de ayudas y reducciones de precios que vencen con el año.",
+      "views": [
+        { "label": "Quienes defienden prorrogar", "text": "Sostienen que dejar caducar las medidas el 31 de diciembre dejaría sin protección a los hogares sin una norma que las sustituya." },
+        { "label": "Quienes critican el movimiento", "text": "Sostienen que un Gobierno en funciones ata las manos al siguiente al aprobar decretos que debe convalidar otro Congreso." }
+      ],
+      "sources": [
+        { "name": "El País", "url": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html" },
+        { "name": "El Plural", "url": "https://www.elplural.com/politica/espana/ultimo-consejo-ministros-pedro-sanchez-medidas-quedan-aprobadas-estan-aire_807764102" },
+        { "name": "OKDiario", "url": "https://okdiario.com/espana/moncloa-prepara-otra-mina-contra-feijoo-prorrogar-escudo-social-pese-que-tenga-que-convalidarlo-nuevo-congreso-21407753" }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "Las compraventas de vivienda caen un 22,4 % en octubre, la mayor bajada desde 2023",
+      "dek": "El INE contabiliza 52.172 operaciones, con descensos de dos dígitos en todas las comunidades.",
+      "read_minutes": 1,
+      "what": [
+        "La vivienda usada baja un 23,6 % y la nueva, un 17,7 %; de enero a octubre el acumulado cae un 5,7 %.",
+        "Las hipotecas sobre viviendas bajan un 19,6 % interanual, y el tipo medio sube al 3,03 % frente al 2,81 % de octubre de 2025.",
+        "Idealista advierte de que el INE registra operaciones firmadas semanas antes y que la base de comparación del año pasado era muy alta."
+      ],
+      "why": "Con el BCE subiendo tipos y la financiación más cara, el mercado se enfría, aunque los precios aún no reflejan una corrección clara. Qué significa para ti: si planeas comprar, conviene simular la cuota con distintos escenarios de euríbor y revisar las condiciones del aval ICO antes de firmar.",
+      "views": [
+        { "label": "Quienes ven un enfriamiento", "text": "Interpretan la caída como señal de que la financiación cara y los precios altos frenan la demanda y podrían abrir oportunidades de compra." },
+        { "label": "Quienes piden cautela", "text": "Señalan que la comparación con un año base muy alto y el desfase de las inscripciones exageran el descenso." }
+      ],
+      "sources": [
+        { "name": "The Objective", "url": "https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/" },
+        { "name": "Expansión", "url": "https://www.expansion.com/inmobiliario/mercado-inmobiliario/2026/12/21/buen-momento-comprar-vivienda-claves-desplome-ventas.html" },
+        { "name": "Euribor.com.es", "url": "https://www.euribor.com.es/2026/12/17/las-compraventas-de-vivienda-se-desploman-un-224-en-octubre/" }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Últimos días para rebajar la factura fiscal de 2026: minusvalías y planes de pensiones",
+      "dek": "Lo que se venda o aporte hasta el 31 de diciembre computa en la declaración de este ejercicio.",
+      "read_minutes": 1,
+      "what": [
+        "Cinco Días señala que aún se pueden aflorar minusvalías para reducir las ganancias sujetas a impuestos y hacer aportaciones a planes de pensiones individuales.",
+        "La reducción por aportaciones a planes individuales tiene un tope de 1.500 euros al año o el 30 % de los rendimientos del trabajo, el menor de los dos; el exceso no se arrastra.",
+        "Para valores cotizados, recomprar el mismo valor dentro de dos meses antes o después de la venta impide computar la minusvalía ese año."
+      ],
+      "why": "Las pérdidas compensan ganancias del ahorro y las no compensadas se pueden aplicar en los cuatro ejercicios siguientes. Qué significa para ti: antes de vender o aportar, comprueba tus ganancias y pérdidas del año y el efecto del tope de 1.500 euros; algunos asesores fiscales y la Agencia Tributaria publican guías con los detalles.",
+      "views": [
+        { "label": "Quienes recomiendan actuar ahora", "text": "Sostienen que ordenar ventas y aportaciones antes del 31 de diciembre permite ajustar la base imponible del ahorro de 2026." },
+        { "label": "Quienes piden prudencia", "text": "Recuerdan que vender solo por motivos fiscales puede alterar la cartera y que la regla de los dos meses puede anular la ventaja." }
+      ],
+      "sources": [
+        { "name": "Cinco Días", "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/consejos-de-ultimisima-hora-para-rebajar-la-factura-fiscal-de-2026.html" },
+        { "name": "Rankia", "url": "https://www.rankia.com/blog/irpf-declaracion-renta/1606152-compensacion-perdidas-declaracion-renta" }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Energía",
+      "title": "La autoridad de la competencia italiana investiga a Enel Energia por cláusulas de corte de suministro",
+      "dek": "El expediente se centra en los cortes por deudas de otro contrato del mismo cliente.",
+      "read_minutes": 1,
+      "what": [
+        "La AGCM investiga los artículos 18.1 y 19.1 de las condiciones de suministro a clientes domésticos de luz y gas.",
+        "Esas cláusulas permitirían suspender un suministro por una deuda de otra cuenta del mismo cliente.",
+        "El regulador ve un posible desequilibrio contractual, ya que ya existen mecanismos como el cargo por morosidad (Cmor) y la vía judicial para cobrar deudas."
+      ],
+      "why": "Es una investigación abierta, no una sanción. Puede afectar a las prácticas de cobro de grandes comercializadoras en el mercado energético italiano.",
+      "views": [
+        { "label": "La autoridad", "text": "Considera que las cláusulas pueden crear un desequilibrio significativo entre los derechos y obligaciones de las partes." },
+        { "label": "Enel", "text": "Afirma que las cláusulas se ajustan a la ley, fueron aceptadas por los clientes y son habituales en el sector." }
+      ],
+      "sources": [
+        { "name": "ANSA (edición en inglés)", "url": "https://www.ansa.it/english/news/business/2026/12/18/antitrust-probing-enel-over-unfair-conditions-for-customers-in-arrears_4b76b426-17fc-4144-92a5-e4fa43d63bc9.html" },
+        { "name": "LaPresse", "url": "https://uk.lapresse.it/economy-en/2026/12/18/competition-law-investigation-into-enel-energia-possible-unfair-terms/" }
+      ]
+    }
+  ]
+}
