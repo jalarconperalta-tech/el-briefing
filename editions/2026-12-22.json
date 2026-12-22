@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-22",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Gobierno en funciones aprobó en su último Consejo de Ministros el indulto al ex fiscal general García Ortiz; el PP lo tacha de «desprecio» a la Justicia y la víctima anuncia que lo recurrirá.",
+    "El mismo Consejo prorrogó un mes los descuentos a carburantes y otras ayudas, que tendrá que convalidar un Congreso con mayoría de PP y Vox.",
+    "La Diputación Permanente vota hoy otros decretos, entre ellos pensiones, impuesto a la banca y medidas para autónomos, un día antes de constituirse las Cortes.",
+    "El euríbor a 12 meses sube por quinta sesión seguida hasta el 3,368 %, su nivel más alto de diciembre."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno en funciones indulta al ex fiscal general García Ortiz y el PP lo critica con dureza",
+      "dek": "El Ejecutivo alega que actuó para preservar el buen nombre de la Fiscalía; González Amador anuncia que recurrirá.",
+      "read_minutes": 1,
+      "what": [
+        "El último Consejo de Ministros de Pedro Sánchez aprobó el indulto a Álvaro García Ortiz, condenado por el Tribunal Supremo.",
+        "El Gobierno sostiene que el ex fiscal general actuó para preservar el buen nombre de la institución y que la pena podría resultar materialmente desproporcionada, según El País.",
+        "Alberto González Amador, la parte afectada en la causa, recurrirá el indulto, según El País.",
+        "Vox lo califica de «tomadura de pelo»; el Constitucional descarta resolver con rapidez el amparo pendiente."
+      ],
+      "why": "Es la primera gran decisión polémica del Gobierno saliente justo antes de constituirse las Cortes, y abre un frente judicial sobre si el Supremo puede revisar el indulto.",
+      "views": [
+        {
+          "label": "Gobierno",
+          "text": "Defiende que el indulto es una facultad legal del Consejo de Ministros, que busca preservar el prestigio de la Fiscalía y que la pena podía ser desproporcionada."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Sostienen, por boca de Borja Sémper, Feijóo y Vox, que la medida supone un desprecio del Gobierno a la Justicia y la califican de «tomadura de pelo»."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pp-dice-indulto-ex-fiscal-general-desprecio-justicia-gobierno-feijoo-no-indultara-corruptos_1_13750990.html"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.es/espana/moncloa-defiende-indulto-cumple-fiscal-general-escondido-20261222012437-nt.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Gobierno prorroga un mes las ayudas a carburantes y otras medidas que deberá convalidar el nuevo Congreso",
+      "dek": "La rebaja fiscal baja el gasóleo 20 céntimos por litro y la gasolina 15; la prórroga es corta por el cambio de Ejecutivo.",
+      "read_minutes": 1,
+      "what": [
+        "El Ejecutivo en funciones extiende un mes la ayuda fiscal a carburantes para particulares y profesionales, según Cinco Días.",
+        "El descuento es de 20 céntimos por litro en el gasóleo y 15 en la gasolina.",
+        "Según Heraldo de Aragón, la medida se alarga solo un mes por la llegada de un nuevo Gobierno; también se prorrogan descuentos del bono social.",
+        "Los decretos deberá votarlos un Congreso en el que PP y Vox suman mayoría."
+      ],
+      "why": "Las medidas vencían el 31 de diciembre; si el Congreso no convalida los decretos, decaen. Qué significa para ti: el coste del repostaje y de la factura con bono social depende de esta votación en enero.",
+      "views": [
+        {
+          "label": "Gobierno",
+          "text": "Sostiene que prorrogar evita que los hogares pierdan las ayudas el 1 de enero mientras se forma el nuevo Ejecutivo."
+        },
+        {
+          "label": "Oposición",
+          "text": "Sostiene que un Gobierno en funciones no debería condicionar al siguiente con decretos que otro Congreso debe validar."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/21/gobierno-prorroga-enero-los-descuentos-carburantes-bono-social-ante-subida-precios-2078931.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/21/sanchez-renueva-mes-ayudas-guerra-amplia-escudo-antiopas-e-indulta-ex-fiscal-general-ultimo-consejo-ministros.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La Diputación Permanente vota hoy los decretos del Gobierno saliente, un día antes de constituirse las Cortes",
+      "dek": "Se reúne por última vez antes del Pleno de mañana; el PSOE ya reparte portavocías.",
+      "read_minutes": 1,
+      "what": [
+        "Según Expansión, el órgano que ejerce las funciones del Congreso entre legislaturas vota hoy la subida de pensiones, el impuesto a la banca, nuevos permisos y un paquete fiscal para autónomos.",
+        "Según El Mundo, el PSOE mantiene a Armengol como voz frente a Feijóo en la investidura y a López y Espadas como portavoces en Congreso y Senado, y aplaza el debate sobre la fecha del congreso para elegir líder."
+      ],
+      "why": "Lo que se convalide hoy fija el marco económico con el que arrancará la legislatura; lo que no, quedará en manos del nuevo Congreso.",
+      "views": [
+        {
+          "label": "Lectura de Expansión",
+          "text": "Presenta la sesión como la última oportunidad del Gobierno saliente para dejar aprobadas medidas económicas y fiscales."
+        },
+        {
+          "label": "Lectura de El Mundo",
+          "text": "Presenta el reparto de cargos del PSOE como la forma en que el partido conserva el control de sus posiciones en las Cortes."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El euríbor a 12 meses sube por quinta sesión seguida hasta el 3,368 %",
+      "dek": "Es su nivel más alto de diciembre; la media provisional del mes, 3,321 %, supera en más de un punto a la de hace un año.",
+      "read_minutes": 1,
+      "what": [
+        "El euríbor avanza 20 milésimas y alcanza el 3,368 %, según Expansión.",
+        "La media provisional de diciembre es del 3,321 %, siete milésimas por encima de la de noviembre y frente al 2,267 % de diciembre de 2025.",
+        "Según euribor.com.es, el dato del viernes 18 ya encarecía las hipotecas de enero, y el BCE subió tipos el 17 de diciembre."
+      ],
+      "why": "El euríbor es la referencia de las hipotecas variables y marca el coste de nuevas financiaciones. Qué significa para ti: si vas a pedir una hipoteca, simula la cuota con un euríbor más alto antes de firmar.",
+      "views": [
+        {
+          "label": "Quienes esperan nuevas subidas",
+          "text": "Apuntan a que la senda alcista de las últimas sesiones puede continuar mientras los tipos del BCE sigan elevados."
+        },
+        {
+          "label": "Quienes piden cautela",
+          "text": "Recuerdan que el euríbor fluctúa a diario y que una racha de cinco sesiones no fija una tendencia."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/21/euribor-hoy-21-de-diciembre-el-euribor-se-aproxima-al-3-4-en-el-inicio-de-la-semana.html"
+        },
+        {
+          "name": "Euribor.com.es",
+          "url": "https://www.euribor.com.es/2026/12/18/el-euribor-encarece-86-euros-al-mes-las-hipotecas-de-enero/"
+        }
+      ]
+    }
+  ]
+}
