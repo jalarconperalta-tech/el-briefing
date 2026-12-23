@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-23",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Congreso saliente convalida pensiones (+3,5 %), el impuesto a la banca y la rebaja fiscal a autónomos antes de constituirse las nuevas Cortes.",
+    "El Constitucional suspende artículos de la «prioridad nacional» valenciana, y Aragón aprueba sus presupuestos de 2027 con PP y Vox.",
+    "El euríbor baja al 3,352 % pero la revisión de enero encarece unos 86 euros la cuota variable típica.",
+    "Hoy no hay oportunidades con fuente oficial verificada."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La Diputación Permanente convalida pensiones, impuesto a la banca y autónomos en el último día de la legislatura",
+      "dek": "Cinco reales decretos-ley del Gobierno en funciones salen adelante un día antes de que se constituyan las nuevas Cortes.",
+      "read_minutes": 1,
+      "what": [
+        "La Diputación Permanente del Congreso convalidó cinco reales decretos-ley el 22 de diciembre, antes de la constitución de las Cortes del 23.",
+        "Entre ellos, la subida general del 3,5 % de las pensiones, con aumentos mayores para las mínimas, y la prórroga de las cuotas de autónomos de 2026 a 2027.",
+        "También se aprobó la prórroga del impuesto a la banca, con apoyo de Junts, y los nuevos permisos de 20 semanas por nacimiento y 10 días por duelo.",
+        "La subida de pensiones contó con el apoyo del PP y no con el de Vox, según El Mundo y El Confidencial."
+      ],
+      "why": "Los decretos fijan las pensiones, las cuotas y las ayudas al transporte de 2027 sin esperar al nuevo Congreso, donde PP y Vox suman mayoría. Qué significa para ti: las ayudas al transporte público y los permisos de nacimiento y duelo se mantienen para 2027, y la prórroga del gravamen a la banca asegura la financiación de vivienda asequible.",
+      "views": [
+        {
+          "label": "Gobierno en funciones y socios",
+          "text": "Defiende que los decretos dan estabilidad a pensiones, permisos y transporte, y que el gravamen a la banca financia vivienda asequible. Señala que se aprueban con apoyos de PNV y Junts antes del cambio de ciclo político."
+        },
+        {
+          "label": "PP (oposición)",
+          "text": "Apoyó la subida de pensiones, pero criticó con dureza a la presidenta del Congreso, Armengol, por poner la Cámara al servicio del Gobierno saliente. Cuestiona que se aprueben medidas de calado en la última sesión de la legislatura."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Los autónomos podrán presentar el IVA una vez al año si facturan menos de 85.000 euros",
+      "dek": "El paquete convalidado el 22 de diciembre incluye una rebaja fiscal de 465 millones para el colectivo.",
+      "read_minutes": 1,
+      "what": [
+        "La deducción por gastos de difícil justificación en IRPF sube al 10 %, con un límite de 3.000 euros.",
+        "La reducción para quienes tributan por módulos sube al 10 %, con efecto en este ejercicio fiscal.",
+        "Quienes facturen menos de 85.000 euros podrán presentar una única declaración anual de IVA en lugar de las trimestrales.",
+        "Se prorrogan además las cuotas de autónomos de 2026 a 2027, con una base mínima de 1.500,33 euros al mes."
+      ],
+      "why": "Cambia la carga administrativa y el cálculo de la cuota del IRPF de los autónomos pequeños, y es material de normativa fiscal reciente. Qué significa para ti: es un tema de actualidad para explicar la fiscalidad de autónomos, y conviene revisar el BOE cuando se publique el texto definitivo.",
+      "views": [
+        {
+          "label": "Gobierno y apoyos parlamentarios",
+          "text": "Presenta la rebaja como alivio fiscal y simplificación para el trabajo autónomo, con un coste estimado de 465 millones de euros."
+        },
+        {
+          "label": "Críticas y reservas",
+          "text": "El PP cuestionó que el Gobierno saliente use la última sesión de la legislatura para aprobar medidas de este calado. El PNV se abstuvo en el decreto de permisos, del mismo paquete."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/22/pensiones-impuesto-banca-nuevos-permisos-nacimiento-duelo-diputacion-convalida-decretos-electorales-sanchez.html"
+        },
+        {
+          "name": "elDiario.es · pensiones y autónomos",
+          "url": "https://www.eldiario.es/economia/congreso-aprueba-subida-3-5-pensiones-prorroga-cuotas-autonomos-2027_1_13751573.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El impuesto a la banca prorrogado destinará 1.400 millones a vivienda asequible",
+      "dek": "El Congreso aprobó la prórroga con 36 votos a favor y 6 en contra; el reparto entre comunidades se decidirá en la Conferencia Sectorial de Vivienda.",
+      "read_minutes": 1,
+      "what": [
+        "Se espera recaudar 1.400 millones de euros en 2027 con el gravamen a la banca.",
+        "El dinero se destinará a construir vivienda asequible.",
+        "El reparto entre comunidades autónomas lo decidirá la Conferencia Sectorial de Vivienda; con el texto de 2024 dependía del peso de cada región en el PIB.",
+        "La votación contó con el apoyo de Junts y sin la participación del PP, según El Confidencial."
+      ],
+      "why": "Es una de las pocas fuentes de financiación estatal ya definida para vivienda asequible en 2027, pero el reparto territorial aún no está fijado. Qué significa para ti: más oferta pública de vivienda asequible puede aliviar el mercado a medio plazo, aunque los plazos de construcción son largos.",
+      "views": [
+        {
+          "label": "Gobierno y socios",
+          "text": "Sostiene que el gravamen a las entidades financieras debe revertir en vivienda asequible y mantener el esfuerzo público tras 2026."
+        },
+        {
+          "label": "Oposición",
+          "text": "El PP no participó en la votación y criticó que el Gobierno saliente use la última sesión de la legislatura para convalidar decretos de este calado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/congreso-da-luz-verde-impuesto-banca-rebaja-fiscal-autonomos-ayudas-transporte_1_13753856.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Constitucional suspende artículos de la «prioridad nacional» valenciana en vivienda y ayudas sociales",
+      "dek": "La admisión del recurso del Gobierno paraliza automáticamente parte de la ley pactada por PP y Vox en la Comunitat Valenciana.",
+      "read_minutes": 1,
+      "what": [
+        "El Tribunal Constitucional admitió a trámite el recurso del presidente del Gobierno, según El País, lo que suspende de forma automática algunos artículos.",
+        "La norma incluye el criterio de «prioridad nacional» en el acceso a vivienda y ayudas sociales.",
+        "El Gobierno sostiene que el criterio vulnera el artículo 14 de la Constitución, el de igualdad.",
+        "La suspensión es provisional hasta que el Tribunal resuelva sobre el fondo."
+      ],
+      "why": "El caso marca el límite jurídico de un criterio que también aparece en otras comunidades, como la ayuda a partos múltiples en Aragón. Qué significa para ti: puede condicionar cómo se reparten ayudas y vivienda pública en cada región.",
+      "views": [
+        {
+          "label": "Gobierno",
+          "text": "Argumenta que priorizar por arraigo o nacionalidad en vivienda y ayudas sociales discrimina y vulnera la igualdad ante la ley, y por eso recurrió."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Defienden que la norma premia el arraigo real y verificable en el territorio y que es competencia autonómica. Rechazan que se trate de una discriminación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+        },
+        {
+          "name": "Ara",
+          "url": "https://es.ara.cat/politica/gobierno-espanol-recurre-constitucional-prioridad-nacional-pp-vox-pais-valenciano_1_5906763.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El euríbor baja al 3,352 % tras cinco subidas, pero la cuota variable de enero se encarece unos 86 euros",
+      "dek": "La media provisional de diciembre se sitúa en el 3,323 % y marca la revisión anual de las hipotecas variables.",
+      "read_minutes": 1,
+      "what": [
+        "El euríbor a 12 meses cerró el 22 de diciembre en el 3,352 %, rompiendo una racha de cinco subidas seguidas.",
+        "La media provisional de diciembre es del 3,323 %.",
+        "En una hipoteca variable de 150.000 euros a 25 años, la cuota pasa de 732 a 819 euros al mes en la revisión anual, unos 86 euros más.",
+        "Un día antes había subido hasta el 3,368 %."
+      ],
+      "why": "La media de diciembre es la que se aplica a muchas revisiones de enero, y confirma un nivel de tipos más alto que hace un año. Qué significa para ti: al comparar hipotecas, la diferencia entre fija y variable pesa más con el euríbor por encima del 3 %.",
+      "views": [
+        {
+          "label": "Quienes ven margen de bajada",
+          "text": "Apuntan que el descenso del día interrumpe la racha alcista y que la media mensual se ha mantenido casi plana desde noviembre."
+        },
+        {
+          "label": "Quienes ven tipos altos más tiempo",
+          "text": "Señalan que el nivel sigue por encima del 3,3 % y que la revisión de enero encarece las cuotas variables."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/22/euribor-hoy-22-de-diciembre-baja-al-3-352-pero-la-hipoteca-variable-se-encarece-unos-86-euros-al-mes.html"
+        },
+        {
+          "name": "euribor.com.es",
+          "url": "https://www.euribor.com.es/2026/12/18/el-euribor-encarece-86-euros-al-mes-las-hipotecas-de-enero/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Política",
+      "label": "Aragón · Presupuestos",
+      "title": "Las Cortes de Aragón aprueban los presupuestos de 2027 con el pacto de PP y Vox",
+      "dek": "Las cuentas suman 9.594,7 millones, un 12,3 % más que las últimas aprobadas, las de 2024, y salen con el rechazo de toda la oposición.",
+      "read_minutes": 1,
+      "what": [
+        "Los presupuestos de 2027 ascienden a 9.594,7 millones de euros.",
+        "Han contado con los votos de PP y Vox; PSOE, CHA, Aragón-Teruel Existe e Izquierda Unida votaron en contra.",
+        "Incluyen rebajas fiscales y la aplicación de la «prioridad nacional» en parte de las ayudas.",
+        "El acuerdo PP-Vox prevé presupuestos anuales hasta 2030."
+      ],
+      "why": "Fijan el marco de gasto y fiscalidad autonómica de 2027, con rebajas de impuestos y ayudas condicionadas por arraigo. Qué significa para ti: las deducciones autonómicas y las ayudas de Aragón de 2027 dependen de estas cuentas.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Destacan un presupuesto récord con más recursos para servicios públicos y menos impuestos, y el cumplimiento del pacto de gobierno."
+        },
+        {
+          "label": "Oposición",
+          "text": "Cuestiona que las cuentas estén marcadas por la agenda de Vox, con la prioridad nacional y la rebaja fiscal como ejes, y critica el aumento de altos cargos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/aragon-aprueba-cuentas-marcadas-agenda-ultra-prioridad-nacional-rebaja-fiscal-banderas_1_13754679.html"
+        },
+        {
+          "name": "La Comarca",
+          "url": "https://www.lacomarca.net/presupuestos-aragon-2027-superan-debate-cortes-votos-favor-pp-vox/"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Política",
+      "label": "Vivienda · España",
+      "title": "La huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012, según las empresas",
+      "dek": "El Gobierno cifra en 620.000 los huelguistas (3,2 % del total); los sindicatos creen que la estadística infravalora la protesta.",
+      "read_minutes": 1,
+      "what": [
+        "Según las notificaciones de las empresas, 620.000 trabajadores secundaron la huelga, un 3,2 % del total.",
+        "La cifra equivale a la mitad del seguimiento de los grandes paros de 2012.",
+        "Los sindicatos opinan que la estadística oficial infravalora la protesta, aunque reconocen su valor comparativo.",
+        "El Sindicato de Inquilinas habló de un seguimiento masivo el día de la huelga."
+      ],
+      "why": "La disputa de cifras condiciona la presión política sobre las medidas de vivienda que debatirá el nuevo Congreso. Qué significa para ti: mantiene la vivienda como asunto central de la agenda de 2027.",
+      "views": [
+        {
+          "label": "Gobierno y empresas",
+          "text": "Se apoyan en las notificaciones empresariales, que dan un seguimiento del 3,2 % de los trabajadores."
+        },
+        {
+          "label": "Sindicatos y Sindicato de Inquilinas",
+          "text": "Sostienen que esa estadística no recoge la movilización real y que hubo seguimiento masivo, sobre todo en educación y sectores industriales."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País (Cinco Días)",
+          "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html"
+        },
+        {
+          "name": "El Salto",
+          "url": "https://www.elsaltodiario.com/huelga-general/clase-trabajadora-sale-tromba-una-huelga-general-masiva-reclama-derecho-vivienda"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "section": "Mundo",
+      "label": "Italia · Defensa",
+      "title": "Italia niega haber enviado 12 Eurofighter a Kiev tras una información de Bloomberg",
+      "dek": "El Ministerio de Defensa desmiente «categóricamente» que su decimotercer paquete de ayuda incluya esos aviones.",
+      "read_minutes": 1,
+      "what": [
+        "Bloomberg informó de que Italia enviaría 12 Eurofighter retirados a Ucrania en su decimotercer paquete de ayuda militar, de hasta 2.000 millones de euros.",
+        "El Ministerio de Defensa lo desmintió el martes: no se han enviado esos aviones.",
+        "La ayuda a Ucrania sigue dividiendo a la oposición italiana, que no ha cerrado un programa común frente a Meloni."
+      ],
+      "why": "La ayuda militar es el principal punto de fricción interno del centroizquierda italiano antes de las elecciones de 2027. Qué significa para ti: ayuda a leer la estabilidad política italiana, un factor para quien siga la economía del país.",
+      "views": [
+        {
+          "label": "Bloomberg",
+          "text": "Publicó que los aviones formaban parte del próximo paquete de ayuda, valorado en hasta 2.000 millones de euros."
+        },
+        {
+          "label": "Ministerio de Defensa italiano",
+          "text": "Niega la información y asegura que no se han enviado los aviones, según ANSA."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/2026/12/22/italy-has-not-sent-12-eurofighters-to-kyiv-defence-ministry-says_2cfb3dcf-08ea-401a-8794-cd6b957084bb.html"
+        },
+        {
+          "name": "ANSA (inglés) · Bloomberg",
+          "url": "https://www.ansa.it/english/news/world/2026/12/22/italy-to-send-12-decommissioned-eurofighter-jets-to-kyiv-bloomberg_743b22e9-7d0f-4f22-a185-dc42ccc13649.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/italian-opposition-fail-to-agree-on-ukraine-undermining-challenge-to-meloni"
+        }
+      ]
+    }
+  ]
+}
