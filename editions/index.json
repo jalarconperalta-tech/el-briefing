@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "stories": 7,
+      "opportunities": 0,
+      "headlines": [
+        "Arranca la XVI legislatura: Álvarez de Toledo preside el Congreso con los votos de PP, Vox y UPN",
+        "Feijóo prevé su investidura la semana del 11 de enero, con Vox aún sin decidir si entra en el Gobierno",
+        "PP y Vox proponen recortar a la mitad la asignación fija de los grupos parlamentarios"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "stories": 8,
       "opportunities": 0,

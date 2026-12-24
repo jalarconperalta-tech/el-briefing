@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-24",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Arranca la XVI legislatura: Álvarez de Toledo preside el Congreso y Feijóo apunta a su investidura la semana del 11 de enero, con Vox aún sin decidir si entra en el Gobierno.",
+    "PP y Vox proponen recortar a la mitad la asignación fija de los grupos, con decisión el 7 de enero.",
+    "La recaudación del IRPF marca récord y en 2027 suben las cotizaciones de los sueldos altos; la Diputación de Zaragoza aprueba 120 millones para vivienda pública.",
+    "Hoy no hay oportunidades con fuente oficial verificada."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Arranca la XVI legislatura: Álvarez de Toledo preside el Congreso con los votos de PP, Vox y UPN",
+      "dek": "La nueva presidenta anuncia una reforma del Reglamento y abre el debate sobre las lenguas cooficiales en la Cámara.",
+      "read_minutes": 1,
+      "what": [
+        "Las Cortes se constituyeron el 23 de diciembre. Cayetana Álvarez de Toledo fue elegida presidenta del Congreso con 186 votos de PP, Vox y UPN; Pepa Millán, de Vox, es vicepresidenta primera.",
+        "Su primer discurso prometió una reforma del Reglamento para que los ministros respondan a lo que se les pregunta, los reales decretos-ley dejen de ser un atajo y los Presupuestos lleguen cada año a las Cortes.",
+        "Defendió el español como lengua común sin plantear de forma expresa eliminar el uso de las lenguas cooficiales, según elDiario.es.",
+        "La Mesa cesó al letrado mayor, según elDiario.es y El Mundo."
+      ],
+      "why": "Fija el tono institucional de una legislatura en la que PP y Vox suman mayoría y condiciona cómo se tramitarán decretos y Presupuestos. Qué significa para ti: los cambios de reglamento sobre decretos-ley y Presupuestos influirán en cuándo y cómo llegan las futuras medidas fiscales y de vivienda.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Presentan la legislatura como una regeneración del Parlamento, con un Congreso que actúe de contrapeso al Gobierno, ministros que contesten y decretos-ley limitados. Defienden el español como lengua común de la Cámara."
+        },
+        {
+          "label": "PSOE y partidos de izquierda",
+          "text": "Critican la deriva hacia limitar las lenguas cooficiales y cuestionan el cese del letrado mayor. Sostienen que la reforma anunciada puede restringir derechos de las minorías y de la oposición."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Feijóo prevé su investidura la semana del 11 de enero, con Vox aún sin decidir si entra en el Gobierno",
+      "dek": "El Rey recibe a los grupos el 28 y 29 de diciembre antes de proponer al candidato.",
+      "read_minutes": 1,
+      "what": [
+        "Felipe VI celebra la ronda de consultas el 28 y 29 de diciembre; Feijóo y Abascal serán recibidos el día 29. ERC, Junts, EH Bildu y BNG han rechazado acudir.",
+        "El PP quiere que el debate de investidura sea el 11 y el 12 de enero, para acudir a la cumbre europea del 21 ya como presidente, según El País.",
+        "Abascal dice que, si Vox entra en el Consejo de Ministros, él también estará dentro; la coalición no está cerrada.",
+        "Fuentes del PP indican que no esperan avances antes del 6 de enero."
+      ],
+      "why": "El calendario decide cuándo habrá Gobierno con plenos poderes y cuándo podrán tramitarse los Presupuestos de 2027. Qué significa para ti: las medidas anunciadas sobre fiscalidad (deflactar el IRPF) y vivienda no llegarán antes de formarse el Gobierno.",
+      "views": [
+        {
+          "label": "PP (partido de Feijóo)",
+          "text": "Quiere investidura rápida para llegar a la cumbre europea como presidente. Denuncia falta de información en los documentos del traspaso de poderes, sobre todo por el marco financiero europeo."
+        },
+        {
+          "label": "Vox",
+          "text": "Confirma su apoyo a la investidura pero deja abierta la entrada en el Ejecutivo y negocia un programa conjunto. Abascal afirma que, si el partido entra, estará él mismo en el Gobierno."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
+        },
+        {
+          "name": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox proponen recortar a la mitad la asignación fija de los grupos parlamentarios",
+      "dek": "La Mesa decidirá el 7 de enero; la medida afectaría sobre todo a los grupos pequeños y medianos.",
+      "read_minutes": 1,
+      "what": [
+        "La propuesta rebaja la parte fija de la subvención, que la pasada legislatura fue de 30.346,72 euros al mes por grupo, hasta unos 15.000 euros.",
+        "Sube ligeramente la parte variable, que era de 1.746,16 euros al mes por diputado; no se ha precisado la cifra.",
+        "El Frente Amplio, con 10 diputados, recibiría unos 13.000 euros menos al mes, según El Mundo.",
+        "La decisión se tomará en la reunión de la Mesa del 7 de enero."
+      ],
+      "why": "Cambia la financiación de los grupos con menos escaños, que dependen más de la parte fija, y es el primer choque de la legislatura sobre los medios de la oposición.",
+      "views": [
+        {
+          "label": "PP y Vox (fuentes parlamentarias)",
+          "text": "Lo plantean como una medida de ahorro y equidad: sostienen que, por diputado, algunos grupos han llegado a recibir hasta siete veces más que otros."
+        },
+        {
+          "label": "PSOE y Frente Amplio",
+          "text": "El PSOE lo ve como un intento de asfixiar económicamente a las minorías. El Frente Amplio sostiene que debilita la capacidad de control de la oposición al Gobierno."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/23/alvarez-toledo-arranca-reformas-vigorosas-congreso-plantea-reducir-mitad-asignacion-economica-grupos.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "La Diputación de Zaragoza aprueba 120 millones para impulsar vivienda pública en los 292 municipios",
+      "dek": "Es la segunda mayor línea de ayudas de su historia; en la capital, la obra nueva asequible ya se desplaza al entorno.",
+      "read_minutes": 1,
+      "what": [
+        "El pleno aprobó por unanimidad el plan extraordinario el 23 de diciembre, que se suma a 25,8 millones del plan Agenda 2030 de vivienda para 2027.",
+        "El reparto será por tramos de población, con más peso para municipios pequeños y medianos, según La Comarca.",
+        "Se tramitará como plan de concertación sin condiciones formales, aunque se pedirá a los ayuntamientos que destinen el dinero a vivienda.",
+        "Según Heraldo, ya no se construyen pisos de obra nueva por debajo de 200.000 euros en Arcosur; en el entorno hay promociones desde 155.000 euros, de unos 50 m²."
+      ],
+      "why": "Es financiación para crear vivienda pública fuera de la capital, donde la oferta asequible es escasa, aunque los efectos tardarán en verse. Qué significa para ti: quien busque primera vivienda en el área de Zaragoza encontrará la oferta más asequible en municipios del entorno y con menos metros.",
+      "views": [
+        {
+          "label": "Diputación de Zaragoza",
+          "text": "Presenta el plan como un impulso a la vivienda pública en toda la provincia, con reparto que favorece a los municipios pequeños y medianos."
+        },
+        {
+          "label": "Puntos pendientes",
+          "text": "El plan no impone condiciones formales de destino, y la oferta nueva en la capital supera ya los 200.000 euros, según Heraldo; queda por ver cuánta vivienda se crea."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/23/diputacion-zaragoza-aprueba-un-plan-extraordinario-con120-millones-euros-para-impulsar-creacion-vivienda-2079658.html"
+        },
+        {
+          "name": "La Comarca",
+          "url": "https://www.lacomarca.net/dpz-aprueba-120-millones-impulsar-creacion-vivienda-publica-provincia/"
+        },
+        {
+          "name": "Heraldo de Aragón · obra nueva",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/23/precios-zaragoza-desplazan-obra-nueva-mas-asequible-entorno-zaragoza-nuevos-pisos-desde-155-000-euros-2079628.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "La recaudación fiscal sube un 8,7 % hasta noviembre, con el IRPF en récord de 71.028 millones",
+      "dek": "Hacienda ingresa más de 332.000 millones y supera ya todo lo recaudado en 2025.",
+      "read_minutes": 1,
+      "what": [
+        "El informe de ejecución presupuestaria de noviembre sitúa la recaudación tributaria en 257.033 millones (+8,7 %). El IRPF aporta 71.028 millones (+17,8 %) y el IVA crece un 7,3 %.",
+        "Hidrocarburos cae un 16,9 % por las rebajas fiscales aprobadas por la guerra de Oriente Próximo.",
+        "La Agencia Tributaria ha ingresado 332.032 millones hasta noviembre, más que en todo 2025, según Heraldo.",
+        "El déficit del Estado se sitúa en el 2,27 % del PIB, según Expansión."
+      ],
+      "why": "El IRPF crece por encima del resto porque las tarifas no se han deflactado, según Expansión, un tema central para los Presupuestos de 2027. Qué significa para ti: el PP promete deflactar el IRPF en su primer Presupuesto; hasta entonces, un aumento de sueldo puede subir el tipo efectivo.",
+      "views": [
+        {
+          "label": "PP (futuro Gobierno)",
+          "text": "Promete incluir la deflactación del IRPF en el primer proyecto de Presupuestos del nuevo Gobierno, para aliviar a las rentas medias."
+        },
+        {
+          "label": "Gobierno en funciones",
+          "text": "No ha deflactado las tarifas y ha aprobado rebajas coyunturales de impuestos por la guerra de Oriente Próximo, que explican la caída de hidrocarburos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/24/recaudacion-fiscal-crece-8-7-noviembre-supera-257-000-millones.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/24/hacienda-ingresa-332-032-millones-noviembre-supera-recaudado-2025-2079800.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Cotizaciones 2027: los sueldos altos pagan hasta más de 1.100 euros extra al año",
+      "dek": "La base máxima sube un 4,7 %, el MEI pasa al 1 % y la cuota de solidaridad se endurece.",
+      "read_minutes": 1,
+      "what": [
+        "Desde el 1 de enero, la base máxima de cotización sube un 4,7 %, hasta unos 64.091 euros al año.",
+        "El MEI pasa del 0,9 % al 1 % y se aplica a todas las bases de cotización.",
+        "La cuota de solidaridad sube a 1,38 %, 1,50 % y 1,75 % según el tramo que supere la base máxima.",
+        "Para un sueldo de 70.500 euros brutos, Expansión calcula un aumento de 1.111 euros al año; la medida afecta a cerca de 800.000 asalariados."
+      ],
+      "why": "Es un coste laboral mayor para sueldos por encima del tope y para empresas, y financia las pensiones. Qué significa para ti: quien cobre por debajo de la base máxima solo notará el MEI al 1 %; por encima, la subida es mayor y conviene revisarla en la nómina de enero.",
+      "views": [
+        {
+          "label": "Defensa de la medida",
+          "text": "Presenta las subidas como una forma de reforzar ingresos de la Seguridad Social y atender el coste de las pensiones, con mayor aportación de quien más cobra."
+        },
+        {
+          "label": "Críticas",
+          "text": "Señalan que eleva el coste laboral para empresas y trabajadores con salarios altos, con una triple subida a la vez, según Expansión."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/24/hachazo-sueldos-altos-1-100-euros-extra-cotizaciones-pagar-pensiones.html"
+        },
+        {
+          "name": "elderecho.com",
+          "url": "https://elderecho.com/los-salarios-mas-altos-pagaran-en-2027-una-cotizacion-extra-mas-elevada-que-la-de-2026"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/economia/las-cotizaciones-sociales-vuelven-a-subir-en-2027-de-la-mano-del-mei-y-la-cuota-de-solidaridad-20261207.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Italia aprueba en el Congreso su presupuesto de 2027 con rebajas a jóvenes y gasto en defensa",
+      "dek": "El Senado dará el visto bueno final la próxima semana; el déficit subiría al 3,4 % del PIB.",
+      "read_minutes": 1,
+      "what": [
+        "La Cámara de Diputados aprobó el presupuesto con una moción de confianza por 216 votos a 134, según Reuters.",
+        "Los menores de 30 contratados de forma indefinida en 2026 o 2027 tributarán por el 70 % de sus ingresos, con un límite de 40.000 euros, según AFP; habrá rebajas para empresas que contraten a menores de 36.",
+        "El déficit pasaría del 2,9 % al 3,4 % del PIB en 2027 por la cláusula europea de escape para defensa y energía.",
+        "Incluye cerca de 14.000 millones en subidas de impuestos hasta 2029 a bancos, aseguradoras y transacciones financieras."
+      ],
+      "why": "Es el último presupuesto antes de las elecciones de 2027, con crecimiento previsto del 0,8 % y deuda en máximos de la zona euro. Qué significa para ti: para quien valore trabajar en Italia, el incentivo fiscal a menores de 30 con contrato indefinido puede mejorar la oferta; conviene confirmarlo con el texto final.",
+      "views": [
+        {
+          "label": "Gobierno de Meloni",
+          "text": "Defiende rebajas fiscales a la clase media y a jóvenes, apoyo a natalidad y medidas para reducir las facturas de energía, además de más gasto en defensa."
+        },
+        {
+          "label": "CGIL y críticos",
+          "text": "El sindicato CGIL sostiene que el Gobierno ha sido sordo a los trabajadores y que se priorizan las armas. El BCE advirtió de que las subidas a la banca podrían reducir el crédito."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (vía Euronext)",
+          "url": "https://live.euronext.com/en/financial-news/italy-government-wins-budget-confidence-vote-after-voter-friendly-revisions"
+        },
+        {
+          "name": "The Local (AFP)",
+          "url": "https://thelocal.it/20261222/italian-mps-approve-last-budget-before-2027-elections"
+        }
+      ]
+    }
+  ]
+}
