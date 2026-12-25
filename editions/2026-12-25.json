@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-25",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Rey pidió en su mensaje de Navidad que prevalezcan la concordia y el respeto en la nueva legislatura y citó la crisis de vivienda entre las preocupaciones de los jóvenes, tres días antes de que empiece la ronda de consultas para la investidura de Feijóo.",
+    "Nueve formaciones pasarán por La Zarzuela el 28 y el 29 de diciembre; ERC, Junts, Bildu, BNG y Adelante Andalucía han anunciado que no acudirán.",
+    "En fiscalidad, un criterio del TEAC permite a Hacienda embargar todo el saldo de una cuenta cuando se acredita que procede de ingresos embargables, no de nóminas o pensiones protegidas.",
+    "Hoy no hay oportunidades con fuente oficial verificada."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Rey pide concordia a los nuevos parlamentarios y alerta de la crisis de vivienda, a tres días de las consultas de investidura",
+      "dek": "Felipe VI pronunció su mensaje de Nochebuena un día después de constituirse las Cortes; el 28 y 29 de diciembre recibe a los partidos.",
+      "read_minutes": 2,
+      "what": [
+        "En su discurso de Navidad, Felipe VI pidió que no se normalice «el clima de enfrentamiento y división» y que en la nueva etapa prevalezcan el respeto y la concordia, sin renunciar al debate de ideas.",
+        "Mostró su preocupación por la percepción de deterioro del Estado de bienestar y de pérdida de poder adquisitivo, y citó la crisis de la vivienda, que afecta de forma especial a los jóvenes, según Expansión.",
+        "También pidió un debate sereno sobre la gestión de la inmigración y mencionó el desafío de la inteligencia artificial en las relaciones laborales, la privacidad y la seguridad.",
+        "La ronda de consultas empieza el lunes 28 con los grupos más pequeños y el martes 29 reciben Abascal, Armengol (PSOE) y Feijóo, en ese orden, según Que.es. El País añade que Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán."
+      ],
+      "why": "Las consultas son el paso previo a que el Rey proponga candidato a la investidura, y el mensaje fija el tono con el que arranca la XVI legislatura. El Rey no elige presidente: propone un candidato que necesita los votos del Congreso. Qué significa para ti: las medidas sobre vivienda y fiscalidad anunciadas por los partidos dependerán de que haya Gobierno y de sus apoyos parlamentarios, así que conviene seguir el calendario antes de contar con ellas.",
+      "views": [
+        {
+          "label": "Partidos que acudirán a La Zarzuela",
+          "text": "Participan en las consultas del 28 y 29 de diciembre, entre ellos PP, Vox y PSOE. Con su presencia reconocen el procedimiento del artículo 99 de la Constitución y trasladan al Rey sus apoyos y su posición sobre quién debe someterse a la investidura."
+        },
+        {
+          "label": "Partidos que no acudirán",
+          "text": "ERC, Junts, Bildu, BNG y Adelante Andalucía han comunicado que no asistirán a las reuniones, según El País. Con su ausencia expresan su distancia con la fórmula de las consultas y trasladan su posición directamente al Congreso."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/23/ronda-consultas-felipe-vi-investidura-feijoo/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda puede embargar todo el saldo de una cuenta si procede de ingresos embargables, según un criterio del TEAC",
+      "dek": "El criterio, fijado el 30 de abril de 2026, se aplica a toda la Agencia Tributaria y a las haciendas autonómicas; el SMI sube en 2027.",
+      "read_minutes": 1,
+      "what": [
+        "El TEAC establece que, si al revisar los movimientos de la cuenta se comprueba que el saldo procede solo de ingresos embargables, la totalidad de ese saldo es embargable.",
+        "Si se mezclan nómina o pensión con otros ingresos y no se puede determinar el origen, se presume que lo primero que se gasta es la parte protegida y se aplican los límites legales a lo que queda.",
+        "El salario o la pensión hasta el SMI es inembargable (1.221 euros al mes ahora; 1.286 euros brutos desde el 1 de enero de 2027). Por encima, se puede embargar el 30 % hasta el doble del SMI y porcentajes crecientes en los tramos superiores, hasta el 90 %.",
+        "Las prestaciones por desempleo y otras de la Seguridad Social tienen la misma protección que el sueldo; una ayuda familiar no la tiene, según Heraldo de Aragón."
+      ],
+      "why": "Aclara cómo calcula Hacienda lo embargable cuando en una misma cuenta conviven ingresos protegidos y no protegidos. No supone que pueda quedarse con todo el dinero de cualquier deudor: depende de acreditar de dónde viene el saldo. Qué significa para ti: si alguna vez hay una deuda tributaria en apremio, mantener la nómina separada de otros ingresos facilita demostrar qué parte está protegida. Además, el criterio es un buen tema de divulgación fiscal, con la normativa de la Ley de Enjuiciamiento Civil como base.",
+      "views": [
+        {
+          "label": "Criterio de la Administración tributaria",
+          "text": "Cuando los movimientos de la cuenta muestran que el saldo viene solo de ingresos embargables, la deuda puede cobrarse con todo ese saldo sin esperar a la siguiente nómina, y el contribuyente puede consultar en la sede electrónica si hay embargos."
+        },
+        {
+          "label": "Límites de protección que se mantienen",
+          "text": "El salario y la pensión hasta el SMI siguen siendo inembargables, no se puede embargar lo que se ahorre de la parte protegida si no entra otro dinero, y la paga extra duplica la cantidad protegida."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/25/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-cuando-proceda-ingresos-superiores-smi-2073381.html"
+        },
+        {
+          "name": "Diario de Avisos",
+          "url": "https://diariodeavisos.elespanol.com/2026/11/hacienda-embargar-todo-dinero-cuenta-bancaria/"
+        }
+      ]
+    }
+  ]
+}

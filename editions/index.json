@@ -1,6 +1,15 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "stories": 2,
+      "opportunities": 0,
+      "headlines": [
+        "El Rey pide concordia a los nuevos parlamentarios y alerta de la crisis de vivienda, a tres días de las consultas de investidura",
+        "Hacienda puede embargar todo el saldo de una cuenta si procede de ingresos embargables, según un criterio del TEAC"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "stories": 7,
       "opportunities": 0,
