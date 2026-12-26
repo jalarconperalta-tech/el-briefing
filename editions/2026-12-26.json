@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-26",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Tras el mensaje de Navidad del Rey, PP y PSOE cerraron filas con sus palabras, mientras las fuerzas de izquierda y el PNV criticaron lo que consideran equidistancia y ausencias; Vox solo difundió el fragmento sobre las víctimas ferroviarias.",
+    "En fiscalidad, el decreto de vivienda 29/2026 cambia el IRPF desde el 1 de enero de 2027: la renta imputada de inmuebles se calcula por tramos y hay deducción del 10 % por alquiler de vivienda habitual para rentas bajas.",
+    "En Italia, Nexi confirma el robo de datos de transacciones y tarjetas, y en algunos casos del CVV, tras una intrusión detectada el 10 de diciembre.",
+    "Hoy no hay oportunidades con fuente oficial verificada."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y PSOE respaldan el discurso del Rey y la izquierda y el PNV lo critican, en vísperas de las consultas de investidura",
+      "dek": "Nueva información sobre las reacciones al mensaje de Navidad, que ya se resumió ayer; el lunes 28 empiezan las consultas en La Zarzuela.",
+      "read_minutes": 2,
+      "what": [
+        "Según El País, PP y PSOE cerraron filas con el discurso: los socialistas se adhirieron a las «reflexiones bienintencionadas» del Rey y añadieron un recuerdo a los migrantes fallecidos y a las víctimas de violencia de género.",
+        "El mismo diario recoge que las izquierdas criticaron la que consideran «falsa equidistancia» del monarca. El PSOE echó en falta una mención a la violencia machista y el PNV reprochó que no reconociera el derecho a decidir de Euskadi, según los titulares de elDiario.es.",
+        "Vox reaccionó por primera vez ya el día 25 compartiendo en redes solo el fragmento sobre los familiares de las víctimas de Urda y Adamuz, sin referirse a lo dicho sobre inmigración, según elDiario.es.",
+        "ABC señala que el discurso fue más breve que la media (1.173 palabras, un 23 % menos) y que puso la cuestión socioeconómica como mensaje principal."
+      ],
+      "why": "Las reacciones muestran cómo se posicionan los grupos antes de las consultas del 28 y 29 de diciembre y de unas negociaciones de investidura en las que cada voto cuenta. Qué significa para ti: las medidas de vivienda y fiscalidad que el Rey situó entre las preocupaciones ciudadanas dependerán de los pactos que salgan de esas conversaciones.",
+      "views": [
+        {
+          "label": "Partidos que respaldan el discurso",
+          "text": "PP y PSOE cerraron filas con el mensaje del Rey, que valoran como una llamada a la concordia y al respeto institucional. El PSOE añade sus propios matices con un recuerdo a los migrantes fallecidos y a las víctimas de violencia de género."
+        },
+        {
+          "label": "Partidos que lo critican",
+          "text": "Las fuerzas de izquierda reprochan una equidistancia que consideran falsa, el PSOE echa en falta la violencia machista y el PNV reclama el reconocimiento de la plurinacionalidad. Vox, por su parte, solo destacó el recuerdo a las víctimas ferroviarias."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html"
+        },
+        {
+          "name": "ABC",
+          "url": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "El decreto de vivienda cambia el IRPF desde 2027: renta imputada por tramos, deducción del 10 % al alquiler y nuevas cuentas de ahorro",
+      "dek": "El Real Decreto-ley 29/2026 también aplica un IVA del 10 % a los pisos turísticos desde el 1 de diciembre.",
+      "read_minutes": 2,
+      "what": [
+        "Desde el 1 de enero de 2027, la renta imputada de los inmuebles se calcula por tramos sobre la suma de los valores catastrales: 1,1 % hasta 100.000 euros, 1,5 % hasta 500.000, 2 % hasta 1.000.000 y 3 % por encima, según la Agencia Tributaria.",
+        "Nueva deducción del 10 % por el alquiler de la vivienda habitual para bases imponibles inferiores a 33.007,20 euros, con base máxima de 11.630 euros, siempre que no se tenga otra vivienda a menos de 50 km.",
+        "El decreto crea las cuentas de ahorro e inversión «Financia Europa»: tras cinco años, queda exenta la ganancia hasta 10.000 euros y el 20 % del resto. El SIALP asociado no puede comercializarse hasta que se publique una orden ministerial.",
+        "Las estancias turísticas de hasta 30 noches tributan al 10 % de IVA desde el 1 de diciembre, y Heraldo de Aragón apunta incógnitas regulatorias para 2027."
+      ],
+      "why": "Es la norma que más cambia la tributación de la vivienda y el ahorro a medio plazo, y varios cambios se aplican ya en la declaración de 2027. Qué significa para ti: conviene revisar cómo afectan la deducción por alquiler y las nuevas cuentas a tu planificación de ahorro, y tomar el tema como material para explicar la normativa fiscal. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Lo que recoge la norma",
+          "text": "El decreto, publicado en el BOE el 7 de octubre y convalidado por el Congreso el 12 de noviembre, persigue proteger la función social de la vivienda con nuevos incentivos al alquiler y un IVA del 10 % a los pisos turísticos."
+        },
+        {
+          "label": "Puntos aún por aclarar",
+          "text": "Siguen pendientes la orden ministerial para comercializar el SIALP y los criterios de la Agencia Tributaria sobre aspectos como la prorrata del IVA, por lo que el alcance práctico de algunos cambios no está cerrado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Agencia Tributaria",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/real-decreto-ley-29-2026.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/25/pisos-turisticos-cierran-ano-con-nuevas-reglas-iva-10-incognitas-2027-pisos-turisticos-2079889.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/04/iva-pisos-turisticos-diciembre/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "Nexi confirma un ciberataque con robo de datos de tarjetas y, en algunos casos, del CVV",
+      "dek": "La intrusión se detectó el 10 de diciembre; la empresa de pagos italiana informó a la autoridad de protección de datos.",
+      "read_minutes": 1,
+      "what": [
+        "Un acceso no autorizado a uno de los sistemas de Nexi permitió sustraer datos de transacciones y de tarjetas; en un número limitado de casos, también el código CVV y datos de contacto.",
+        "La compañía notificó el incidente al Garante Privacy y a los circuitos de pago, y reforzó el control y la prevención del fraude.",
+        "Nexi afirma que la autenticación reforzada impide completar los pagos protegidos solo con los datos robados."
+      ],
+      "why": "Nexi es una de las principales empresas de pagos de Italia, por lo que el incidente puede afectar a titulares de tarjetas y comercios. El riesgo inmediato es el phishing que use los datos filtrados. Qué significa para ti: quien use tarjetas en Italia debería revisar sus movimientos y desconfiar de mensajes que pidan datos.",
+      "views": [
+        {
+          "label": "Posición de Nexi",
+          "text": "La empresa indica que ha aplicado medidas de contención, que ha informado a las autoridades y que la autenticación reforzada limita el uso fraudulento de los datos sustraídos."
+        },
+        {
+          "label": "Recomendaciones de la prensa especializada",
+          "text": "Los medios tecnológicos aconsejan no abrir enlaces ni adjuntos sospechosos, no facilitar datos por correo, SMS o teléfono y revisar periódicamente los movimientos de la tarjeta ante posibles campañas de phishing."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Punto Informatico",
+          "url": "https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/"
+        },
+        {
+          "name": "Tom's Hardware Italia",
+          "url": "https://www.tomshw.it/altro/nexi-conferma-il-furto-di-dati-delle-carte-inclusi-alcuni-cvv"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "stories": 3,
+      "opportunities": 0,
+      "headlines": [
+        "PP y PSOE respaldan el discurso del Rey y la izquierda y el PNV lo critican, en vísperas de las consultas de investidura",
+        "El decreto de vivienda cambia el IRPF desde 2027: renta imputada por tramos, deducción del 10 % al alquiler y nuevas cuentas de ahorro",
+        "Nexi confirma un ciberataque con robo de datos de tarjetas y, en algunos casos, del CVV"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "stories": 2,
       "opportunities": 0,
