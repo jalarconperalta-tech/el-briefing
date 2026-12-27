@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-27",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Vox frena las prisas del PP por cerrar un acuerdo de investidura a un día de las consultas del Rey, que empiezan el 28 de diciembre.",
+    "El PSOE aparca el debate sobre la sucesión de Sánchez hasta después de la investidura de Feijóo.",
+    "El euríbor vuelve al máximo del mes (3,368 %) y encarece las hipotecas variables de enero, y el SMI sube a 1.286 euros desde el 1 de enero.",
+    "Hoy no hay oportunidades con fuente oficial verificada."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Vox frena las prisas del PP por cerrar el acuerdo de investidura: «Dar una fecha es imposible»",
+      "dek": "A un día de las consultas del Rey, el PP quiere un presidente para el Consejo Europeo de enero y un compromiso para cinco Presupuestos.",
+      "read_minutes": 1,
+      "what": [
+        "Según El País, el PP busca llegar con nuevo presidente al Consejo Europeo de enero y pactar el apoyo a cinco Presupuestos.",
+        "Vox se resiste a fijar plazos y mantiene sin aclarar si entrará en el Gobierno.",
+        "Según Artículo 14, Abascal da por hecha la investidura de Feijóo, pero admite que ambos partidos podrían llegar sin pacto a las consultas del 28 y 29 de diciembre.",
+        "Vox condiciona la fecha de la investidura a que se publiquen a la vez el acuerdo programático y la decisión sobre su entrada en el Ejecutivo."
+      ],
+      "why": "Sin acuerdo cerrado, el calendario de la investidura (el PP la sitúa la semana del 11 de enero) sigue abierto y condiciona cuándo habrá Gobierno y Presupuestos. Qué significa para ti: las medidas de vivienda y fiscalidad que quedan pendientes dependen de ese pacto.",
+      "views": [
+        {
+          "label": "Posición del PP",
+          "text": "Quiere cerrar cuanto antes el acuerdo, con un presidente investido a tiempo para el Consejo Europeo de enero y un compromiso que vincule la estabilidad del Gobierno a la aprobación de Presupuestos."
+        },
+        {
+          "label": "Posición de Vox",
+          "text": "Defiende que no puede fijarse una fecha antes de cerrar el acuerdo programático y la decisión sobre el Gobierno, aunque confirma que votará a favor de Feijóo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html"
+        },
+        {
+          "name": "Artículo 14",
+          "url": "https://www.articulo14.es/politica/vox-investira-a-feijoo-pero-cree-que-podria-llegar-sin-pacto-a-las-consultas-con-el-rey-20261222.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/24/investidura-feijoo-pacto-pp-vox-2/"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El PSOE aparca hasta después de la investidura el debate sobre la sucesión de Sánchez",
+      "dek": "Las izquierdas catalanas, además, buscan coordinarse ante un Gobierno de Feijóo.",
+      "read_minutes": 1,
+      "what": [
+        "Según El País, los socialistas se dan margen hasta que pase la investidura de Feijóo para aclarar su calendario orgánico.",
+        "Según elDiario.es, PSC, Comuns y ERC afrontan el reto de unir posiciones ante la derecha, con relaciones deterioradas que se pondrán a prueba en las municipales.",
+        "elDiario.es añade que Illa quiere reunirse con Feijóo tras su investidura y pedirle que cumpla el acuerdo de financiación autonómica."
+      ],
+      "why": "Marca el orden de prioridades de la oposición durante la negociación de la investidura. Qué significa para ti: la financiación autonómica y su cumplimiento afectan a servicios y ayudas, como las de vivienda, que gestionan las comunidades.",
+      "views": [
+        {
+          "label": "Lectura de El País",
+          "text": "El PSOE evita fijar fecha para la sucesión mientras no concluya la investidura, y prioriza la oposición al nuevo Gobierno sobre el debate interno."
+        },
+        {
+          "label": "Lectura de elDiario.es",
+          "text": "Las izquierdas catalanas admiten la necesidad de acuerdos ante Feijóo, aunque sus relaciones se han deteriorado y se medirán en las municipales."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/el-psoe-enfria-en-navidad-el-debate-sobre-la-fecha-de-la-sucesion-de-sanchez.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El euríbor vuelve al máximo del mes y encarece las hipotecas variables que se revisen en enero",
+      "dek": "El dato del 24 de diciembre fue del 3,368 %, frente a una media de cerca del 2,27 % un año antes.",
+      "read_minutes": 1,
+      "what": [
+        "Según Rankia, el euríbor a 12 meses se situó el 24 de diciembre en el 3,368 %, el último dato publicado.",
+        "La media provisional de diciembre ronda el 3,33 %, frente a unos 2,27 % de diciembre de 2025.",
+        "Euribor.com.es calcula unos 86 euros más al mes en las cuotas de enero; Rankia estima que un préstamo de 150.000 euros pasaría de unos 713 a unos 797 euros mensuales, según sus supuestos.",
+        "La media definitiva del mes es la que aplican los bancos, y las cifras varían entre portales."
+      ],
+      "why": "El euríbor de diciembre es el que usan muchos bancos para revisar en enero las hipotecas variables con revisión anual. Qué significa para ti: quien compre con hipoteca variable debería simular la cuota con el euríbor actual y comparar con la fija. Información, no asesoramiento financiero.",
+      "views": [
+        {
+          "label": "Estimación de Rankia",
+          "text": "Con revisión anual, la cuota de un préstamo de 150.000 euros subiría hasta unos 797 euros al mes, y señala que ya nada frena la subida de enero."
+        },
+        {
+          "label": "Estimación de Euribor.com.es",
+          "text": "Calcula un encarecimiento de unos 86 euros mensuales en enero, con un plazo residual de 25 años y un diferencial del 1 %."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Rankia",
+          "url": "https://www.rankia.com/blog/mejores-hipotecas/7600681-euribor-hoy-24-diciembre-2026"
+        },
+        {
+          "name": "Euribor.com.es",
+          "url": "https://www.euribor.com.es/2026/12/18/el-euribor-encarece-86-euros-al-mes-las-hipotecas-de-enero/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Economía · España",
+      "title": "El salario mínimo sube 65 euros desde el 1 de enero y sus perceptores dejarán de tributar",
+      "dek": "Pasa a 1.286 euros brutos en 14 pagas, frente a los 1.221 euros de 2026.",
+      "read_minutes": 1,
+      "what": [
+        "Según Heraldo de Aragón, el SMI de 2027 es de 1.286 euros brutos al mes en 14 pagas, 65 euros más que en 2026.",
+        "El diario añade que quienes lo cobran dejarán de tributar por IRPF.",
+        "Según El País, 2027 traerá también subidas en pensiones y sueldos públicos, además de peajes, energía, cuotas sociales y telefonía, con una inflación más moderada."
+      ],
+      "why": "Es el cambio de ingresos más generalizado del arranque de año y se combina con subidas de costes. Qué significa para ti: conviene revisar nóminas y retenciones desde enero y presupuestar los gastos que suben.",
+      "views": [
+        {
+          "label": "Lo que sube",
+          "text": "Salario mínimo, pensiones y sueldos públicos aumentan en enero, y quienes cobran el SMI quedan fuera de tributar."
+        },
+        {
+          "label": "Lo que también sube",
+          "text": "Peajes, energía, cuotas sociales y tarifas de telefonía se encarecen, y la vivienda seguirá al alza aunque la inflación se modere."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/26/salario-minimo-sube-65-euros-enero-perceptores-tributar-2080033.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html"
+        }
+      ]
+    }
+  ]
+}
