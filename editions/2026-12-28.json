@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-28",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Rey inicia la ronda de consultas con cinco ausencias y el pacto entre PP y Vox sin cerrar; el PP espera la investidura de Feijóo la semana del 11 de enero.",
+    "EH Bildu, ERC y BNG forman grupo en el Senado, que será la tercera fuerza de la Cámara alta.",
+    "Los jóvenes de 25 a 34 años elevan al 33 % su actividad en el mercado de compraventa, y los juzgados de Madrid y Barcelona discrepan sobre el escudo antidesahucios.",
+    "Para ti: el 31 de diciembre vence la deducción del IRPF por coche eléctrico y puntos de recarga."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Ayuda",
+      "deadline": "Plazo: 31 dic",
+      "title": "Deducción del IRPF por punto de recarga o coche eléctrico: último plazo del año",
+      "fit": "Útil para un perfil con interés en eficiencia energética y en reducir la factura fiscal.",
+      "detail": "La Agencia Tributaria indica que la deducción cubre vehículos eléctricos enchufables adquiridos y puntos de recarga instalados en un inmueble propio hasta el 31 de diciembre de 2026.",
+      "action": "Si hay una compra o instalación en marcha, confirmar que se termine y se pague antes del 31 de diciembre y guardar facturas y certificado de instalación.",
+      "sources": [
+        {
+          "name": "Agencia Tributaria",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html"
+        },
+        {
+          "name": "Repsol",
+          "url": "https://www.repsol.es/particulares/asesoramiento-consumo/deduccion-irpf-cargador-coche-electrico/"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "Arranca la ronda de consultas del Rey con cinco ausencias y el pacto PP-Vox aún sin cerrar",
+      "dek": "Felipe VI recibe a nueve partidos entre hoy y mañana; Feijóo cierra la ronda el martes y el PP espera una investidura la semana del 11 de enero.",
+      "read_minutes": 1,
+      "what": [
+        "Según EFE, hoy reciben al Rey UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio; el martes lo harán Vox, PSOE y, el último, el PP.",
+        "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán; esta última se suma por primera vez al boicot.",
+        "Según El Español, el Rey constatará que Feijóo suma 186 diputados (133 del PP, 52 de Vox y 1 de UPN), mayoría absoluta.",
+        "La fecha del pleno la anunciará la presidenta del Congreso tras recibir el nombre del candidato; el PP la sitúa la semana del 11 de enero, pero no está fijada."
+      ],
+      "why": "El acuerdo programático y la entrada de Vox en el Gobierno siguen sin cerrarse, por lo que el calendario depende de esa negociación. Qué significa para ti: las medidas de vivienda y fiscalidad que quedan pendientes dependen de que haya Gobierno y Presupuestos.",
+      "views": [
+        {
+          "label": "Feijóo y el PP",
+          "text": "Feijóo pidió a los partidos ausentes que reconsideren su decisión y la calificó de falta de educación, al recordar que la ronda la convoca el jefe del Estado según la Constitución."
+        },
+        {
+          "label": "Partidos ausentes y PSOE",
+          "text": "Adelante Andalucía sostiene que un rey no elegido democráticamente no debe intervenir en la investidura, y el PSOE responde que resulta chocante que Feijóo pida cortesía tras años de insultos, según su comunicado."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/27/comienza-la-cuenta-atras-para-la-investidura-de-feijoo-con-la-ronda-de-consultas-del-rey/"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261228/cristina-ibarrola-feijoo-lideres-acuden-ronda-consultas-rey-daran-planton/1003744508173_0.html"
+        },
+        {
+          "name": "Público",
+          "url": "https://www.publico.es/politica/ronda-consultas-rey-activa-lunes-cuenta-atras-investidura-feijoo.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "EH Bildu, ERC y BNG forman grupo en el Senado, que será la tercera fuerza de la Cámara",
+      "dek": "«Naciones por la Soberanía» reúne a 12 senadores; Junts, PNV, CC y ASG preparan otro grupo y Vox constituirá el suyo por primera vez.",
+      "read_minutes": 1,
+      "what": [
+        "Según elDiario.es, el grupo conjunto tendrá 12 senadores, por encima de los 11 de Vox.",
+        "Sus integrantes dicen que buscan una oposición «firme, contundente y coordinada» frente a la concentración de poder del PP y Vox.",
+        "Junts, PNV, CC y ASG anuncian otro grupo, que según elDiario.es dependerá del PSOE para formarse.",
+        "El plazo para constituir grupos en el Senado está abierto hasta el 30 de diciembre."
+      ],
+      "why": "La composición de los grupos determina el peso en comisiones y en la tramitación de leyes en la Cámara alta, donde se revisan las normas que apruebe el nuevo Gobierno. Qué significa para ti: la futura legislación de vivienda y fiscalidad pasará por ese reparto de fuerzas.",
+      "views": [
+        {
+          "label": "EH Bildu, ERC y BNG",
+          "text": "Justifican el grupo por el riesgo de retrocesos en derechos y de recentralización, y afirman que cada partido mantiene su autonomía política dentro de una alianza con vocación de futuro."
+        },
+        {
+          "label": "Otros grupos en formación",
+          "text": "Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo propio, mientras Vox constituirá por primera vez uno propio en el Senado y reúne 11 escaños."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Última semana para la deducción del IRPF por comprar un coche eléctrico o instalar un punto de recarga",
+      "dek": "La Agencia Tributaria recuerda que los efectos se limitan a lo adquirido o instalado hasta el 31 de diciembre de 2026.",
+      "read_minutes": 1,
+      "what": [
+        "Según la Agencia Tributaria, la deducción se aplica a vehículos eléctricos enchufables y de pila de combustible adquiridos hasta el 31 de diciembre de 2026.",
+        "Para los puntos de recarga, cuenta lo pagado por instalarlos en un inmueble propio, y la instalación debe terminar como máximo en 2026.",
+        "Según Repsol, en la recarga el porcentaje es del 15 % sobre una base máxima de 4.000 euros (hasta 600 euros), con instalador autorizado y certificado de instalación eléctrica.",
+        "Las fuentes divergen sobre las condiciones del coche (base, entrega a cuenta del 25 %); conviene comprobar el texto del Real Decreto-ley 7/2026."
+      ],
+      "why": "Es una ventaja fiscal con fecha de caducidad: lo que no esté terminado o adquirido antes de fin de año queda fuera. Qué significa para ti: si tienes pendiente una compra o instalación de este tipo, el calendario es ajustado; si no, no tiene efecto.",
+      "views": [
+        {
+          "label": "Lectura de la Agencia Tributaria",
+          "text": "Fija como límite el 31 de diciembre de 2026 para adquirir el vehículo o terminar la instalación, y remite al Real Decreto-ley 7/2026 para porcentaje y base."
+        },
+        {
+          "label": "Lectura de los asesores y del sector",
+          "text": "Repsol y las guías del sector indican un 15 % con tope de base y advierten de que conviene verificar requisitos y fechas antes de decidir."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Agencia Tributaria",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html"
+        },
+        {
+          "name": "Repsol",
+          "url": "https://www.repsol.es/particulares/asesoramiento-consumo/deduccion-irpf-cargador-coche-electrico/"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "Los jóvenes de 25 a 34 años elevan al 33 % su actividad en la compraventa de vivienda",
+      "dek": "Un informe de Fotocasa sitúa al comprador en torno a los 29 años y con ingresos más altos que el demandante de alquiler.",
+      "read_minutes": 1,
+      "what": [
+        "Según Fotocasa, uno de cada tres jóvenes de 25 a 34 años ha realizado alguna acción de compraventa, cinco puntos más que un año antes.",
+        "El comprador tiene unos 29 años; el 67 % de quienes buscan comprar supera los 2.000 euros brutos mensuales, frente al 60 % entre quienes buscan alquilar.",
+        "Son datos de encuesta sobre participación declarada, no compraventas registradas."
+      ],
+      "why": "Indica que la compra recupera peso entre los jóvenes, pero concentrada en quienes tienen más ingresos. Qué significa para ti: el ahorro previo y la entrada son la barrera principal; el aval ICO y las ayudas autonómicas amplían el acceso.",
+      "views": [
+        {
+          "label": "Lectura de la demanda",
+          "text": "La participación juvenil sube y el comprador medio es más joven de lo que apuntaba la tendencia reciente, según Fotocasa."
+        },
+        {
+          "label": "Lectura del acceso",
+          "text": "El acceso a la propiedad queda sobre todo en manos de quienes tienen mayores ingresos y ahorro, según la directora de Estudios de Fotocasa."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/economia/20261226/casi-30-anos-ingresos-encima-2000-euros-mensuales-asi-son-jovenes-compran-vivienda_495373.html"
+        },
+        {
+          "name": "Fotocasa",
+          "url": "https://prensa.fotocasa.es/los-jovenes-regresan-al-mercado-de-la-vivienda-con-la-compraventa-impulsando-el-cambio-de-tendencia/"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "Los juzgados de Madrid y Barcelona discrepan sobre qué desahucios suspende el escudo social",
+      "dek": "Los criterios sobre el decreto de vivienda divergen entre ambas capitales, y el resultado puede depender de dónde esté el inmueble.",
+      "read_minutes": 1,
+      "what": [
+        "Según Expansión, los jueces de ambas capitales discrepan sobre qué lanzamientos son objeto de suspensión.",
+        "Las diferencias afectan, según una asociación de propietarios citada en esa información, a la actuación de oficio, los recursos contra el auto de suspensión y el trato a los entes públicos de vivienda.",
+        "En Barcelona, la Junta de Jueces unificó criterios para aplicar el Decreto-ley 29/2026 y los lanzamientos previstos bajaron de 111 a 23 por semana, según datos municipales de diciembre."
+      ],
+      "why": "Una misma norma se aplica de forma distinta según el partido judicial, lo que crea incertidumbre a propietarios e inquilinos. Qué significa para ti: afecta a quien alquila o piensa alquilar un inmueble para invertir, y a la oferta de alquiler.",
+      "views": [
+        {
+          "label": "Lectura de los propietarios",
+          "text": "Una asociación de propietarios señala las diferencias entre criterios como un riesgo de trato desigual y de inseguridad jurídica."
+        },
+        {
+          "label": "Lectura de la Junta de Jueces de Barcelona",
+          "text": "Defiende que su acuerdo no cambia la norma y que solo unifica cómo se aplica en los juzgados de la ciudad."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/28/choque-juzgados-madrid-barcelona-escudo-antidesahucios.html"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/11/05/decreto-maricarmen-desahucios-barcelona-3461813/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "Italia y España tras Sánchez: Meloni busca sintonía con Feijóo, pero persisten rivalidades",
+      "dek": "Un análisis del IAI ve más afinidad política con el PP y Vox, aunque la competencia mediterránea y las elecciones italianas de 2027 limitan el margen.",
+      "read_minutes": 1,
+      "what": [
+        "Según el IAI, la mayoría de PP y Vox puede acercar a Meloni a Madrid por afinidad ideológica.",
+        "Ambos gobiernos coinciden en agricultura y cohesión para el presupuesto europeo 2028-2034 y podrían coordinarse en la OTAN sobre el flanco sur.",
+        "El mismo análisis recuerda que siguen vigentes rivalidades como el gas argelino y la gestión migratoria con Marruecos.",
+        "El Mundo plantea que España e Italia están llamadas a «resintonizar» tras la etapa de Sánchez."
+      ],
+      "why": "La relación entre las dos economías mediterráneas influye en la política europea de presupuesto, energía y migración. Qué significa para ti: un mejor entendimiento entre Madrid y Roma favorece la cooperación económica y la movilidad profesional entre ambos países.",
+      "views": [
+        {
+          "label": "Lectura del IAI",
+          "text": "La afinidad ideológica abre oportunidades, pero no garantiza más cooperación y puede intensificar la competencia mediterránea."
+        },
+        {
+          "label": "Lectura de El Mundo",
+          "text": "Cerrada la etapa de Sánchez, ambos países tienen ocasión de acercar posiciones como socios cercanos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Istituto Affari Internazionali",
+          "url": "https://www.iai.it/en/publications/c05/italy-and-spain-after-sanchez-limits-rapprochement"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b317440e85eced6338b4589.html"
+        }
+      ]
+    }
+  ]
+}

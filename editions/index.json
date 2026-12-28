@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "stories": 6,
+      "opportunities": 1,
+      "headlines": [
+        "Arranca la ronda de consultas del Rey con cinco ausencias y el pacto PP-Vox aún sin cerrar",
+        "EH Bildu, ERC y BNG forman grupo en el Senado, que será la tercera fuerza de la Cámara",
+        "Última semana para la deducción del IRPF por comprar un coche eléctrico o instalar un punto de recarga"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "stories": 4,
       "opportunities": 0,
