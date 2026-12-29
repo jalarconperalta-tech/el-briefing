@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "stories": 3,
+      "opportunities": 0,
+      "headlines": [
+        "El Rey cierra las consultas: Feijóo será candidato con el apoyo de Vox, sin acuerdo de Gobierno ni fecha",
+        "PP y Vox proponen recortar a la mitad la asignación fija de los grupos del Congreso",
+        "Italia: concentraciones de izquierda contra el ataque de EE. UU. en Cuba y llamada de FdI a la desescalada"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "stories": 6,
       "opportunities": 1,

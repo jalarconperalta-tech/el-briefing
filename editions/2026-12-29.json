@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-29",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El Rey cierra hoy la ronda de consultas con Vox, PSOE y PP: Feijóo será designado candidato con el voto favorable de Vox, pero no hay acuerdo de Gobierno ni fecha de investidura.",
+    "PP y Vox preparan para la Mesa del Congreso del 7 de enero un recorte a la mitad de la asignación fija de los grupos parlamentarios, que UPN y Coalición Canaria piden reconsiderar.",
+    "En Italia hay concentraciones de izquierda contra el ataque de EE. UU. en Cuba, mientras el partido de Meloni pide una desescalada inmediata.",
+    "Hoy no hay oportunidades verificadas con fuente oficial para el Radar."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El Rey cierra las consultas: Feijóo será candidato con el apoyo de Vox, sin acuerdo de Gobierno ni fecha",
+      "dek": "Abascal comprometerá los 52 votos de Vox; el pacto programático no se cerraría «hasta después de Reyes» y la fecha del pleno la fijará la presidenta del Congreso.",
+      "read_minutes": 1,
+      "what": [
+        "Según elDiario.es, Felipe VI cierra su ronda con Abascal, Armengol (como presidenta de la gestora del PSOE) y Feijóo, y comunicará después su propuesta a la presidenta del Congreso, Cayetana Álvarez de Toledo.",
+        "Los 52 diputados de Vox bastarían para investir a Feijóo en primera votación, pero las negociaciones sobre el programa y la composición del Gobierno siguen abiertas.",
+        "No acudieron ERC, EH Bildu, Junts, Adelante Andalucía ni BNG; de los partidos que sí fueron, solo UPN aseguró su voto al candidato.",
+        "La presidenta del Congreso puede convocar el pleno cuando lo considere, por lo que puede dar más tiempo a la negociación, según El País."
+      ],
+      "why": "La fecha de la investidura y la composición del Gobierno dependen ahora del acuerdo entre PP y Vox, y de ello depende cuándo se retoman decretos y medidas económicas pendientes. Qué significa para ti: mientras no haya Gobierno, las medidas de vivienda e IRPF anunciadas siguen en el aire.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Feijóo defiende que será designado candidato gracias al apoyo de Vox y avisa de que el acuerdo no llegará hasta después de Reyes; Abascal ha dicho que «donde esté Vox, estaré yo» en el futuro Gobierno."
+        },
+        {
+          "label": "PNV, Frente Amplio y Compromís",
+          "text": "Trasladaron al Rey su rechazo a un Gobierno que dependa de Vox: el PNV no apoyará esa fórmula y Frente Amplio habla de una «amenaza real para la democracia»."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pnv-compromis-trasladan-rey-rechazo-acuerdo-pp-vox-preocupa-normalizacion-extrema-derecha_1_13762540.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/politica/2026/12/29/arrancan-misterio-consultas-investidura-feijoo.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox proponen recortar a la mitad la asignación fija de los grupos del Congreso",
+      "dek": "La Mesa del Congreso volverá a reunirse el 7 de enero; UPN y Coalición Canaria piden a Feijóo que reconsidere la medida.",
+      "read_minutes": 1,
+      "what": [
+        "La propuesta rebaja la asignación mensual fija por grupo de unos 30.000 a 15.000 euros y sube la asignación por diputado.",
+        "Según El Debate, los proponentes calculan un ahorro de unos 200.000 euros al año.",
+        "UPN pedirá a Feijóo que reconsidere el recorte y la eliminación del coordinador del Grupo Mixto; Coalición Canaria dice que el recorte «no es el camino» para un acuerdo.",
+        "Frente Amplio y Compromís sostienen que la medida debilita a los grupos pequeños; el PSOE también se opone."
+      ],
+      "why": "El cambio afecta a los recursos con los que cuentan los grupos pequeños y puede condicionar los apoyos que PP y Vox necesitan en esta legislatura.",
+      "views": [
+        {
+          "label": "PP y Vox",
+          "text": "Defienden que el reparto sea más proporcional al peso de cada grupo y que se reduzca el gasto de la Cámara."
+        },
+        {
+          "label": "Grupos pequeños y PSOE",
+          "text": "Sostienen que la medida reduce la capacidad de trabajo de los grupos con pocos escaños y que el ahorro previsto es reducido."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/consiste-plan-pp-vox-recortar-subvenciones-ahogar-grupos-pequenos-congreso_1_13761271.html"
+        },
+        {
+          "name": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261223/pp-vox-plantean-recortar-mitad-asignacion-economica-reciben-grupos-parlamentarios-congreso_495022.html"
+        },
+        {
+          "name": "Que.es",
+          "url": "https://www.que.es/2026/12/25/reforma-subvenciones-grupos-congreso/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Mundo",
+      "label": "Italia · Política",
+      "title": "Italia: concentraciones de izquierda contra el ataque de EE. UU. en Cuba y llamada de FdI a la desescalada",
+      "dek": "Las protestas llegan a Roma, Milán y otras ciudades; el partido de Meloni dice que el Gobierno trabaja por la paz.",
+      "read_minutes": 1,
+      "what": [
+        "Según ANSA, grupos de izquierda y sindicatos se concentraron ante la embajada de EE. UU. en Roma, el consulado en Milán y en ciudades como Turín, Nápoles o Bari, tras el ataque estadounidense contra presuntos drones en el puerto de La Habana.",
+        "Piden que el Gobierno italiano rechace cualquier intervención militar y apoye una salida diplomática.",
+        "Fratelli d'Italia pidió una desescalada inmediata y afirmó que Meloni e Italia trabajan por la paz.",
+        "ANSA recoge que unos 600 italianos viven en Cuba y que su preocupación ha aumentado."
+      ],
+      "why": "La reacción en Roma muestra la posición del Gobierno italiano ante la acción de Washington, y El País señala que Abascal se distancia en este asunto de Meloni y de Le Pen. Qué significa para ti: el clima político italiano es relevante para quien valore trabajar allí a medio plazo.",
+      "views": [
+        {
+          "label": "Fratelli d'Italia",
+          "text": "Reclama desescalada inmediata y sostiene que el Gobierno ha seguido un camino de paz durante todo el año."
+        },
+        {
+          "label": "Izquierda y sindicatos",
+          "text": "Piden condenar el ataque y que Italia rechace cualquier acción militar contra Cuba, en defensa del derecho internacional."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/28/leftists-hold-hands-off-cuba-rallies-across-italy_3ffba239-0f2b-45e5-b39c-beb5ed721d8d.html"
+        },
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/28/immediate-de-escalation-in-cuba-italy-working-for-peace-says-fdi_f1efd0e3-2a70-4eb7-8be1-a41d3ffdddc4.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html"
+        }
+      ]
+    }
+  ]
+}
