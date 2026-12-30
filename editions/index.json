@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "stories": 6,
+      "opportunities": 2,
+      "headlines": [
+        "La investidura de Feijóo se celebrará el 12 y 13 de enero con Vox como apoyo, pero sin pacto cerrado",
+        "El euríbor cierra diciembre en el 3,33 % de media y confirma la tendencia al alza",
+        "El precio de la vivienda de segunda mano en Zaragoza sube un 14,6 % con menos operaciones"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "stories": 3,
       "opportunities": 0,

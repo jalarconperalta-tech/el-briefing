@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-30",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "La investidura de Feijóo será el 12 y 13 de enero con el apoyo de Vox asegurado, aunque el pacto sobre programa y Gobierno sigue sin cerrar.",
+    "El euríbor cierra diciembre en torno al 3,33 % de media y encarece las revisiones de hipotecas variables; en Zaragoza, la vivienda de segunda mano sube un 14,6 %.",
+    "La Agencia Tributaria reconoce un segundo acceso no autorizado a datos de contribuyentes y se multiplican los riesgos de falsas cartas y mensajes.",
+    "Para ti: el aval ICO sigue disponible hasta fin de 2027 y el Tesoro subasta Letras el 12 de enero."
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "kind": "Ayuda",
+      "deadline": "Hasta 31 dic 2027",
+      "title": "Aval ICO para la primera vivienda: la línea sigue abierta hasta finales de 2027",
+      "fit": "Encaja con un perfil joven que planea comprar su primera vivienda habitual con hipoteca en los próximos años.",
+      "detail": "El convenio entre el Ministerio de Vivienda y el ICO se prorrogó hasta el 31 de diciembre de 2027 (publicado en el BOE el 2 de julio de 2026). El aval cubre hasta el 20 % del préstamo, lo que permite a la entidad financiar hasta el 100 % del precio. Va dirigido a jóvenes y a familias con menores a cargo; los requisitos de edad e ingresos deben confirmarse con el banco.",
+      "action": "Pedir a varios bancos una simulación con aval ICO y comparar el tipo de interés y las comisiones antes de reservar vivienda.",
+      "sources": [
+        {
+          "name": "BOE · prórroga de la línea de avales ICO",
+          "url": "https://www.boe.es/boe/dias/2026/07/02/pdfs/BOE-A-2026-14404.pdf"
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "kind": "Inversión",
+      "deadline": "Subasta: 12 ene",
+      "title": "Subasta de Letras del Tesoro a 6 y 12 meses el 12 de enero de 2027",
+      "fit": "Útil para quien reserva ahorro a corto plazo con riesgo bajo y sigue la evolución de los tipos.",
+      "detail": "El calendario oficial fija la resolución de la subasta de Letras a 6 y 12 meses el 12 de enero de 2027, con emisión el 15 de enero. Con el euríbor en torno al 3,3 %, la rentabilidad de la subasta sirve de referencia frente a depósitos y cuentas remuneradas.",
+      "action": "Revisar el documento de la subasta en el Banco de España y comparar la rentabilidad resultante con depósitos y cuentas remuneradas.",
+      "sources": [
+        {
+          "name": "Banco de España · Letras 6 y 12 meses, enero 2027",
+          "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS6y12meses202701.pdf"
+        },
+        {
+          "name": "BOE · calendario de subastas de Letras",
+          "url": "https://boe.es/boe/dias/2026/01/14/pdfs/BOE-A-2026-830.pdf"
+        }
+      ],
+      "note": "Información, no asesoramiento financiero."
+    }
+  ],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "La investidura de Feijóo se celebrará el 12 y 13 de enero con Vox como apoyo, pero sin pacto cerrado",
+      "dek": "La presidenta del Congreso ha convocado el pleno; el acuerdo de programa o de coalición sigue abierto y Feijóo abrirá una ronda con los partidos.",
+      "read_minutes": 1,
+      "what": [
+        "Cayetana Álvarez de Toledo ha convocado el debate de investidura para el 12 y 13 de enero, según elDiario.es.",
+        "En la primera votación hacen falta 176 votos; si no se alcanzan, habrá una segunda votación 48 horas después con mayoría simple.",
+        "Abascal ha dicho que apoyará a Feijóo «en cualquier circunstancia», pero no está claro si habrá coalición, pacto programático o ningún acuerdo previo.",
+        "Según Expansión, Feijóo invitará a todas las formaciones salvo EH Bildu a «sumarse a la reconstrucción nacional»."
+      ],
+      "why": "El calendario fija cuándo puede haber Gobierno y cuándo se retoman decretos y medidas económicas pendientes. Qué significa para ti: hasta entonces, las medidas de vivienda y fiscalidad anunciadas siguen sin fecha de aplicación.",
+      "views": [
+        {
+          "label": "PP (Feijóo)",
+          "text": "Prefiere un acuerdo de coalición con Vox y abrirá una ronda con todos los partidos salvo EH Bildu para sumar apoyos a su programa."
+        },
+        {
+          "label": "Vox (Abascal)",
+          "text": "Garantiza su voto en cualquier circunstancia, considera viable un pacto programático sin entrar en el Gobierno y señala discrepancias en política internacional."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El euríbor cierra diciembre en el 3,33 % de media y confirma la tendencia al alza",
+      "dek": "El dato diario llegó al 3,380 % el 29 de diciembre, lo que encarece las revisiones de hipotecas variables de los próximos meses.",
+      "read_minutes": 1,
+      "what": [
+        "Según Expansión, el euríbor diario subió el 29 de diciembre al 3,380 % y la media de diciembre se sitúa en el 3,331 %.",
+        "Otros datos de seguimiento sitúan la media mensual en torno al 3,328 %, con un mínimo de 3,281 % y un máximo de 3,369 % en el mes.",
+        "El dato oficial del mes lo publica el Banco de España."
+      ],
+      "why": "El euríbor a 12 meses es la referencia de la mayoría de hipotecas variables, así que cada décima influye en la cuota de las revisiones. Qué significa para ti: conviene comparar ofertas de hipoteca fija y mixta antes de firmar, y seguir el dato oficial de enero.",
+      "views": [
+        {
+          "label": "Prestatarios a tipo variable",
+          "text": "Con el índice en máximos de varios meses, las revisiones de enero implican cuotas más altas respecto a las revisiones anteriores."
+        },
+        {
+          "label": "Ahorradores",
+          "text": "Un euríbor más alto suele acompañarse de mejor remuneración en depósitos, cuentas y Letras del Tesoro frente a meses anteriores."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión · Euríbor hoy, 29 de diciembre",
+          "url": "https://www.expansion.com/mercados/euribor/2026/12/29/euribor-hoy-29-diciembre-euribor-diario-sube-3-380-confirma-tendencia-alza-mes.html"
+        },
+        {
+          "name": "euribor.com.es · 24 de diciembre de 2026",
+          "url": "https://www.euribor.com.es/dia/2026-12-24/"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Aragón · Vivienda",
+      "title": "El precio de la vivienda de segunda mano en Zaragoza sube un 14,6 % con menos operaciones",
+      "dek": "Las inmobiliarias de Aportalia cerraron casi 700 operaciones en la provincia, 138 menos que en 2025, por la escasez de oferta y la incertidumbre política.",
+      "read_minutes": 1,
+      "what": [
+        "Según Heraldo de Aragón, el precio de segunda mano en Zaragoza sube un 14,6 % en el año.",
+        "Aportalia, asociación de inmobiliarias aragonesas, cerró casi 700 operaciones en la provincia, 138 menos que en 2025.",
+        "La asociación atribuye el descenso a la escasez de inmuebles y a la «incertidumbre política».",
+        "La Diputación de Zaragoza aprueba un presupuesto que incluye otro plan de vivienda de 25 millones de euros."
+      ],
+      "why": "Menos oferta y precios al alza elevan el esfuerzo de compra, mientras las administraciones locales amplían programas de vivienda. Qué significa para ti: conviene fijar un presupuesto máximo realista y revisar las ayudas autonómicas y locales disponibles antes de buscar.",
+      "views": [
+        {
+          "label": "Sector inmobiliario",
+          "text": "Atribuye la caída de operaciones a la falta de inmuebles disponibles y a la incertidumbre política, con precios que siguen subiendo."
+        },
+        {
+          "label": "Diputación de Zaragoza",
+          "text": "Defiende un presupuesto de récord con un nuevo plan de vivienda de 25 millones; el PP critica el proceso de elaboración de las cuentas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón · precio de la vivienda de segunda mano",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/precio-vivienda-segunda-mano-zaragoza-sube-barrios-mas-caros-mas-baratos-2080626.html"
+        },
+        {
+          "name": "Heraldo de Aragón · presupuesto de la Diputación",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/29/diputacion-zaragoza-aprueba-un-presupuesto-record-entre-criticas-oposicion-nos-pidieron-propuestas-traves-whatsapp-2080625.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "La Agencia Tributaria reconoce un segundo acceso no autorizado a datos de contribuyentes en menos de diez días",
+      "dek": "El acceso del 26 de diciembre expuso nombre, domicilio fiscal y fecha de nacimiento; la Agencia bloqueó los formularios afectados.",
+      "read_minutes": 1,
+      "what": [
+        "El primer incidente se comunicó el 17 de diciembre; el segundo tuvo lugar el 26 y se informó el 29, según elDiario.es.",
+        "Se usaron certificados electrónicos cualificados válidos para hacer consultas masivas en formularios de la sede electrónica.",
+        "Los datos expuestos son nombres y apellidos, domicilio fiscal y fecha de nacimiento; no se han detallado cuántas personas están afectadas.",
+        "Según Heraldo, la Agencia bloqueó el acceso a los formularios afectados y reforzó la vigilancia."
+      ],
+      "why": "Con esos datos se pueden enviar cartas o mensajes que aparenten venir de Hacienda para reclamar deudas inexistentes o pedir datos bancarios. Qué significa para ti: ante cualquier comunicación, entra directamente en la sede electrónica y verifica el código seguro de verificación (CSV) en el servicio de cotejo.",
+      "views": [
+        {
+          "label": "Agencia Tributaria",
+          "text": "Informa de los accesos, ha bloqueado los formularios afectados y ha reforzado la vigilancia de la sede electrónica."
+        },
+        {
+          "label": "Contribuyentes y expertos",
+          "text": "Señalan el riesgo de suplantaciones con los datos obtenidos y piden comprobar la autenticidad de toda comunicación antes de pagar o facilitar datos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/agencia-tributaria-alerta-segundo-acceso-no-autorizado-datos-contribuyentes-diez-dias_1_13765177.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/29/agencia-tributaria-detecta-nuevos-accesos-no-autorizados-datos-personales-su-sede-electronica-2080747.html"
+        },
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Mundo",
+      "label": "Italia · Economía",
+      "title": "El Senado italiano aprueba definitivamente los presupuestos de 2027, de unos 26.000 millones",
+      "dek": "Es el último presupuesto antes de las elecciones generales; incluye rebajas de IRPEF para rentas medias, jubilación a los 64 años en algunos casos y ayudas a jóvenes.",
+      "read_minutes": 1,
+      "what": [
+        "Según ANSA, el Senado dio el visto bueno final tras superar la moción de confianza en la otra cámara.",
+        "El paquete suma unos 26.000 millones en medidas nuevas, en buena parte con más deuda gracias a la cláusula de salvaguardia de la UE para defensa y seguridad energética.",
+        "El tramo del 33 % sube de 50.000 a 55.000 euros; hay incentivos fiscales para menores de 30 años y para su contratación.",
+        "Incluye 2.400 millones más para sanidad, 300 euros para mayores de 75 años y 100 euros anuales por cada niño nacido en 2027."
+      ],
+      "why": "Marca el marco fiscal y laboral de Italia en el año electoral, relevante para quien sigue ese mercado y sus incentivos a jóvenes profesionales. Qué significa para ti: el incentivo a la contratación de menores de 30 años puede influir en la oferta de empleo en Italia en 2027.",
+      "views": [
+        {
+          "label": "Gobierno de Meloni",
+          "text": "Lo describe como «serio y responsable», con rebajas de impuestos de hasta 500 euros anuales para los beneficiarios y estabilidad como primera reforma."
+        },
+        {
+          "label": "Oposición",
+          "text": "Renzi lo califica de «lista interminable de dádivas» y el M5S de «un desastre, pero al menos el último»; sindicatos sanitarios piden más fondos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés)",
+          "url": "https://www.ansa.it/english/news/business/2026/12/29/senate-gives-final-green-light-to-govts-2027-budget-bill_eaaf543c-8374-4c29-820e-26a7aaac7379.html"
+        },
+        {
+          "name": "Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/12/italian-government-wins-confidence-vote-on-last-budget-before-elections/"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Finanzas",
+      "label": "Economía · España",
+      "title": "La factura de las pensiones contributivas supera los 200.000 millones al año",
+      "dek": "En diciembre se destinaron 14.610 millones al pago de pensiones, un 6,2 % más que en 2025; la pensión media de jubilación es de 1.738,5 euros.",
+      "read_minutes": 1,
+      "what": [
+        "Según Cinco Días, el gasto en pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año.",
+        "La nómina de diciembre, de 14.610 millones, crece un 6,2 % interanual.",
+        "Heraldo de Aragón sitúa la pensión media de jubilación del Régimen General en 1.738,5 euros mensuales; Expansión cifra el aumento del gasto en un 58 % en ocho años."
+      ],
+      "why": "El gasto crece por encima de la inflación y presiona las cuentas públicas y el debate sobre el sistema. Qué significa para ti: el coste del sistema condiciona las futuras reformas, por lo que conviene seguir los cambios en cotizaciones y planes de ahorro a largo plazo.",
+      "views": [
+        {
+          "label": "Lectura del gasto público",
+          "text": "El aumento anual, superior a la inflación, aumenta la presión sobre el presupuesto y el déficit de la Seguridad Social."
+        },
+        {
+          "label": "Lectura de la protección social",
+          "text": "El incremento refleja la revalorización de las pensiones con el IPC y el mayor número de jubilados con carreras más largas."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/29/nomina-pensiones-supera-millones-diciembre-2080610.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/29/factura-pensiones-gasto-aumenta-58-ultimos-ocho-anos.html"
+        }
+      ]
+    }
+  ]
+}
