@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "stories": 5,
+      "opportunities": 0,
+      "headlines": [
+        "PP y Vox negocian en discreto la investidura: Feijóo quiere coalición y Vox duda de entrar en el Gobierno",
+        "El euríbor cierra 2026 con su mayor subida anual en cuatro años y la banca endurece las hipotecas",
+        "Novedades fiscales de 2027: el recargo de pensiones (MEI) sube al 1 % y la deducción por SMI se mantiene"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "stories": 6,
       "opportunities": 2,

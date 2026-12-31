@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-31",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Feijóo y Abascal negocian en discreto durante las fiestas: el PP quiere una coalición y Vox se resiste a entrar en el Gobierno, con la investidura prevista para el 12 de enero.",
+    "El euríbor cierra 2026 con su mayor subida anual en cuatro años, en torno al 3,33 % de media de diciembre, y la banca endurece su oferta hipotecaria.",
+    "En enero sube al 1 % el recargo de pensiones (MEI) en la nómina y el IPC de diciembre baja al 3,5 % por los carburantes.",
+    "En Italia, el supervisor de protección de datos alerta de un aumento récord de brechas y Meta renuncia a recurrir una multa de 25 millones."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "PP y Vox negocian en discreto la investidura: Feijóo quiere coalición y Vox duda de entrar en el Gobierno",
+      "dek": "La investidura está prevista para el 12 de enero; mientras tanto, los Presupuestos de 2023 se prorrogan por cuarta vez a la espera del nuevo Ejecutivo.",
+      "read_minutes": 2,
+      "what": [
+        "Según elDiario.es, PP y Vox llevan un mes negociando desde las elecciones del 29 de noviembre y mantienen los contactos durante las fiestas.",
+        "Feijóo insiste en un Gobierno de coalición y quiere ampliar apoyos más allá de Vox y UPN con una ronda con los grupos, salvo EH Bildu.",
+        "Abascal se resiste a entrar en el Gobierno y rechaza el plazo fijado por el PP; las posiciones sobre el ataque de EEUU a Cuba muestran distancia en política exterior.",
+        "Expansión y Heraldo de Aragón recogen que los Presupuestos de 2023 se prorrogarán por cuarta vez y que Feijóo prevé presentar cuentas actualizadas para 2027."
+      ],
+      "why": "El resultado de la negociación decide cuándo hay Gobierno con plenas funciones y si se retoman los presupuestos y las medidas económicas pendientes. Qué significa para ti: hasta entonces, las medidas de vivienda y fiscalidad aprobadas por decreto siguen en vigor, pero su continuidad depende del nuevo Ejecutivo.",
+      "views": [
+        {
+          "label": "PP (Feijóo)",
+          "text": "Defiende un Gobierno de coalición con Vox, trabaja con discreción y fija una fecha límite para cerrar el programa antes de la investidura."
+        },
+        {
+          "label": "Vox (Abascal)",
+          "text": "Garantiza su voto, pero se resiste a entrar en el Consejo de Ministros, rechaza el plazo del PP y condiciona su apoyo a los presupuestos a su peso en el Ejecutivo."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+        },
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/31/cuarta-prorroga-automatica-presupuestos-2023-espera-nuevo-gobierno.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/30/presupuestos-prorrogaran-cuarta-vez-espera-nuevas-cuentas-comienzos-ano-2080875.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Finanzas",
+      "label": "Vivienda · España",
+      "title": "El euríbor cierra 2026 con su mayor subida anual en cuatro años y la banca endurece las hipotecas",
+      "dek": "La media de diciembre queda en el 3,33 %, máximo desde 2024, tras tres subidas mensuales consecutivas.",
+      "read_minutes": 1,
+      "what": [
+        "Según Cinco Días, el euríbor registra en 2026 su mayor subida anual en cuatro años y los bancos endurecen su oferta hipotecaria.",
+        "Heraldo de Aragón sitúa la media de diciembre en el 3,33 %, máximo desde 2024, con tres subidas mensuales seguidas.",
+        "El diario estima en unos 2.000 euros al año el sobrecoste para las hipotecas variables.",
+        "Novedad respecto a ayer: el balance anual y el endurecimiento de la oferta bancaria."
+      ],
+      "why": "El euríbor a 12 meses es la referencia de la mayoría de hipotecas variables y condiciona el precio de las nuevas ofertas. Qué significa para ti: al preparar una hipoteca conviene comparar ofertas fijas, mixtas y variables y tener en cuenta que las condiciones de concesión se están endureciendo.",
+      "views": [
+        {
+          "label": "Prestatarios a tipo variable",
+          "text": "Con el índice en máximos desde 2024, las revisiones suponen cuotas más altas y menos margen para el presupuesto familiar."
+        },
+        {
+          "label": "Ahorradores",
+          "text": "Un euríbor más alto suele acompañarse de mejor remuneración en depósitos, cuentas y Letras del Tesoro."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-30/el-euribor-cierra-2026-con-su-mayor-subida-en-cuatro-anos-y-encarece-mas-las-hipotecas-variables.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/31/euribor-cerrara-2026-nueva-alza-maximos-2024-2081022.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Novedades fiscales de 2027: el recargo de pensiones (MEI) sube al 1 % y la deducción por SMI se mantiene",
+      "dek": "El 0,17 % lo paga el trabajador y el 0,83 % la empresa; los autónomos asumen el 1 % completo.",
+      "read_minutes": 1,
+      "what": [
+        "El Mecanismo de Equidad Intergeneracional pasa del 0,9 % al 1 % de la base de cotización en 2027, según elDiario.es y El Español.",
+        "El reparto es 0,83 % a cargo de la empresa y 0,17 % del trabajador; los autónomos lo pagan íntegro.",
+        "elDiario.es recoge que la deducción en el IRPF para trabajadores con salario mínimo sigue vigente y que el impuesto a la banca se mantiene en 2027.",
+        "El mismo diario advierte de que parte de las medidas podría revertirse con un nuevo Ejecutivo."
+      ],
+      "why": "El MEI reduce algo el salario neto y financia el Fondo de Reserva, y la incertidumbre sobre decretos fiscales afecta a la planificación. Qué significa para ti: conviene revisar la primera nómina de enero y seguir qué medidas fiscales mantiene el nuevo Gobierno.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Mantiene por decreto las medidas fiscales y sostiene que el MEI refuerza la sostenibilidad del sistema de pensiones."
+        },
+        {
+          "label": "PP y Vox",
+          "text": "Apuntan a recortar gasto social y podrían revisar parte del paquete fiscal si forman Gobierno."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/sociedad/20261224/oficial-trabajadores-pagaran-cotizaciones-veran-descuento-nomina-enero/1003744502405_0.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Economía · España",
+      "title": "El IPC baja al 3,5 % en diciembre por los carburantes y cierra el año con una media del 3,6 %",
+      "dek": "Es el nivel más bajo en seis meses, aunque la inflación seguirá elevada durante buena parte de 2027.",
+      "read_minutes": 1,
+      "what": [
+        "Según el dato adelantado del INE, el IPC se modera cinco décimas hasta el 3,5 %.",
+        "Cinco Días atribuye el descenso a la bajada del precio de los carburantes y lo sitúa en su nivel más bajo en seis meses.",
+        "Heraldo de Aragón recoge que el año cierra con el IPC en el 3,5 %."
+      ],
+      "why": "La inflación determina el poder adquisitivo y la revalorización de pensiones y salarios, y condiciona las decisiones de tipos. Qué significa para ti: con precios aún por encima del 3 %, el rendimiento real del ahorro depende de que depósitos y Letras superen esa cifra.",
+      "views": [
+        {
+          "label": "Lectura de alivio",
+          "text": "La moderación por los carburantes aligera la cesta de la compra y el coste del transporte."
+        },
+        {
+          "label": "Lectura de cautela",
+          "text": "La inflación sigue elevada y puede mantenerse alta durante buena parte de 2027."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html"
+        },
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/30/datos-ipc-diciembre-carburantes-gasolina-ine-2026-2080846.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Mundo",
+      "label": "Italia · Protección de datos",
+      "title": "El supervisor italiano alerta de un aumento récord de brechas de datos y Meta acepta una multa de 25 millones",
+      "dek": "Se han notificado más de 2.500 incidentes en dos meses, más que en todo 2025.",
+      "read_minutes": 1,
+      "what": [
+        "Según ANSA, el Garante recibió más de 2.500 notificaciones de brechas entre noviembre y diciembre, más que en todo 2025.",
+        "La ley exige notificar en 72 horas; el supervisor califica la tendencia de preocupante e intensifica los controles.",
+        "En otra noticia, ANSA informa de que Meta retira su recurso contra la resolución del Garante, que queda firme con una multa de 25 millones."
+      ],
+      "why": "Muestra el endurecimiento del control sobre la gobernanza del dato en Italia y su coste para las empresas. Qué significa para ti: es útil para quien siga la gobernanza del dato y el mercado italiano, donde la protección de datos pesa cada vez más.",
+      "views": [
+        {
+          "label": "Garante de protección de datos",
+          "text": "Considera preocupante el aumento de incidentes y refuerza la supervisión, especialmente en los de alto riesgo."
+        },
+        {
+          "label": "Empresas afectadas",
+          "text": "Meta renuncia a seguir litigando y deja que la sanción de 25 millones surta efecto."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANSA (inglés) · aumento de brechas de datos",
+          "url": "https://www.ansa.it/english/news/general_news/2026/12/30/surge-in-personal-data-breaches-in-italy-over-the-last-two-months_157e282c-5547-42e8-a010-cd00f2b21f45.html"
+        },
+        {
+          "name": "ANSA (inglés) · Meta y la multa",
+          "url": "https://www.ansa.it/english/news/2026/12/30/meta-faces-25-mn-fine-as-group-drops-legal-challenge-agst-italian-privacy_86667665-2203-489f-b610-3194b47ab25c.html"
+        }
+      ]
+    }
+  ]
+}
