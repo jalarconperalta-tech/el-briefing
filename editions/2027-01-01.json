@@ -1,0 +1,220 @@
+{
+  "date": "2027-01-01",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "El PSOE acudirá a la ronda de contactos que Feijóo ha convocado para el 7 de enero, mientras BNG y ERC se desmarcan; los presidentes autonómicos fijan posición ante el nuevo Gobierno en sus mensajes de fin de año.",
+    "Un criterio del TEAC sobre embargos de cuentas abre el debate sobre cuándo Hacienda puede retirar todo el saldo, y el ministro en funciones asegura que los ciberataques a la Agencia Tributaria no afectaron a datos fiscales.",
+    "Las pensiones contributivas suben un 3,5 % desde hoy y las mínimas, entre un 8,8 % y un 14,2 %.",
+    "En Italia, varios bancos mantienen sus servicios digitales suspendidos hasta el 4 de enero tras un ciberataque a un proveedor informático."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "El PSOE acudirá a la ronda de Feijóo del 7 de enero; BNG y ERC se desmarcan",
+      "dek": "El PSOE pregunta de qué se hablará si no se conoce el acuerdo entre PP y Vox; el BNG calificó la cita de «paripé».",
+      "read_minutes": 2,
+      "what": [
+        "Según elDiario.es, el PSOE asistirá a la ronda de contactos del candidato a la investidura, prevista para el 7 de enero, con Arcadi España como portavoz.",
+        "El BNG no acudirá y ERC se desmarca: critica una ronda «escénica» que excluye a EH Bildu y recuerda que Feijóo «todavía no es el presidente».",
+        "El PSOE cuestiona que se convoque a los grupos sin conocerse el pacto con Vox; El Mundo recoge además su intento de sumar al PNV y Coalición Canaria frente al nuevo Gobierno por el trato del PP.",
+        "La investidura está prevista para el 12 y 13 de enero."
+      ],
+      "why": "La ronda mide cuántos apoyos puede sumar Feijóo más allá de Vox y cuánto margen tendrá su Gobierno en el Congreso. Qué significa para ti: de esos apoyos dependerá si prosperan decretos y medidas de vivienda y fiscalidad que hoy siguen en vigor.",
+      "views": [
+        {
+          "label": "PSOE",
+          "text": "Acudirá «con diálogo y con firmeza» y pide a Feijóo que aclare el contenido del acuerdo con Vox y los asuntos que tratará con cada grupo."
+        },
+        {
+          "label": "BNG y ERC",
+          "text": "Consideran la ronda una escenificación sin contenido real y rechazan participar mientras se excluya a EH Bildu; solo hablarán con Feijóo tras la investidura."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · Autonomías",
+      "title": "Los presidentes autonómicos marcan posición ante Feijóo en sus mensajes de fin de año",
+      "dek": "Azcón y Pérez Llorca ofrecen diálogo; Ayuso y Moreno celebran el cambio de ciclo; Page, Chivite y Barbón avisan de que no habrá «un cheque en blanco».",
+      "read_minutes": 1,
+      "what": [
+        "Según El Mundo, Azcón y Pérez Llorca ofrecen «diálogo» y «lealtad institucional» al próximo Gobierno.",
+        "Page, Chivite y Barbón, del PSOE, advierten de que no darán «ni un paso atrás» y de que la victoria electoral «no es un cheque en blanco».",
+        "elDiario.es recoge que Ayuso atribuye parte del resultado a «la firmeza de Madrid» y que Moreno defiende su modelo de «moderación» sin citar el pacto con Vox."
+      ],
+      "why": "Las comunidades gestionan vivienda, sanidad y educación y negociarán financiación con el nuevo Ejecutivo, lo que condiciona las ayudas autonómicas. Qué significa para ti: la financiación autonómica y la cooperación en vivienda pueden cambiar las ayudas y deducciones de cada comunidad.",
+      "views": [
+        {
+          "label": "Presidentes del PP",
+          "text": "Ofrecen colaboración institucional y reivindican agua, financiación e infraestructuras con el nuevo Gobierno."
+        },
+        {
+          "label": "Presidentes del PSOE",
+          "text": "Ofrecen diálogo, pero defienden el estado del bienestar y la igualdad y dicen que no darán un cheque en blanco."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/moreno-obvia-pacto-vox-mensaje-navideno-defender-modelo-moderacion-da-resultados_1_13768822.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "Hacienda podrá retirar todo el saldo de una cuenta con deudas si los ingresos superan el SMI, según un criterio del TEAC",
+      "dek": "La parte inembargable del salario sigue protegida, pero corresponde al deudor demostrar el origen de los fondos.",
+      "read_minutes": 1,
+      "what": [
+        "Heraldo de Aragón recoge una resolución del Tribunal Económico-Administrativo Central sobre embargos de cuentas con ingresos superiores al salario mínimo.",
+        "Resoluciones del TEAC de 2026 presumen que el titular dispuso primero de las cantidades inembargables cuando no se puede determinar el origen del saldo.",
+        "La base legal es el artículo 607 de la Ley de Enjuiciamiento Civil: el salario o pensión que no supera el SMI es inembargable."
+      ],
+      "why": "El titular afecta a quien mezcla en una misma cuenta nómina y otros ingresos y tiene una deuda con Hacienda. Qué significa para ti: conviene mantener separadas las cuentas donde se cobra la nómina y conservar justificantes del origen de los fondos.",
+      "views": [
+        {
+          "label": "Administración tributaria",
+          "text": "Sostiene que, si no se acredita el origen de los fondos, el saldo puede embargarse hasta donde permita la ley."
+        },
+        {
+          "label": "Contribuyentes y asesores",
+          "text": "Recuerdan que el mínimo inembargable sigue vigente y que el deudor puede oponerse acreditando que el saldo procede de salario o pensión."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/economia/2026/12/31/hacienda-retirara-saldo-completo-cuentas-contribuyentes-deudas-sea-ingresos-mayores-smi-2073381.html"
+        },
+        {
+          "name": "Supercontable · Resolución TEAC 04803/2024",
+          "url": "https://www.supercontable.com/informacion/Recurso_Hacienda/Resolucion_TEAC_04803-2024.Importe_embargable_del_.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "El ministro de Hacienda en funciones asegura que los ciberataques no afectaron a los datos de los contribuyentes",
+      "dek": "Pide cautela ante mensajes sospechosos y admite que hay que «correr más» en prevención.",
+      "read_minutes": 1,
+      "what": [
+        "Según Expansión, Arcadi España garantizó que los últimos ciberataques a la Agencia Tributaria no afectaron a los datos fiscales.",
+        "El ministro pidió a los ciudadanos comprobar los mensajes que reciban antes de actuar.",
+        "El Mundo recoge que advierte al próximo Gobierno de que hará falta un «esfuerzo suplementario» de protección.",
+        "Novedad respecto a la edición del 30 de diciembre, que informaba del segundo acceso no autorizado: la respuesta oficial."
+      ],
+      "why": "La Agencia Tributaria custodia los datos fiscales de millones de contribuyentes y los intentos de suplantación suelen multiplicarse cerca de la campaña de la renta. Qué significa para ti: conviene desconfiar de SMS o correos que dicen ser de Hacienda y acceder solo desde la sede electrónica oficial.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Afirma que los datos de los contribuyentes no se han visto afectados y reconoce que la prevención exige más esfuerzo."
+        },
+        {
+          "label": "Cautela de los usuarios",
+          "text": "El propio ministro recomienda verificar cualquier comunicación antes de responder, ante posibles intentos de suplantación."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Expansión",
+          "url": "https://www.expansion.com/economia/2026/12/31/hacienda-garantiza-ciberataques-han-afectado-datos-contribuyentes-pide-cautela-ciudadanos.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "section": "Finanzas",
+      "label": "Economía · Pensiones",
+      "title": "Las pensiones suben un 3,5 % desde hoy y las mínimas, hasta un 14,2 %",
+      "dek": "La revalorización alcanza a cerca de 13 millones de pensiones y prestaciones.",
+      "read_minutes": 1,
+      "what": [
+        "Según elDiario.es, la subida general es del 3,5 % y las mínimas y no contributivas aumentan entre un 8,8 % y un 14,2 %.",
+        "El Ministerio de Inclusión confirma la revalorización de casi 13 millones de pensiones y prestaciones en 2027.",
+        "El 3,5 % se corresponde con la inflación media entre diciembre de 2025 y noviembre de 2026."
+      ],
+      "why": "La revalorización es uno de los mayores gastos del Estado y marca la referencia de la inflación para otras rentas. Qué significa para ti: con la inflación de diciembre en el 3,5 %, el poder adquisitivo se mantiene, pero el coste del sistema refuerza el debate sobre cotizaciones como el MEI.",
+      "views": [
+        {
+          "label": "Gobierno en funciones",
+          "text": "Defiende la revalorización ligada al IPC y el refuerzo de las pensiones más bajas."
+        },
+        {
+          "label": "Crítica sobre sostenibilidad",
+          "text": "Quienes vigilan las cuentas públicas señalan que el gasto en pensiones presiona el presupuesto y exige más ingresos por cotizaciones."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html"
+        },
+        {
+          "name": "Ministerio de Inclusión",
+          "url": "https://www.inclusion.gob.es/es/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "section": "Mundo",
+      "label": "Italia · Banca",
+      "title": "Varios bancos italianos mantienen sus servicios digitales suspendidos hasta el 4 de enero tras un ciberataque",
+      "dek": "Afecta a entidades que dependen del proveedor informático CSE; Banca Generali y Cassa di Ravenna figuran entre ellas.",
+      "read_minutes": 1,
+      "what": [
+        "Según Cinco Días, Banca Generali, Cassa di Ravenna, Banca di Piacenza y Banca Popolare Pugliese, entre otras, paralizan sus servicios digitales hasta el 4 de enero.",
+        "Una página en inglés sobre el incidente cifra el inicio del ataque en el 24 de diciembre y cita un mantenimiento extraordinario hasta las 7:00 del 4 de enero.",
+        "Cinco Días recuerda que el mayor banco de Portugal adoptó una medida similar días antes por otro ataque informático."
+      ],
+      "why": "El sector financiero europeo depende de pocos proveedores tecnológicos y un fallo en uno de ellos se propaga a varias entidades. Qué significa para ti: es un ejemplo de riesgo operativo y de gobernanza del dato que pesa en los perfiles de finanzas y tesorería con interés en Italia.",
+      "views": [
+        {
+          "label": "Entidades afectadas",
+          "text": "Atribuyen la suspensión a tareas de mantenimiento extraordinario y avisan de la fecha de reapertura de sus canales digitales."
+        },
+        {
+          "label": "Proveedor CSE",
+          "text": "Según las fuentes consultadas, reconoció el ataque el 29 de diciembre y aseguró que no hubo robo de datos ni de dinero."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Cinco Días",
+          "url": "https://cincodias.elpais.com/companias/2026-12-31/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque.html"
+        },
+        {
+          "name": "Pasquale Pillitteri (inglés)",
+          "url": "https://pasqualepillitteri.it/en/news/49733/cse-cyberattack-italian-banking-apps-offline"
+        }
+      ]
+    }
+  ]
+}

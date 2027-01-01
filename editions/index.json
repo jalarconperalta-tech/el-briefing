@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "stories": 6,
+      "opportunities": 0,
+      "headlines": [
+        "El PSOE acudirá a la ronda de Feijóo del 7 de enero; BNG y ERC se desmarcan",
+        "Los presidentes autonómicos marcan posición ante Feijóo en sus mensajes de fin de año",
+        "Hacienda podrá retirar todo el saldo de una cuenta con deudas si los ingresos superan el SMI, según un criterio del TEAC"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "stories": 5,
       "opportunities": 0,
