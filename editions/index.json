@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "stories": 4,
+      "opportunities": 0,
+      "headlines": [
+        "ERC, Junts y BNG no acudirán a la ronda de Feijóo y el veto a Bildu enfrenta al PSOE con sus antiguos socios",
+        "El pleno fallido del CGPJ deja siete plazas clave del Supremo sin cubrir y abre el debate sobre las mayorías",
+        "El decreto fiscal de 2027: más deducción y IVA anual opcional para autónomos, banca prorrogada y Verifactu a 2028"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "stories": 6,
       "opportunities": 0,

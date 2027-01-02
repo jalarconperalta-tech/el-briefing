@@ -1,0 +1,164 @@
+{
+  "date": "2027-01-02",
+  "edition_time": "06:15",
+  "is_monday_weekend_recap": false,
+  "summary_30s": [
+    "Junts se suma a ERC y BNG en la ausencia a la ronda de Feijóo y el veto del PP a Bildu tensa la relación del PSOE con sus antiguos socios.",
+    "El bloqueo en el Poder Judicial deja sin cubrir plazas del Supremo y el sector progresista teme un cambio de mayorías con el nuevo Gobierno.",
+    "El decreto fiscal de 2027 combina más deducción y opción de IVA anual para autónomos, prórroga del impuesto a la banca y Verifactu aplazado a 2028.",
+    "En Zaragoza suben el autobús y las tasas de agua y residuos un 2,5 %, con los impuestos municipales congelados."
+  ],
+  "opportunities": [],
+  "stories": [
+    {
+      "id": "c1",
+      "section": "Política",
+      "label": "Política · España",
+      "title": "ERC, Junts y BNG no acudirán a la ronda de Feijóo y el veto a Bildu enfrenta al PSOE con sus antiguos socios",
+      "dek": "Según El País, Frente Amplio aún decide si asiste a la cita del 7 de enero, a cinco días de la investidura.",
+      "read_minutes": 2,
+      "what": [
+        "El País informa de que ERC, Junts y BNG no acudirán a la ronda de contactos del candidato, mientras Frente Amplio todavía se lo piensa.",
+        "Como novedad respecto a ayer, Junts se añade a las ausencias ya anunciadas por BNG y ERC.",
+        "El diario sitúa en el veto del PP a EH Bildu el origen del choque con el PSOE, que mantiene su asistencia.",
+        "La investidura está prevista para el 12 y 13 de enero."
+      ],
+      "why": "La ronda mide cuántos apoyos puede sumar Feijóo más allá de Vox y cuánto margen tendrá el nuevo Gobierno en el Congreso. Qué significa para ti: de esos apoyos dependerá que prosperen o decaigan las medidas de vivienda y fiscalidad que hoy siguen en vigor.",
+      "views": [
+        {
+          "label": "Partido Popular",
+          "text": "Mantiene la exclusión de EH Bildu de la ronda de contactos y defiende la convocatoria como un ejercicio de diálogo previo a la investidura."
+        },
+        {
+          "label": "ERC, Junts y BNG",
+          "text": "Rechazan acudir a la cita y la consideran una escenificación previa a la investidura, y critican la exclusión de EH Bildu."
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
+        },
+        {
+          "name": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "section": "Política",
+      "label": "Política · Justicia",
+      "title": "El pleno fallido del CGPJ deja siete plazas clave del Supremo sin cubrir y abre el debate sobre las mayorías",
+      "dek": "Los vocales progresistas temen que un Gobierno de Feijóo rebaje los 13 votos exigidos; los conservadores niegan ese plan.",
+      "read_minutes": 2,
+      "what": [
+        "Según elDiario.es, el pleno del 1 de enero no logró cubrir siete plazas del Tribunal Supremo; los nombramientos requieren 13 de 21 votos.",
+        "Un vocal conservador ha escrito a su asociación pidiendo «mecanismos legales de desbloqueo».",
+        "El País destaca que la agenda judicial de enero incluye la reanudación del caso Leire Díez, con interrogatorios a la exmilitante socialista y a Santos Cerdán, tras la sentencia de Kitchen."
+      ],
+      "why": "Las mayorías del órgano de gobierno de los jueces condicionan quién ocupa las cúpulas judiciales durante años, y cualquier reforma llegaría con la nueva legislatura.",
+      "views": [
+        {
+          "label": "Sector progresista",
+          "text": "Sostiene que se está generando una imagen de bloqueo para justificar una rebaja de la mayoría cualificada y cambios en la elección de los vocales judiciales."
+        },
+        {
+          "label": "Sector conservador",
+          "text": "Niega que exista un plan para modificar las mayorías y confía en pactar las vacantes a principios de año."
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "section": "Finanzas",
+      "label": "Fiscalidad · España",
+      "title": "El decreto fiscal de 2027: más deducción y IVA anual opcional para autónomos, banca prorrogada y Verifactu a 2028",
+      "dek": "El Real Decreto-ley 43/2026, convalidado el 22 de diciembre, recoge los cambios que se estrenan este año.",
+      "read_minutes": 2,
+      "what": [
+        "Según la prensa especializada, a los autónomos les sube del 5 % al 10 % la deducción por provisiones y gastos de difícil justificación, con tope de 2.000 a 3.000 euros.",
+        "Pequeños empresarios y profesionales podrán optar por una liquidación anual del IVA con tres anticipos.",
+        "Se prorroga un año el impuesto sobre el margen de intereses y comisiones de ciertas entidades financieras.",
+        "La entrada en vigor de Verifactu se aplaza hasta octubre de 2028."
+      ],
+      "why": "El texto cambia obligaciones y plazos para quien trabaja por cuenta propia y mantiene la fiscalidad bancaria. Las cifras exactas conviene contrastarlas en el BOE. Qué significa para ti: es material de primera mano para explicar la normativa fiscal de 2027 y para quien tenga o plantee una actividad propia.",
+      "views": [
+        {
+          "label": "Autónomos y pequeños empresarios",
+          "text": "Reciben una mayor deducción en el IRPF y la posibilidad de simplificar el IVA con una liquidación anual."
+        },
+        {
+          "label": "Entidades financieras",
+          "text": "Ven prorrogado un año el gravamen sobre su margen, cuya recaudación prevista ronda los 1.400 millones de euros."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Agencia Tributaria",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/noviembre/25/medidas-tributarias-introducidas-real-decreto-432026.html"
+        },
+        {
+          "name": "Garrigues",
+          "url": "https://www.garrigues.com/es_ES/noticia/aprueban-nuevas-medidas-tributarias-dirigidas-principalmente-entidades-financieras"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "section": "Política",
+      "label": "Aragón · Zaragoza",
+      "title": "Zaragoza mantiene congelados los impuestos en 2027, pero suben un 2,5 % agua y residuos y el autobús",
+      "dek": "El billete sencillo pasa de 1,70 a 1,75 euros desde el 1 de enero; la oposición critica el servicio.",
+      "read_minutes": 1,
+      "what": [
+        "Las tasas de abastecimiento de agua y de residuos se actualizan un 2,5 %, y la de saneamiento se mantiene.",
+        "El billete sencillo del autobús sube de 1,70 a 1,75 euros y el viaje con Tarjeta Bus, de 0,55 a 0,57.",
+        "Según Heraldo, piscinas, escuelas infantiles y equipamientos deportivos mantienen sus tarifas."
+      ],
+      "why": "Es el coste municipal del año para los vecinos. Qué significa para ti: el incremento es pequeño y está por debajo de la inflación según el Ayuntamiento.",
+      "views": [
+        {
+          "label": "Ayuntamiento",
+          "text": "Sostiene que la actualización queda por debajo de la inflación y que los impuestos siguen congelados."
+        },
+        {
+          "label": "PSOE y Zaragoza en Común",
+          "text": "Critican la subida del autobús en un momento en que, a su juicio, el servicio presenta carencias."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Heraldo de Aragón",
+          "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2027/01/02/cuesta-enero-zaragoza-impuestos-congelados-pero-sube-billete-bus-tranvia-2081221.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/aragon/politica/autobus-zaragoza-sube-precio-2027-oposicion-critica-carencias-servicio_1_13766456.html"
+        },
+        {
+          "name": "Ayuntamiento de Zaragoza",
+          "url": "https://www.zaragoza.es/sede/portal/turismo/es-util/servicio/noticia/detail/360107"
+        }
+      ]
+    }
+  ]
+}
